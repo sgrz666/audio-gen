@@ -1,0 +1,226 @@
+[
+  {
+    "name": "A_01_材料",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.8289452029461611,
+    "max_position_seconds": 14.79111111111111,
+    "max_global_seconds": 14.79111111111111
+  },
+  {
+    "name": "C_01_设问选项",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.9049115428039842,
+    "max_position_seconds": 4.423401360544218,
+    "max_global_seconds": 22.52340136054422
+  },
+  {
+    "name": "B_02_材料",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.9522093872646696,
+    "max_position_seconds": 7.441995464852608,
+    "max_global_seconds": 36.18199546485261
+  },
+  {
+    "name": "C_02_设问选项",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.8490291405167877,
+    "max_position_seconds": 2.113015873015873,
+    "max_global_seconds": 45.433015873015876
+  },
+  {
+    "name": "A_03_材料",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.7746460844465805,
+    "max_position_seconds": 11.296507936507936,
+    "max_global_seconds": 65.25650793650794
+  },
+  {
+    "name": "C_03_设问选项",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.9737853522830061,
+    "max_position_seconds": 1.9969160997732427,
+    "max_global_seconds": 72.29691609977324
+  },
+  {
+    "name": "B_04_材料",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.8810919906277778,
+    "max_position_seconds": 5.503129251700681,
+    "max_global_seconds": 86.36312925170068
+  },
+  {
+    "name": "C_04_设问选项",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.9569198112950474,
+    "max_position_seconds": 0.35990929705215424,
+    "max_global_seconds": 97.23990929705215
+  },
+  {
+    "name": "A_05_材料",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.7925834608056871,
+    "max_position_seconds": 6.141678004535148,
+    "max_global_seconds": 115.66167800453515
+  },
+  {
+    "name": "C_05_设问选项",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.9735788957169735,
+    "max_position_seconds": 4.585941043083901,
+    "max_global_seconds": 131.00594104308388
+  },
+  {
+    "name": "B_06_材料",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.9271883850851337,
+    "max_position_seconds": 5.317369614512472,
+    "max_global_seconds": 143.57736961451246
+  },
+  {
+    "name": "C_06_设问选项",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.930606646220254,
+    "max_position_seconds": 8.150204081632653,
+    "max_global_seconds": 160.67020408163265
+  },
+  {
+    "name": "A_07_材料",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.7159614024911326,
+    "max_position_seconds": 13.096054421768708,
+    "max_global_seconds": 176.9760544217687
+  },
+  {
+    "name": "C_07_设问选项",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.9171280232286559,
+    "max_position_seconds": 1.3699773242630384,
+    "max_global_seconds": 181.74997732426303
+  },
+  {
+    "name": "B_08_材料",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.9162044464817717,
+    "max_position_seconds": 7.035646258503402,
+    "max_global_seconds": 199.6556462585034
+  },
+  {
+    "name": "C_08_设问选项",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.9461340211889872,
+    "max_position_seconds": 2.3103854875283445,
+    "max_global_seconds": 211.59038548752835
+  },
+  {
+    "name": "A_09_材料",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.8028485838193273,
+    "max_position_seconds": 12.57360544217687,
+    "max_global_seconds": 231.29360544217687
+  },
+  {
+    "name": "C_09_设问选项",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.9564226091353365,
+    "max_position_seconds": 2.2987755102040817,
+    "max_global_seconds": 238.79877551020408
+  },
+  {
+    "name": "B_10_材料",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.9239171248421593,
+    "max_position_seconds": 2.6238548752834467,
+    "max_global_seconds": 250.80385487528346
+  },
+  {
+    "name": "C_10_设问选项",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.8825743591012745,
+    "max_position_seconds": 4.109931972789116,
+    "max_global_seconds": 268.38993197278916
+  },
+  {
+    "name": "A_11_材料",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.8003775801271569,
+    "max_position_seconds": 2.4729251700680273,
+    "max_global_seconds": 278.51292517006806
+  },
+  {
+    "name": "C_11_设问选项",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.8623099368177412,
+    "max_position_seconds": 4.88780045351474,
+    "max_global_seconds": 297.66780045351476
+  },
+  {
+    "name": "B_12_材料",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.6904979250225696,
+    "max_position_seconds": 5.166439909297052,
+    "max_global_seconds": 310.9864399092971
+  },
+  {
+    "name": "C_12_设问选项",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.6944674552828883,
+    "max_position_seconds": 7.755464852607711,
+    "max_global_seconds": 328.07546485260775
+  },
+  {
+    "name": "A_13_材料",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.9489510241935214,
+    "max_position_seconds": 13.40952380952381,
+    "max_global_seconds": 344.4495238095239
+  },
+  {
+    "name": "C_13_设问选项",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.9546873776145257,
+    "max_position_seconds": 0.6733786848072562,
+    "max_global_seconds": 347.0933786848073
+  },
+  {
+    "name": "B_14_材料",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.7996222175249125,
+    "max_position_seconds": 6.489977324263039,
+    "max_global_seconds": 365.78997732426313
+  },
+  {
+    "name": "C_14_设问选项",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.911797166207456,
+    "max_position_seconds": 0.6501587301587302,
+    "max_global_seconds": 375.49015873015884
+  },
+  {
+    "name": "A_15_材料",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.8027407496416777,
+    "max_position_seconds": 8.208253968253969,
+    "max_global_seconds": 394.6482539682541
+  },
+  {
+    "name": "C_15_设问选项",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.8389288631332191,
+    "max_position_seconds": 8.846802721088435,
+    "max_global_seconds": 411.3068027210885
+  },
+  {
+    "name": "B_16_材料",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.8917303428036255,
+    "max_position_seconds": 1.8459863945578232,
+    "max_global_seconds": 416.3059863945579
+  },
+  {
+    "name": "C_16_设问选项",
+    "assembled_pcm_identical": true,
+    "high_band_fraction_max": 0.9205914566898508,
+    "max_position_seconds": 4.446621315192744,
+    "max_global_seconds": 433.6466213151929
+  }
+]

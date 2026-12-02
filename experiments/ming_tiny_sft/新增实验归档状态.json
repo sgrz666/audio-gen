@@ -1,0 +1,886 @@
+{
+  "cloud1129-input.tar.gz": [
+    "1707577",
+    "1795919702.6056007390"
+  ],
+  "tiny_eval_1129_v2.log": [
+    "4162",
+    "1795923109.0583423530"
+  ],
+  "tiny_train_1129.log": [
+    "4367",
+    "1795922357.4058488410"
+  ],
+  "tiny_train_1129_v2.log": [
+    "10449",
+    "1795922754.1003651440"
+  ],
+  "tiny_training_1129/A/candidate.pt": [
+    "264565",
+    "1795922754.1003651440"
+  ],
+  "tiny_training_1129/A/resume.pt": [
+    "790591",
+    "1795922754.1043650230"
+  ],
+  "tiny_training_1129/B/candidate.pt": [
+    "264565",
+    "1795922430.9830735650"
+  ],
+  "tiny_training_1129/B/resume.pt": [
+    "790591",
+    "1795922430.9830735650"
+  ],
+  "tiny_training_1129/C/candidate.pt": [
+    "264565",
+    "1795922526.4836850420"
+  ],
+  "tiny_training_1129/C/resume.pt": [
+    "790591",
+    "1795922526.4836850420"
+  ],
+  "tiny_training_1129/holdout_base/new01.wav": [
+    "331676",
+    "1795922735.9969154640"
+  ],
+  "tiny_training_1129/holdout_base/new02.wav": [
+    "303452",
+    "1795922577.3619651400"
+  ],
+  "tiny_training_1129/holdout_base/new03.wav": [
+    "331676",
+    "1795922650.7115760640"
+  ],
+  "tiny_training_1129/holdout_base/new04.wav": [
+    "472796",
+    "1795922746.3446003290"
+  ],
+  "tiny_training_1129/holdout_base/new05.wav": [
+    "557468",
+    "1795922589.6575575130"
+  ],
+  "tiny_training_1129/holdout_base/new06.wav": [
+    "430460",
+    "1795922660.2032740570"
+  ],
+  "tiny_training_1129/holdout_base/new07.wav": [
+    "670364",
+    "1795922760.3601759490"
+  ],
+  "tiny_training_1129/holdout_base/new08.wav": [
+    "529244",
+    "1795922601.3131738470"
+  ],
+  "tiny_training_1129/holdout_base/new09.wav": [
+    "550412",
+    "1795922672.3188908000"
+  ],
+  "tiny_training_1129/holdout_base/new10.wav": [
+    "846764",
+    "1795922776.0797032580"
+  ],
+  "tiny_training_1129/holdout_base/new11.wav": [
+    "797372",
+    "1795922618.7446049080"
+  ],
+  "tiny_training_1129/holdout_base/new12.wav": [
+    "867932",
+    "1795922690.9743054420"
+  ],
+  "tiny_training_1129/holdout_base/run.jsonl": [
+    "6751",
+    "1795922801.1069575960"
+  ],
+  "tiny_training_1129/holdout_base/stress05_29.wav": [
+    "536300",
+    "1795922630.5642223510"
+  ],
+  "tiny_training_1129/holdout_base/stress05_43.wav": [
+    "571580",
+    "1795922643.1758169520"
+  ],
+  "tiny_training_1129/holdout_base/stress07_29.wav": [
+    "670364",
+    "1795922788.6993262280"
+  ],
+  "tiny_training_1129/holdout_base/stress07_43.wav": [
+    "670364",
+    "1795922801.1069575960"
+  ],
+  "tiny_training_1129/holdout_base/stress12_29.wav": [
+    "889100",
+    "1795922710.1977081280"
+  ],
+  "tiny_training_1129/holdout_base/stress12_43.wav": [
+    "860876",
+    "1795922728.6131413030"
+  ],
+  "tiny_training_1129/holdout_sft/new02.wav": [
+    "303452",
+    "1795922986.0576754160"
+  ],
+  "tiny_training_1129/holdout_sft/new05.wav": [
+    "564524",
+    "1795922996.8933767440"
+  ],
+  "tiny_training_1129/holdout_sft/new08.wav": [
+    "529244",
+    "1795923008.7330515880"
+  ],
+  "tiny_training_1129/holdout_sft/new11.wav": [
+    "818540",
+    "1795923027.0845499820"
+  ],
+  "tiny_training_1129/holdout_sft/paper02_1.wav": [
+    "1143116",
+    "1795922822.1583367110"
+  ],
+  "tiny_training_1129/holdout_sft/paper04_1.wav": [
+    "1234844",
+    "1795922844.6656789910"
+  ],
+  "tiny_training_1129/holdout_sft/paper06_1.wav": [
+    "1107836",
+    "1795922865.2770819830"
+  ],
+  "tiny_training_1129/holdout_sft/paper08_1.wav": [
+    "1277180",
+    "1795922889.2403939960"
+  ],
+  "tiny_training_1129/holdout_sft/paper10_1.wav": [
+    "1263068",
+    "1795922913.6396999420"
+  ],
+  "tiny_training_1129/holdout_sft/paper12_1.wav": [
+    "1150172",
+    "1795922935.3350880270"
+  ],
+  "tiny_training_1129/holdout_sft/paper14_1.wav": [
+    "1270124",
+    "1795922959.2104200530"
+  ],
+  "tiny_training_1129/holdout_sft/paper16_1.wav": [
+    "1093724",
+    "1795922980.1858377090"
+  ],
+  "tiny_training_1129/ming05_holdout/new01.wav": [
+    "317564",
+    "1795923007.1770942500"
+  ],
+  "tiny_training_1129/ming05_holdout/new04.wav": [
+    "430460",
+    "1795923010.7649959070"
+  ],
+  "tiny_training_1129/ming05_holdout/new07.wav": [
+    "656252",
+    "1795923016.3168439520"
+  ],
+  "tiny_training_1129/ming05_holdout/new10.wav": [
+    "832652",
+    "1795923023.1406575410"
+  ],
+  "tiny_training_1129/holdout_sft/paper01_2.wav": [
+    "783260",
+    "1795923067.2114628490"
+  ],
+  "tiny_training_1129/holdout_sft/paper02_2.wav": [
+    "832652",
+    "1795923084.4869987020"
+  ],
+  "tiny_training_1129/holdout_sft/stress05_29.wav": [
+    "557468",
+    "1795923038.6482353620"
+  ],
+  "tiny_training_1129/holdout_sft/stress05_43.wav": [
+    "564524",
+    "1795923049.4719418640"
+  ],
+  "tiny_training_1129/ming05_holdout/new02.wav": [
+    "310508",
+    "1795923056.0837630370"
+  ],
+  "tiny_training_1129/ming05_holdout/new05.wav": [
+    "557468",
+    "1795923060.7356374280"
+  ],
+  "tiny_training_1129/ming05_holdout/new08.wav": [
+    "564524",
+    "1795923065.2755150060"
+  ],
+  "tiny_training_1129/ming05_holdout/new11.wav": [
+    "839708",
+    "1795923072.0473326930"
+  ],
+  "tiny_training_1129/ming05_holdout/stress05_29.wav": [
+    "536300",
+    "1795923076.3592167910"
+  ],
+  "tiny_training_1129/ming05_holdout/stress05_43.wav": [
+    "536300",
+    "1795923080.7071000640"
+  ],
+  "tiny_training_1129/ming05_holdout/stress07_29.wav": [
+    "677420",
+    "1795923028.7445047510"
+  ],
+  "tiny_training_1129/ming05_holdout/stress07_43.wav": [
+    "670364",
+    "1795923034.1883565740"
+  ],
+  "tiny_training_1129/B/L1Q2_1_B_s17.wav": [
+    "254060",
+    "1795923128.7738188320"
+  ],
+  "tiny_training_1129/B/L1Q3_2_B_s17.wav": [
+    "112940",
+    "1795923134.4536685100"
+  ],
+  "tiny_training_1129/B/L2Q1_1_B_s17.wav": [
+    "374012",
+    "1795923145.5813746330"
+  ],
+  "tiny_training_1129/B/L2Q2_2_B_s17.wav": [
+    "331676",
+    "1795923155.0211259790"
+  ],
+  "tiny_training_1129/holdout_sft/paper03_2.wav": [
+    "804428",
+    "1795923101.7865361400"
+  ],
+  "tiny_training_1129/holdout_sft/paper04_2.wav": [
+    "1001996",
+    "1795923141.0094952730"
+  ],
+  "tiny_training_1129/ming05_holdout/new03.wav": [
+    "303452",
+    "1795923098.6626195070"
+  ],
+  "tiny_training_1129/ming05_holdout/new06.wav": [
+    "437516",
+    "1795923102.2545236580"
+  ],
+  "tiny_training_1129/ming05_holdout/new09.wav": [
+    "557468",
+    "1795923106.9823976360"
+  ],
+  "tiny_training_1129/ming05_holdout/new12.wav": [
+    "804428",
+    "1795923120.3820413360"
+  ],
+  "tiny_training_1129/ming05_holdout/run.jsonl": [
+    "5898",
+    "1795923136.5096141510"
+  ],
+  "tiny_training_1129/ming05_holdout/stress12_29.wav": [
+    "832652",
+    "1795923128.5818239180"
+  ],
+  "tiny_training_1129/ming05_holdout/stress12_43.wav": [
+    "818540",
+    "1795923136.5096141510"
+  ],
+  "tiny_training_1129/\u6062\u590d\u7eed\u8bad\u9a8c\u8bc1.json": [
+    "574",
+    "1795923118.2980966660"
+  ],
+  "tiny_lora_1129/B/candidate.pt": [
+    "347121",
+    "1795923173.4806413990"
+  ],
+  "tiny_lora_1129/B/resume.pt": [
+    "1038109",
+    "1795923173.4846412940"
+  ],
+  "tiny_training_1129/B/L2Q4_1_B_s17.wav": [
+    "338732",
+    "1795923164.6008742300"
+  ],
+  "tiny_training_1129/B/L3Q1_2_B_s17.wav": [
+    "247004",
+    "1795923171.8846832090"
+  ],
+  "tiny_training_1129/B/L3Q3_1_B_s17.wav": [
+    "388124",
+    "1795923183.0523909770"
+  ],
+  "tiny_training_1129/B/L3Q4_2_B_s17.wav": [
+    "423404",
+    "1795923194.7600854400"
+  ],
+  "tiny_training_1129/B/L4Q2_2_B_s17.wav": [
+    "395180",
+    "1795923205.6918008990"
+  ],
+  "tiny_training_1129/holdout_sft/paper05_2.wav": [
+    "924380",
+    "1795923166.8528151350"
+  ],
+  "tiny_training_1129/holdout_sft/paper06_2.wav": [
+    "867932",
+    "1795923191.4201725180"
+  ],
+  "tiny_training_1129/holdout_sft/paper07_2.wav": [
+    "945548",
+    "1795923217.3914971470"
+  ],
+  "tiny_lora_1129/C/candidate.pt": [
+    "347121",
+    "1795923289.1496507230"
+  ],
+  "tiny_lora_1129/C/resume.pt": [
+    "1038109",
+    "1795923289.1536506210"
+  ],
+  "tiny_training_1129/B/L5Q1_1_B_s17.wav": [
+    "1121948",
+    "1795923235.9630165970"
+  ],
+  "tiny_training_1129/B/L5Q2_2_B_s17.wav": [
+    "395180",
+    "1795923247.1667276250"
+  ],
+  "tiny_training_1129/B/L5Q4_1_B_s17.wav": [
+    "910268",
+    "1795923272.0460883390"
+  ],
+  "tiny_training_1129/holdout_sft/paper08_2.wav": [
+    "804428",
+    "1795923239.5029252200"
+  ],
+  "tiny_training_1129/holdout_sft/paper09_2.wav": [
+    "910268",
+    "1795923264.7182762910"
+  ],
+  "tiny_training_1129/holdout_sft/paper10_2.wav": [
+    "987884",
+    "1795923292.0695761600"
+  ],
+  "tiny_training_1129/B/L6Q3_1_B_s17.wav": [
+    "1354796",
+    "1795923309.4251338420"
+  ],
+  "tiny_training_1129/C/L4Q3_1_C_s17.wav": [
+    "705644",
+    "1795923329.1486329300"
+  ],
+  "tiny_training_1129/holdout_sft/paper11_2.wav": [
+    "1058444",
+    "1795923321.7728200360"
+  ],
+  "tiny_training_1129/holdout_sft/paper12_2.wav": [
+    "910268",
+    "1795923347.0201806080"
+  ],
+  "tiny_lora_1129/A/candidate.pt": [
+    "347121",
+    "1795923557.8669396480"
+  ],
+  "tiny_training_1129/A/L1Q1_1_A_s17.wav": [
+    "388124",
+    "1795923412.7345293050"
+  ],
+  "tiny_training_1129/A/L1Q3_1_A_s17.wav": [
+    "155276",
+    "1795923417.2984152780"
+  ],
+  "tiny_training_1129/C/L6Q1_1_C_s17.wav": [
+    "1312460",
+    "1795923365.3477182280"
+  ],
+  "tiny_training_1129/C/L6Q4_1_C_s17.wav": [
+    "1312460",
+    "1795923401.8068026660"
+  ],
+  "tiny_training_1129/holdout_sft/paper13_2.wav": [
+    "1058444",
+    "1795923376.4194396060"
+  ],
+  "tiny_training_1129/holdout_sft/paper14_2.wav": [
+    "945548",
+    "1795923402.9747734250"
+  ],
+  "tiny_training_1129/A/L1Q4_1_A_s17.wav": [
+    "388124",
+    "1795923428.1781437770"
+  ],
+  "tiny_training_1129/A/L2Q2_1_A_s17.wav": [
+    "247004",
+    "1795923435.2899665470"
+  ],
+  "tiny_training_1129/A/L2Q3_1_A_s17.wav": [
+    "451628",
+    "1795923448.0016502390"
+  ],
+  "tiny_training_1129/A/L3Q1_1_A_s17.wav": [
+    "416348",
+    "1795923459.8013571550"
+  ],
+  "tiny_training_1129/A/L3Q2_1_A_s17.wav": [
+    "670364",
+    "1795923478.4888940060"
+  ],
+  "tiny_training_1129/A/L3Q4_1_A_s17.wav": [
+    "190556",
+    "1795923484.0407566430"
+  ],
+  "tiny_training_1129/holdout_sft/new03.wav": [
+    "331676",
+    "1795923470.8970820120"
+  ],
+  "tiny_training_1129/holdout_sft/new06.wav": [
+    "430460",
+    "1795923483.2247768250"
+  ],
+  "tiny_training_1129/holdout_sft/paper15_2.wav": [
+    "945548",
+    "1795923429.2861161530"
+  ],
+  "tiny_training_1129/holdout_sft/paper16_2.wav": [
+    "1143116",
+    "1795923461.4933151710"
+  ],
+  "tiny_training_1129/A/L4Q1_1_A_s17.wav": [
+    "684476",
+    "1795923503.0322875520"
+  ],
+  "tiny_training_1129/A/L4Q2_1_A_s17.wav": [
+    "282284",
+    "1795923511.1760867660"
+  ],
+  "tiny_training_1129/A/L4Q4_1_A_s17.wav": [
+    "839708",
+    "1795923534.6115101520"
+  ],
+  "tiny_training_1129/A/L5Q2_1_A_s17.wav": [
+    "465740",
+    "1795923547.3991962410"
+  ],
+  "tiny_training_1129/holdout_sft/new09.wav": [
+    "550412",
+    "1795923498.5443982940"
+  ],
+  "tiny_training_1129/holdout_sft/new12.wav": [
+    "853820",
+    "1795923522.6758036050"
+  ],
+  "tiny_training_1129/holdout_sft/stress12_29.wav": [
+    "910268",
+    "1795923547.9471828000"
+  ],
+  "tiny_lora_1129/A/resume.pt": [
+    "1038109",
+    "1795923557.8709395490"
+  ],
+  "tiny_training_1129/A/L5Q3_1_A_s17.wav": [
+    "1241900",
+    "1795923575.9504971310"
+  ],
+  "tiny_training_1129/A/L6Q2_1_A_s17.wav": [
+    "1573532",
+    "1795923608.7976957030"
+  ],
+  "tiny_training_1129/holdout_sft/paper01_1.wav": [
+    "1545308",
+    "1795923601.0458845700"
+  ],
+  "tiny_training_1129/holdout_sft/stress12_43.wav": [
+    "860876",
+    "1795923568.7466733000"
+  ],
+  "tiny_lora_1129/B/L1Q2_1_B_s17.wav": [
+    "254060",
+    "1795923620.1574192230"
+  ],
+  "tiny_lora_1129/B/L1Q3_2_B_s17.wav": [
+    "112940",
+    "1795923623.3093425700"
+  ],
+  "tiny_lora_1129/B/L2Q1_1_B_s17.wav": [
+    "416348",
+    "1795923634.1810783720"
+  ],
+  "tiny_lora_1129/B/L2Q2_2_B_s17.wav": [
+    "331676",
+    "1795923642.9448656200"
+  ],
+  "tiny_lora_1129/B/L2Q4_1_B_s17.wav": [
+    "338732",
+    "1795923651.8406498600"
+  ],
+  "tiny_lora_1129/B/L3Q1_2_B_s17.wav": [
+    "247004",
+    "1795923658.3684916570"
+  ],
+  "tiny_lora_1129/B/L3Q3_1_B_s17.wav": [
+    "388124",
+    "1795923668.5722445750"
+  ],
+  "tiny_lora_1129/holdout_sft/paper02_1.wav": [
+    "1157228",
+    "1795923644.2048350480"
+  ],
+  "tiny_lora_1129/holdout_sft/paper04_1.wav": [
+    "1213676",
+    "1795923676.4320544210"
+  ],
+  "tiny_training_1129/holdout_sft/paper03_1.wav": [
+    "1432412",
+    "1795923635.0410574860"
+  ],
+  "tiny_training_1129/holdout_sft/paper05_1.wav": [
+    "1383020",
+    "1795923670.6841934660"
+  ],
+  "tiny_lora_1129/B/L3Q4_2_B_s17.wav": [
+    "430460",
+    "1795923679.8319722100"
+  ],
+  "tiny_lora_1129/B/L4Q2_2_B_s17.wav": [
+    "374012",
+    "1795923689.6677345320"
+  ],
+  "tiny_lora_1129/B/L5Q1_1_B_s17.wav": [
+    "1129004",
+    "1795923718.7590328290"
+  ],
+  "tiny_lora_1129/B/L5Q2_2_B_s17.wav": [
+    "395180",
+    "1795923729.1507826210"
+  ],
+  "tiny_lora_1129/holdout_sft/paper06_1.wav": [
+    "1100780",
+    "1795923705.4833528140"
+  ],
+  "tiny_lora_1129/holdout_sft/paper08_1.wav": [
+    "1263068",
+    "1795923738.4105598610"
+  ],
+  "tiny_training_1129/holdout_sft/paper07_1.wav": [
+    "1375964",
+    "1795923706.1113376690"
+  ],
+  "tiny_training_1129/holdout_sft/paper09_1.wav": [
+    "1488860",
+    "1795923744.2544193690"
+  ],
+  "tiny_lora_1129/B/L5Q4_1_B_s17.wav": [
+    "882044",
+    "1795923751.8662364780"
+  ],
+  "tiny_lora_1129/B/L6Q3_1_B_s17.wav": [
+    "1383020",
+    "1795923787.4173838100"
+  ],
+  "tiny_lora_1129/C/L4Q3_1_C_s17.wav": [
+    "684476",
+    "1795923805.2569568500"
+  ],
+  "tiny_lora_1129/holdout_sft/paper10_1.wav": [
+    "1291292",
+    "1795923772.4257430720"
+  ],
+  "tiny_lora_1129/holdout_sft/paper12_1.wav": [
+    "1157228",
+    "1795923802.7730162630"
+  ],
+  "tiny_training_1129/holdout_sft/paper11_1.wav": [
+    "1375964",
+    "1795923779.6615696180"
+  ],
+  "tiny_lora_1129/C/L6Q1_1_C_s17.wav": [
+    "1312460",
+    "1795923838.8761537950"
+  ],
+  "tiny_lora_1129/holdout_sft/new02.wav": [
+    "303452",
+    "1795923872.1073619070"
+  ],
+  "tiny_lora_1129/holdout_sft/paper14_1.wav": [
+    "1248956",
+    "1795923835.1882417910"
+  ],
+  "tiny_lora_1129/holdout_sft/paper16_1.wav": [
+    "1100780",
+    "1795923863.8275590420"
+  ],
+  "tiny_training_1129/holdout_sft/new01.wav": [
+    "331676",
+    "1795923856.1837411340"
+  ],
+  "tiny_training_1129/holdout_sft/new04.wav": [
+    "493964",
+    "1795923868.9114379860"
+  ],
+  "tiny_training_1129/holdout_sft/paper13_1.wav": [
+    "1291292",
+    "1795923812.9887719840"
+  ],
+  "tiny_training_1129/holdout_sft/paper15_1.wav": [
+    "1340684",
+    "1795923847.5279474500"
+  ],
+  "tiny_lora_1129/A/L1Q1_1_A_s17.wav": [
+    "444572",
+    "1795923884.9750557550"
+  ],
+  "tiny_lora_1129/A/L1Q3_1_A_s17.wav": [
+    "162332",
+    "1795923889.8789391490"
+  ],
+  "tiny_lora_1129/A/L1Q4_1_A_s17.wav": [
+    "381068",
+    "1795923899.8827013920"
+  ],
+  "tiny_lora_1129/A/L2Q2_1_A_s17.wav": [
+    "275228",
+    "1795923907.2185271390"
+  ],
+  "tiny_lora_1129/A/L2Q3_1_A_s17.wav": [
+    "451628",
+    "1795923918.9662482540"
+  ],
+  "tiny_lora_1129/A/L3Q1_1_A_s17.wav": [
+    "409292",
+    "1795923929.6819940450"
+  ],
+  "tiny_lora_1129/C/L6Q4_1_C_s17.wav": [
+    "1340684",
+    "1795923873.3833315370"
+  ],
+  "tiny_lora_1129/holdout_sft/new05.wav": [
+    "564524",
+    "1795923887.0470064840"
+  ],
+  "tiny_lora_1129/holdout_sft/new08.wav": [
+    "536300",
+    "1795923901.5226624300"
+  ],
+  "tiny_lora_1129/holdout_sft/new11.wav": [
+    "585692",
+    "1795923917.1142922050"
+  ],
+  "tiny_lora_1129/holdout_sft/stress05_29.wav": [
+    "557468",
+    "1795923931.9739396940"
+  ],
+  "tiny_training_1129/holdout_sft/new07.wav": [
+    "698588",
+    "1795923887.0470064840"
+  ],
+  "tiny_training_1129/holdout_sft/new10.wav": [
+    "846764",
+    "1795923909.4424743280"
+  ],
+  "tiny_training_1129/holdout_sft/stress07_29.wav": [
+    "670364",
+    "1795923926.9940577950"
+  ],
+  "tiny_lora_1129/A/L3Q2_1_A_s17.wav": [
+    "698588",
+    "1795923947.0615820950"
+  ],
+  "tiny_lora_1129/A/L3Q4_1_A_s17.wav": [
+    "190556",
+    "1795923951.1414854500"
+  ],
+  "tiny_lora_1129/A/L4Q1_1_A_s17.wav": [
+    "698588",
+    "1795923965.5971432060"
+  ],
+  "tiny_lora_1129/A/L4Q2_1_A_s17.wav": [
+    "282284",
+    "1795923971.6450001040"
+  ],
+  "tiny_lora_1129/A/L4Q4_1_A_s17.wav": [
+    "867932",
+    "1795923989.3965803480"
+  ],
+  "tiny_lora_1129/holdout_sft/paper01_2.wav": [
+    "839708",
+    "1795923964.8691604350"
+  ],
+  "tiny_lora_1129/holdout_sft/paper02_2.wav": [
+    "853820",
+    "1795923983.3367235940"
+  ],
+  "tiny_lora_1129/holdout_sft/stress05_43.wav": [
+    "564524",
+    "1795923946.6615915720"
+  ],
+  "tiny_training_1129/holdout_sft/run.jsonl": [
+    "23020",
+    "1795923944.4736434110"
+  ],
+  "tiny_training_1129/holdout_sft/stress07_43.wav": [
+    "670364",
+    "1795923944.4736434110"
+  ],
+  "tiny_lora_1129/A/L5Q2_1_A_s17.wav": [
+    "472796",
+    "1795923999.2683470930"
+  ],
+  "tiny_lora_1129/A/L5Q3_1_A_s17.wav": [
+    "1319516",
+    "1795924027.7956737120"
+  ],
+  "tiny_lora_1129/A/L6Q2_1_A_s17.wav": [
+    "1608812",
+    "1795924060.9588921060"
+  ],
+  "tiny_lora_1129/holdout_sft/paper03_2.wav": [
+    "804428",
+    "1795924000.5403170470"
+  ],
+  "tiny_lora_1129/holdout_sft/paper04_2.wav": [
+    "952604",
+    "1795924020.9398354530"
+  ],
+  "tiny_lora_1129/holdout_sft/paper05_2.wav": [
+    "917324",
+    "1795924040.5553728360"
+  ],
+  "tiny_lora_1129/holdout_sft/paper06_2.wav": [
+    "832652",
+    "1795924058.5469489100"
+  ],
+  "tiny_lora_1129/holdout_sft/paper07_2.wav": [
+    "973772",
+    "1795924077.8024955990"
+  ],
+  "tiny_lora_1129/holdout_sft/paper08_2.wav": [
+    "769148",
+    "1795924092.8467562460"
+  ],
+  "tiny_lora_1129/holdout_sft/paper09_2.wav": [
+    "952604",
+    "1795924111.6077281640"
+  ],
+  "tiny_lora_1129/holdout_sft/paper10_2.wav": [
+    "966716",
+    "1795924130.5926686010"
+  ],
+  "tiny_lora_1129/holdout_sft/paper11_2.wav": [
+    "1037276",
+    "1795924150.7336206800"
+  ],
+  "tiny_lora_1129/holdout_sft/paper12_2.wav": [
+    "804428",
+    "1795924166.6343403080"
+  ],
+  "tiny_lora_1129/holdout_sft/paper13_2.wav": [
+    "1037276",
+    "1795924187.0192230690"
+  ],
+  "tiny_lora_1129/holdout_sft/new03.wav": [
+    "331676",
+    "1795924252.7617845640"
+  ],
+  "tiny_lora_1129/holdout_sft/new06.wav": [
+    "430460",
+    "1795924261.5180948260"
+  ],
+  "tiny_lora_1129/holdout_sft/paper14_2.wav": [
+    "917324",
+    "1795924205.1479718290"
+  ],
+  "tiny_lora_1129/holdout_sft/paper15_2.wav": [
+    "973772",
+    "1795924224.1927229840"
+  ],
+  "tiny_lora_1129/holdout_sft/paper16_2.wav": [
+    "1114892",
+    "1795924246.0215409850"
+  ],
+  "tiny_lora_1129/holdout_sft/new09.wav": [
+    "571580",
+    "1795924272.8864874070"
+  ],
+  "tiny_lora_1129/holdout_sft/new12.wav": [
+    "882044",
+    "1795924290.0710593850"
+  ],
+  "tiny_lora_1129/holdout_sft/stress12_29.wav": [
+    "860876",
+    "1795924306.9235959700"
+  ],
+  "tiny_lora_1129/holdout_sft/stress12_43.wav": [
+    "860876",
+    "1795924324.1561205470"
+  ],
+  "tiny_lora_1129/holdout_sft/paper01_1.wav": [
+    "1580588",
+    "1795924354.6169906370"
+  ],
+  "tiny_lora_1129/holdout_sft/paper03_1.wav": [
+    "1467692",
+    "1795924383.0297395950"
+  ],
+  "tiny_lora_1129/holdout_sft/paper05_1.wav": [
+    "1432412",
+    "1795924410.6664132580"
+  ],
+  "tiny_lora_1129/holdout_sft/paper07_1.wav": [
+    "1375964",
+    "1795924437.0270080820"
+  ],
+  "tiny_lora_1129/holdout_sft/paper09_1.wav": [
+    "1517084",
+    "1795924465.9876106520"
+  ],
+  "tiny_lora_1129/holdout_sft/paper11_1.wav": [
+    "1460636",
+    "1795924494.0081456020"
+  ],
+  "tiny_lora_1129/holdout_sft/new01.wav": [
+    "331676",
+    "1795924552.9531278070"
+  ],
+  "tiny_lora_1129/holdout_sft/new04.wav": [
+    "501020",
+    "1795924562.8012741490"
+  ],
+  "tiny_lora_1129/holdout_sft/new07.wav": [
+    "698588",
+    "1795924576.3094670500"
+  ],
+  "tiny_lora_1129/holdout_sft/paper13_1.wav": [
+    "1319516",
+    "1795924519.4805930270"
+  ],
+  "tiny_lora_1129/holdout_sft/paper15_1.wav": [
+    "1404188",
+    "1795924546.4210280240"
+  ],
+  "tiny_lora_1129/holdout_sft/new10.wav": [
+    "860876",
+    "1795924593.0216934940"
+  ],
+  "tiny_lora_1129/holdout_sft/run.jsonl": [
+    "23033",
+    "1795924619.7580286710"
+  ],
+  "tiny_lora_1129/holdout_sft/stress07_29.wav": [
+    "705644",
+    "1795924606.7818700760"
+  ],
+  "tiny_lora_1129/holdout_sft/stress07_43.wav": [
+    "670364",
+    "1795924619.7580286710"
+  ],
+  "tiny_training_1129/single_request/single_0.wav": [
+    "331676",
+    "1795924657.1584444860"
+  ],
+  "tiny_training_1129/single_request/single_request_results.jsonl": [
+    "8330",
+    "1795926208.6093035840"
+  ],
+  "tiny_training_1129/single_request/single_253.86.wav": [
+    "42336044",
+    "1795925437.4632705310"
+  ],
+  "tiny_training_1129/single_request/single_381.0.wav": [
+    "42336044",
+    "1795926208.5533065160"
+  ]
+}

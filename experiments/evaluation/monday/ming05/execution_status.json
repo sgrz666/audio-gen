@@ -1,0 +1,23 @@
+{
+  "stage": "generation_and_machine_screening_complete",
+  "install_session": 68332,
+  "weight_download_session": 26357,
+  "tokenizer_download_session": 87075,
+  "inference_started": true,
+  "next_action": "Human listening review and report/package integration",
+  "install_completed": true,
+  "tokenizer_files_completed": true,
+  "import_check_session": 16557,
+  "import_check": "passed",
+  "import_log": "evaluation/monday/ming05/import_check_2.log",
+  "runner": "scripts/run_monday_ming.py",
+  "protocol": "evaluation/monday/ming05/protocol.json",
+  "weight_download_completed": true,
+  "weight_download_exit_code": 0,
+  "active_session_id": null,
+  "log": "evaluation/monday/ming05/run.log",
+  "updated_at": "2026-11-13T01:38:56.314464+08:00",
+  "observed_attempts": 36,
+  "generation_exit_code": 0,
+  "asr_exit_code": 0
+}

@@ -1,0 +1,12 @@
+{
+  "device": "cpu",
+  "name": "B_04_材料",
+  "text": "博物馆预约。陈列馆上午只接待预约团队。个人参观者可以在下午一点以后到前台领取免费门票，每人凭有效证件领取一张，当日有效。",
+  "role": "B",
+  "seed": 17,
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 15.52,
+  "sha256": "ecccfcb7f61c3b1c97b48d1a52e274d8d929e9a1bb769b393fd35d2ca2236da3",
+  "status": "generated"
+}

@@ -1,0 +1,12 @@
+{
+  "repair_generated": 33,
+  "diagnostic_generated": 54,
+  "repair_asr_exact": 15,
+  "diagnostic_asr_exact": 45,
+  "all_hashes_verified": true,
+  "fullscale_samples": 19,
+  "candidate_seconds": 443.36,
+  "candidate_segment_seconds": 403.35999999999996,
+  "candidate_sha256": "9302a10fc5b809ef48ce984bf13408a767f8497be92df6d46813ba8ba512906c",
+  "human_review": "pending"
+}

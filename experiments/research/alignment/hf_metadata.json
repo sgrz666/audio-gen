@@ -1,0 +1,86 @@
+{
+  "_id": "65bba8d00889ba9b2e0889a3",
+  "id": "funasr/fa-zh",
+  "private": false,
+  "tags": [
+    "license:other",
+    "region:us"
+  ],
+  "downloads": 821,
+  "likes": 9,
+  "modelId": "funasr/fa-zh",
+  "author": "funasr",
+  "sha": "d7701644d6e336f093501241beca010519c0986f",
+  "lastModified": "2026-06-19T09:39:24.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "other",
+    "license_name": "model-license",
+    "license_link": "https://github.com/alibaba-damo-academy/FunASR"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "c2317fb6f492a433bd233392f395123b540a8d98",
+      "size": 1606
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "90afadb5dc21a2c32dad534f3002f8c360039c89",
+      "size": 10889
+    },
+    {
+      "rfilename": "am.mvn",
+      "blobId": "681910cd1ab6458b61474cdbf0d1ac5e810f7b0d",
+      "size": 11203
+    },
+    {
+      "rfilename": "config.yaml",
+      "blobId": "b1379de787be8ccefb848244b7186bf55cb6856b",
+      "size": 2455
+    },
+    {
+      "rfilename": "configuration.json",
+      "blobId": "7317979a3b28d4ef65a3a162f31a875c3820e832",
+      "size": 448
+    },
+    {
+      "rfilename": "example/asr_example.wav",
+      "blobId": "67189f1426607e96c19735ac5defa2c2c3f875ec",
+      "size": 144770
+    },
+    {
+      "rfilename": "example/text.txt",
+      "blobId": "179fc4ecb890f9352dc1531163ff9fc4500ef1ad",
+      "size": 43
+    },
+    {
+      "rfilename": "model.pt",
+      "blobId": "3de9441bfb03bf04e1032d790ae64fa3342171e2",
+      "size": 158469618,
+      "lfs": {
+        "sha256": "f34ede558af831fb504206b25f1c2f27ca2f77753c26c4dd38d03323153b6f73",
+        "size": 158469618,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "seg_dict",
+      "blobId": "fb19e07f2870b09b08226a42d7d5d6d26a3f3a16",
+      "size": 8287834
+    },
+    {
+      "rfilename": "tokens.json",
+      "blobId": "f8bc9c31ab1ba458aee5423fa24164958153f923",
+      "size": 93676
+    }
+  ],
+  "spaces": [
+    "FunAudioLLM/Fun-CineForge-Demo"
+  ],
+  "createdAt": "2024-02-01T14:21:04.000Z",
+  "usedStorage": 158469618
+}

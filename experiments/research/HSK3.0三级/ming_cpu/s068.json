@@ -1,0 +1,1 @@
+{"role": "C", "text": "那里秋季的天气怎么样", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 591, "used": 31}, "budget_reached": false, "sha256": "fa2502a4b87f19dfead0a003333243eadabf75cffeb1c4f9dabbd43677345158"}

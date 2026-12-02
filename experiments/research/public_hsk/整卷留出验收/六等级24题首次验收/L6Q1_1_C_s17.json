@@ -1,0 +1,12 @@
+{
+  "name": "L6Q1_1_C_s17",
+  "text": "研究人员比较了两种包装的销售情况。新包装上市时销量确实上升，但同一周商店也开始打折。仅凭这组数据，还无法断定顾客是被包装吸引来的。",
+  "role": "C",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 14.08,
+  "sha256": "eb16220518614bbd0ba947f35dab14e84edf2e3e7dff1130cca03f05b400afbd",
+  "status": "generated"
+}

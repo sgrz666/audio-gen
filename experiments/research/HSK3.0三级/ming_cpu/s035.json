@@ -1,0 +1,1 @@
+{"role": "C", "text": "男的想去哪里", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 592, "used": 22}, "budget_reached": false, "sha256": "146ee84d5e3117c0f71c19d69ee354e86a67478b9f01b8749777cd2c4dc6f20f"}

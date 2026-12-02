@@ -1,0 +1,1 @@
+{"role": "B", "text": "好你一定要注意安全下飞机了告诉我一声", "device": "cuda", "seed": 17, "reference": "HSK5-3_Q13_U02", "cache_limit": 768, "steps": {"available": 589, "used": 59}, "budget_reached": false, "sha256": "880c822851b0a2cf2718753ce2b6aed961ed74e68e069ecfa5e7dfa478add470"}

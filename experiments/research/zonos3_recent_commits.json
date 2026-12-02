@@ -1,0 +1,1232 @@
+[
+  {
+    "sha": "3a294675a06dd496242e8dbdf2232116a874f67a",
+    "node_id": "C_kwDOVcUGf9oAKDNhMjk0Njc1YTA2ZGQ0OTYyNDJlOGRiZGYyMjMyMTE2YTg3NGY2N2E",
+    "commit": {
+      "author": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-12T07:14:44Z"
+      },
+      "committer": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-12T07:14:44Z"
+      },
+      "message": "ggml CI: the Windows fake ffmpeg expects audio_decode_file's -t argument\n\nWith the Windows build passing (3e4e678), the job reached its ffmpeg\nprocess-launch test for the first time: \"fake-ffmpeg: expected 12 arguments,\ngot 14\". audio_decode_file has passed -t <max_seconds> (default 60) since the\nmonorepo import; tests/fake-ffmpeg.cpp's expected command line now has it.\nlinux-cpu, linux-vulkan, linux-app and macos-metal pass on 3e4e678.",
+      "tree": {
+        "sha": "dc02c6960ed9cec6105aba53d1ea604050b516f9",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/trees/dc02c6960ed9cec6105aba53d1ea604050b516f9"
+      },
+      "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/commits/3a294675a06dd496242e8dbdf2232116a874f67a",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/3a294675a06dd496242e8dbdf2232116a874f67a",
+    "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/3a294675a06dd496242e8dbdf2232116a874f67a",
+    "comments_url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/3a294675a06dd496242e8dbdf2232116a874f67a/comments",
+    "author": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "3e4e678e354c0040eba50d6f293cc0edcf57f5a4",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/3e4e678e354c0040eba50d6f293cc0edcf57f5a4",
+        "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/3e4e678e354c0040eba50d6f293cc0edcf57f5a4"
+      }
+    ]
+  },
+  {
+    "sha": "3e4e678e354c0040eba50d6f293cc0edcf57f5a4",
+    "node_id": "C_kwDOVcUGf9oAKDNlNGU2NzhlMzU0YzAwNDBlYmE1MGQ2ZjI5M2NjMGVkY2Y1N2Y1YTQ",
+    "commit": {
+      "author": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-12T07:02:17Z"
+      },
+      "committer": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-12T07:02:17Z"
+      },
+      "message": "ggml CI: prefix-stream builds with MSVC; health waits cover the macOS warmup\n\nWhat 43bac93 uncovered on the next run (linux-cpu, linux-vulkan and\nlinux-app now pass):\n\n- windows-vulkan: tests/prefix-stream.cpp named its codebook count NCB, a\n  typedef of <windows.h> (nb30.h, reached through httplib.h): C2377. It is\n  N_CB now. A MinGW-w64 -fsyntax-only pass over every src/ and tests/ file\n  against the Windows headers finds nothing else.\n- macos-metal: readme-commands.sh gave the server 20 s to answer /v2/health.\n  On the 3-vCPU macos-15 runner its warmup (backbone ladder, plus the ZAC\n  warmup of 2 decoders x 4 lanes since e7077ca loads zac.gguf too) took\n  longer; the log shows each lane's warmup decode at ~10 s. Both health\n  waits (readme-commands.sh, launcher-smoke.sh) allow 120 s; a crashed\n  server still fails at once through the kill -0 check.",
+      "tree": {
+        "sha": "43aa8558532af458f79d296b52d5540987159213",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/trees/43aa8558532af458f79d296b52d5540987159213"
+      },
+      "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/commits/3e4e678e354c0040eba50d6f293cc0edcf57f5a4",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/3e4e678e354c0040eba50d6f293cc0edcf57f5a4",
+    "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/3e4e678e354c0040eba50d6f293cc0edcf57f5a4",
+    "comments_url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/3e4e678e354c0040eba50d6f293cc0edcf57f5a4/comments",
+    "author": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "43bac93046ac9e310f8883f6871839399ff89090",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/43bac93046ac9e310f8883f6871839399ff89090",
+        "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/43bac93046ac9e310f8883f6871839399ff89090"
+      }
+    ]
+  },
+  {
+    "sha": "43bac93046ac9e310f8883f6871839399ff89090",
+    "node_id": "C_kwDOVcUGf9oAKDQzYmFjOTMwNDZhYzllMzEwZjg4ODNmNjg3MTgzOTM5OWZmODkwOTA",
+    "commit": {
+      "author": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-12T06:20:10Z"
+      },
+      "committer": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-12T06:20:10Z"
+      },
+      "message": "ggml CI: green on every job (MSVC member name, portable x86 builds, CPU smoke)\n\nEvery ggml job on main had failed since the monorepo import, so pull requests\n(#2) inherited red checks they did not cause:\n\n- windows-vulkan: zonos3_align_probe::head has a member named head, which\n  MSVC rejects (C2461). The nested type is now probe_head.\n- linux-cpu, linux-vulkan: Configure used ggml's default -march=native, so the\n  ccache and build-tree caches carried code for whichever runner filled them;\n  on runners without its extensions the smoke and README tests died of\n  SIGILL (exit 132, \"q8 backbone loading\"). The release archives had the same\n  problem on users' machines. Every Configure passes -DGGML_NATIVE=OFF\n  (AVX2), and the build-tree cache keys get -v2- because a restored\n  CMakeCache.txt keeps its cached GGML_NATIVE/GGML_AVX* options.\n- macos-metal: the dummy-model smoke run used the Apple Silicon default,\n  Metal, which aborts on the runner (exit 134); it now passes --cpu like\n  tests/readme-commands.sh and the step's own comment.\n\nThe smoke runs capture the exit code with `|| rc=$?`: under bash -e the old\n`out=$(...); rc=$?` exited before printing the failure.",
+      "tree": {
+        "sha": "ffe790dd7ee0cc40e22c54fb46e2982f5000f7b1",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/trees/ffe790dd7ee0cc40e22c54fb46e2982f5000f7b1"
+      },
+      "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/commits/43bac93046ac9e310f8883f6871839399ff89090",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/43bac93046ac9e310f8883f6871839399ff89090",
+    "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/43bac93046ac9e310f8883f6871839399ff89090",
+    "comments_url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/43bac93046ac9e310f8883f6871839399ff89090/comments",
+    "author": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "4c66ceac5a5004dafd852f42674a6c38f657c7cd",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/4c66ceac5a5004dafd852f42674a6c38f657c7cd",
+        "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/4c66ceac5a5004dafd852f42674a6c38f657c7cd"
+      }
+    ]
+  },
+  {
+    "sha": "4c66ceac5a5004dafd852f42674a6c38f657c7cd",
+    "node_id": "C_kwDOVcUGf9oAKDRjNjZjZWFjNWE1MDA0ZGFmZDg1MmY0MjY3NGE2YzM4ZjY1N2M3Y2Q",
+    "commit": {
+      "author": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-12T00:15:00Z"
+      },
+      "committer": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-12T00:15:00Z"
+      },
+      "message": "GGUF backbones are backbone-*.gguf: the Hub card showed the speaker encoder\n\nThe Zyphra/ZONOS3-Mini card read \"GGUF \u00b7 11.3M params \u00b7 mect_spk\": the Hub\nindexes one GGUF per repo (the shallowest path, then case-insensitive name\norder), and in gguf/ spk-encoder.gguf sorted before zonos3-ptq.gguf. The Hub\nrepo renamed the backbones to gguf/backbone-ptq.gguf and\ngguf/backbone-ptq-edit.gguf (commit 7146a68, same LFS blobs); the card now\nreads 0.9B params, zonos3.\n\nEvery zonos3-<quant>.gguf name follows (backbone-ptq, -ptq-edit, -qat, -f16,\n-q8_0, ...): the launchers (start-zonos3.sh/.ps1 look for\nbackbone-<quant>.gguf), ggml missing-model hints and the app's placeholder, the\nMLX serve.sh default, the web export/check/golden scripts, the web worker's\n/v1/models root (and the committed studio/dist worker, that literal only), the\nparity tests' defaults and every doc. docs/release_checkpoints.md records the\nnaming rule; servers/ggml/README.md tells holders of older downloads to rename\nthem.\n\nChecked: launcher-smoke.sh and readme-commands.sh pass; the launcher serves\nthe real release backbone as models/backbone-ptq.gguf (/v1/models root\nbackbone-ptq.gguf, /v2/generate -> WAV).",
+      "tree": {
+        "sha": "458cdfe258132f79abbcb1b70c2dc038db6312c6",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/trees/458cdfe258132f79abbcb1b70c2dc038db6312c6"
+      },
+      "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/commits/4c66ceac5a5004dafd852f42674a6c38f657c7cd",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/4c66ceac5a5004dafd852f42674a6c38f657c7cd",
+    "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/4c66ceac5a5004dafd852f42674a6c38f657c7cd",
+    "comments_url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/4c66ceac5a5004dafd852f42674a6c38f657c7cd/comments",
+    "author": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "f7d432f0025dc5177eb1c8d0d3e58bb2fbf9452a",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/f7d432f0025dc5177eb1c8d0d3e58bb2fbf9452a",
+        "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/f7d432f0025dc5177eb1c8d0d3e58bb2fbf9452a"
+      }
+    ]
+  },
+  {
+    "sha": "f7d432f0025dc5177eb1c8d0d3e58bb2fbf9452a",
+    "node_id": "C_kwDOVcUGf9oAKGY3ZDQzMmYwMDI1ZGM1MTc3ZWIxYzhkMGQzZTU4YmIyZmJmOTQ1MmE",
+    "commit": {
+      "author": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-11T23:26:14Z"
+      },
+      "committer": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-11T23:26:14Z"
+      },
+      "message": "LACI: text done needs the reading at EOS; boost the stop token after it\n\nTwo changes to where a LACI take ends, in the Python, C++ and TS sessions and\nevery sampler (sgl, mlx, ggml, web, reference):\n\n- The text counts as done only once the reading has reached the last text\n  token, not just once the last bin got its pace-prior share. With two bins\n  that share could fill a second before the end was spoken, and the 1 s tail\n  then clipped the last word of slow sentences.\n- Six rows after the text is done (LaciConfig.stop_boost_delay), the sampler\n  adds 3 (stop_boost) to the stop token's logit in every codebook before the\n  sampling filters (LaciSession.stop_boost). Takes that run on past the text\n  with a few extra words, mostly with speaker embeddings whose stop\n  probability there is ~0.02 instead of ~1, now end at their next likely stop.\n\nParity: a slow_two_bins replay trace; the replay drivers record the first\nboosted step (boost_step) and the expected fixtures add it.\n\nLive A/B on the local MLX server, 1800 LACI takes per rule (30 voices,\nembedding + reference, 10 texts, 3 seeds), Qwen3-ASR: exact takes 1472 ->\n1518 (48 better, 3 worse); embedding takes with extra words 177 -> 141;\nreference-clip sentences with a clipped or garbled end 9 -> 4.",
+      "tree": {
+        "sha": "20f4cbfe490543a6b9547e94dd2988989659b09c",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/trees/20f4cbfe490543a6b9547e94dd2988989659b09c"
+      },
+      "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/commits/f7d432f0025dc5177eb1c8d0d3e58bb2fbf9452a",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/f7d432f0025dc5177eb1c8d0d3e58bb2fbf9452a",
+    "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/f7d432f0025dc5177eb1c8d0d3e58bb2fbf9452a",
+    "comments_url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/f7d432f0025dc5177eb1c8d0d3e58bb2fbf9452a/comments",
+    "author": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "f9863b31d0af6f4390bba183a0c9231601b70d61",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/f9863b31d0af6f4390bba183a0c9231601b70d61",
+        "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/f9863b31d0af6f4390bba183a0c9231601b70d61"
+      }
+    ]
+  },
+  {
+    "sha": "f9863b31d0af6f4390bba183a0c9231601b70d61",
+    "node_id": "C_kwDOVcUGf9oAKGY5ODYzYjMxZDBhZjZmNDM5MGJiYTE4M2EwYzkyMzE2MDFiNzBkNjE",
+    "commit": {
+      "author": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-11T07:16:51Z"
+      },
+      "committer": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-11T07:16:51Z"
+      },
+      "message": "Space: a LACI take's GPU-time estimate is a plain take's again",
+      "tree": {
+        "sha": "1e68532b6d81d95a7a982c12fbe2cf378f1f2a2e",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/trees/1e68532b6d81d95a7a982c12fbe2cf378f1f2a2e"
+      },
+      "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/commits/f9863b31d0af6f4390bba183a0c9231601b70d61",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/f9863b31d0af6f4390bba183a0c9231601b70d61",
+    "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/f9863b31d0af6f4390bba183a0c9231601b70d61",
+    "comments_url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/f9863b31d0af6f4390bba183a0c9231601b70d61/comments",
+    "author": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "31d09b9bd45e4c0e332b40b8f96a44097bd980e4",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/31d09b9bd45e4c0e332b40b8f96a44097bd980e4",
+        "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/31d09b9bd45e4c0e332b40b8f96a44097bd980e4"
+      }
+    ]
+  },
+  {
+    "sha": "31d09b9bd45e4c0e332b40b8f96a44097bd980e4",
+    "node_id": "C_kwDOVcUGf9oAKDMxZDA5YjliZDQ1ZTRjMGUzMzJiNDBiOGY5NmE0NDA5N2JkOTgwZTQ",
+    "commit": {
+      "author": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-11T07:10:04Z"
+      },
+      "committer": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-11T07:10:04Z"
+      },
+      "message": "Space: LACI on the alignment heads, streamed or whole\n\nThe Space loaded no LACI heads, so /v2/capabilities.laci_languages was empty\nand the studio and lite page hid their LACI select. deploy.py now ships\nassets/laci_heads/ as laci_heads/, and app.py loads them for every language\n(discover_laci_heads, as LACI_ALL=1 does), which also lets painted spans\nfollow the reading. A LACI take's GPU-time estimate doubles like a guided one.\n\nThe reference synth decoded every LACI take whole at the end. It now follows\nthe request's resolved decode like the servers: a progressive request streams\nthe rows its LaciSession commits through the prefix decoder, a whole one\ndecodes once when final.",
+      "tree": {
+        "sha": "70417f93f5158d90d7c754ada2263c6894724ec9",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/trees/70417f93f5158d90d7c754ada2263c6894724ec9"
+      },
+      "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/commits/31d09b9bd45e4c0e332b40b8f96a44097bd980e4",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/31d09b9bd45e4c0e332b40b8f96a44097bd980e4",
+    "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/31d09b9bd45e4c0e332b40b8f96a44097bd980e4",
+    "comments_url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/31d09b9bd45e4c0e332b40b8f96a44097bd980e4/comments",
+    "author": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "87d1bacf5be9d45b1766b14bff0ce5cea5941428",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/87d1bacf5be9d45b1766b14bff0ce5cea5941428",
+        "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/87d1bacf5be9d45b1766b14bff0ce5cea5941428"
+      }
+    ]
+  },
+  {
+    "sha": "87d1bacf5be9d45b1766b14bff0ce5cea5941428",
+    "node_id": "C_kwDOVcUGf9oAKDg3ZDFiYWNmNWJlOWQ0NWIxNzY2YjE0YmZmMGNlNWNlYTU5NDE0Mjg",
+    "commit": {
+      "author": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-11T01:41:28Z"
+      },
+      "committer": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-11T06:37:29Z"
+      },
+      "message": "Text normalizer: the Python servers install zyphra-textnorm from PyPI\n\nOnly the ggml server builds the third_party/zyphra-textnorm submodule (its C\nlibrary, with cargo). The uv workspace, the MLX and sgl servers and the Space\ninstall the zyphra-textnorm==0.1.0 wheel from PyPI (abi3 wheels for Linux,\nmacOS and Windows), so uv sync needs neither cargo nor the submodule.\n\n- model/pyproject.toml pins zyphra-textnorm==0.1.0; the root pyproject drops\n  its path source; uv.lock takes the registry entry.\n- The submodule moves to the v0.1.0 tag (342e8f9; only the repo's docs and CI\n  changed since 2c47f74), the release the PyPI wheel was built from.\n- servers/space: requirements.txt installs the PyPI wheel; deploy.py no longer\n  builds one in Docker.\n- README, NOTICE, docs/structures.md and the MLX README: Rust and the\n  submodule are prerequisites of the ggml server only.",
+      "tree": {
+        "sha": "52bca0a554a529a9de13b6eb4aa3ced431d80bfb",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/trees/52bca0a554a529a9de13b6eb4aa3ced431d80bfb"
+      },
+      "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/commits/87d1bacf5be9d45b1766b14bff0ce5cea5941428",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/87d1bacf5be9d45b1766b14bff0ce5cea5941428",
+    "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/87d1bacf5be9d45b1766b14bff0ce5cea5941428",
+    "comments_url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/87d1bacf5be9d45b1766b14bff0ce5cea5941428/comments",
+    "author": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "1a487241568d3be5725d77b79d0d838fb3e7d4bf",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/1a487241568d3be5725d77b79d0d838fb3e7d4bf",
+        "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/1a487241568d3be5725d77b79d0d838fb3e7d4bf"
+      }
+    ]
+  },
+  {
+    "sha": "1a487241568d3be5725d77b79d0d838fb3e7d4bf",
+    "node_id": "C_kwDOVcUGf9oAKDFhNDg3MjQxNTY4ZDNiZTU3MjVkNzdiNzlkMGQ4MzhmYjNlN2Q0YmY",
+    "commit": {
+      "author": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-11T01:41:50Z"
+      },
+      "committer": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-11T01:41:50Z"
+      },
+      "message": "LACI: the decode picks the commit rule; Studio and lite LACI select\n\nA progressive (prefix) decode streams LACI rows once no rollback can change\nthem, as before. A whole decode (stream: false, stream_decode whole, offline\ngenerate, plugin takes) now holds every row until the result is final\n(LaciSession.hold), so no rollback is ever clamped. Same rule in the Python,\nC++ and TS sessions; every server and the reference derive it from the\nresolved decode; new stall_held parity trace.\n\nStudio: per-project LACI setting (Off / On, streamed / On, whole take) in\nProject settings when the server has alignment heads; it wins over tag\nguidance, marks takes \"LACI changed\", shows on the Direct rail and in the MCP\nstatus. Lite: the same select under Advanced.",
+      "tree": {
+        "sha": "4992daa1bc4ec81af209902dc26943ad8139e207",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/trees/4992daa1bc4ec81af209902dc26943ad8139e207"
+      },
+      "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/commits/1a487241568d3be5725d77b79d0d838fb3e7d4bf",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/1a487241568d3be5725d77b79d0d838fb3e7d4bf",
+    "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/1a487241568d3be5725d77b79d0d838fb3e7d4bf",
+    "comments_url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/1a487241568d3be5725d77b79d0d838fb3e7d4bf/comments",
+    "author": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "fd889f007da77af87e9a891350bcb1281f492530",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/fd889f007da77af87e9a891350bcb1281f492530",
+        "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/fd889f007da77af87e9a891350bcb1281f492530"
+      }
+    ]
+  },
+  {
+    "sha": "fd889f007da77af87e9a891350bcb1281f492530",
+    "node_id": "C_kwDOVcUGf9oAKGZkODg5ZjAwN2RhNzdhZjg3ZTlhODkxMzUwYmNiMTI4MWY0OTI1MzA",
+    "commit": {
+      "author": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-11T00:13:42Z"
+      },
+      "committer": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-11T00:59:39Z"
+      },
+      "message": "Studio: a library voice speaks its own language\n\nA default voice whose label names a server language (Liesel de F 1: de, Gaspard fr M 1: fr_fr,\nMeilin zh energetic F 1: cmn; the registry's spoken[].tts, lib/voices.ts voiceServerLanguage)\nrenders in that language. Every other voice (uploads, designed voices, the three top-level voices,\nHindi / Telugu ones) renders in the project's, and English voices keep a UK English project.\n\n- Direct: each line renders in its voice's language (lineLanguage); the line's voice tooltip names\n  it, and a take reads stale when its voice's language changes.\n- Cast: the preview, its A/B twin and the variations use the bench voice's language.\n- Edit: a Direct take opens in its request's language and a library voice's clip in its voice\n  language, unless the clip already has a chosen one.\n- Lite: picking a voice sets the Language select to its language; a manual pick holds until the\n  next voice.\n- MCP: zonos_speak, the zonos_design_voice preview and zonos_edit_speech (on a take) do the same.\n\ndist/ rebuilt. lib/voices.test.ts covers the precedence: own language, the project's variant of\nthe same language, and the project's for unnamed, user and unspoken-language voices.",
+      "tree": {
+        "sha": "0fcb94f53441e8d073cab4465ed5c6eba1bd7fe7",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/trees/0fcb94f53441e8d073cab4465ed5c6eba1bd7fe7"
+      },
+      "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/commits/fd889f007da77af87e9a891350bcb1281f492530",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/fd889f007da77af87e9a891350bcb1281f492530",
+    "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/fd889f007da77af87e9a891350bcb1281f492530",
+    "comments_url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/fd889f007da77af87e9a891350bcb1281f492530/comments",
+    "author": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "326dc6c61ab106d37d3da3f409531c38a02e56b9",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/326dc6c61ab106d37d3da3f409531c38a02e56b9",
+        "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/326dc6c61ab106d37d3da3f409531c38a02e56b9"
+      }
+    ]
+  },
+  {
+    "sha": "326dc6c61ab106d37d3da3f409531c38a02e56b9",
+    "node_id": "C_kwDOVcUGf9oAKDMyNmRjNmM2MWFiMTA2ZDM3ZDNkYTNmNDA5NTMxYzM4YTAyZTU2Yjk",
+    "commit": {
+      "author": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-11T00:13:42Z"
+      },
+      "committer": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-11T00:59:39Z"
+      },
+      "message": "Text normalization in Rust (zyphra-textnorm submodule), in process in every server, no pynini\n\nThe NeMo r1.2.0 text-normalization grammars of the nine server languages (en, de, es, fr, it, pt,\nja, zh, ko) now run as hand-written Rust: github.com/Zyphra/zyphra-textnorm, checked out as the\nsubmodule third_party/zyphra-textnorm. It has no FST runtime and embeds every NeMo table at compile\ntime. Every grammar call and every end-to-end output equals the old pipeline (NeMo + pynini behind\nthe old wrapper) on a 92,953-line differential corpus, except 735 calls where the oracle picked\namong paths of equal float32 cost (listed, and failing when stale); its oracle, corpus and goldens\nlive in that repository. Speed: 13.7 to 19.9 us per 100 characters, 4.5 to 8.6 us per short line,\nagainst about 20 ms per 100 English characters before.\n\nIts API knows nothing of ZONOS3: languages are the grammar codes and the markup to keep is the\ncaller's. ZONOS3 supplies both:\n\n- Python: zonos3.tokenizer.textnorm is a thin shim over zyphra_textnorm.Normalizer with\n  NONVERBAL_MARKUP_TAGS, mapping a request language to its registry `nemo` package (other codes\n  only get their line breaks collapsed). Normalization is always available; the grammar .far\n  cache, its warmup and the JSON-lines textnorm worker are gone. sgl, MLX, the Space and the\n  reference synthesizer call it directly. uv installs the extension from the submodule (maturin;\n  cargo needed). The Space ships a manylinux wheel built by deploy.py.\n- ggml: CMake builds the submodule's static library (`capi` feature) with cargo and links it into\n  zonos3-server and zonos3-cli; configure fails without the submodule. TextNormalizer holds a\n  normalizer made with zonos3_nonverbal_markup_tags() and maps request codes through the registry,\n  whose reader keeps the `nemo` column. Normalization runs in process without --worker-python,\n  and capabilities always report it. The worker's C++ client and JsonLinesWorker are deleted.\n- MLX: --python-src is gone, since it only located the textnorm worker.\n- Dependencies: pynini, sacremoses and tqdm leave model/ (sgl declares the tqdm it uses), and\n  pynini, regex, joblib, sacremoses and tqdm leave the Space. CI fetches the submodule and\n  installs a Rust toolchain for the ggml builds.\n\nThe vendored NeMo package (model/src/zonos3/vendor) is removed; the submodule keeps it as its\noracle. NOTICE covers the port and sacremoses (MIT). A test checks that every server language's\n`nemo` package has a grammar.",
+      "tree": {
+        "sha": "7af2232750d0c0d5bbe93d2595208990edb8545d",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/trees/7af2232750d0c0d5bbe93d2595208990edb8545d"
+      },
+      "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/commits/326dc6c61ab106d37d3da3f409531c38a02e56b9",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/326dc6c61ab106d37d3da3f409531c38a02e56b9",
+    "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/326dc6c61ab106d37d3da3f409531c38a02e56b9",
+    "comments_url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/326dc6c61ab106d37d3da3f409531c38a02e56b9/comments",
+    "author": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "3b41c5af583935cbf30fbb3fefff1b5ecb8d158d",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/3b41c5af583935cbf30fbb3fefff1b5ecb8d158d",
+        "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/3b41c5af583935cbf30fbb3fefff1b5ecb8d158d"
+      }
+    ]
+  },
+  {
+    "sha": "3b41c5af583935cbf30fbb3fefff1b5ecb8d158d",
+    "node_id": "C_kwDOVcUGf9oAKDNiNDFjNWFmNTgzOTM1Y2JmMzBmYmIzZmVmZmYxYjVlY2I4ZDE1OGQ",
+    "commit": {
+      "author": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-11T00:50:41Z"
+      },
+      "committer": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-11T00:50:41Z"
+      },
+      "message": "sgl: encode reference audio once, in the frontend\n\nRaw-reference prompts (speaker_mode=reference: an upload, a default voice or a session clip) and the codec\nencodes of speech editing and LACI were encoded in whichever tokenizer process received the request. Each\nprocess loads its own dual-codec encoder on first use (5-9 GB of GPU memory with the SSL teacher), so with\n--num-tokenizer N concurrent first requests started up to N loads at once. On an H200 (16 tokenizers, 8\nconcurrent requests) GPU memory reached 136.7 of 141 GB, four tokenizer processes died without a traceback\nand the requests they held never returned; any encode error in the tokenize loop also killed the process.\n\nThe frontend now encodes: one encoder per server on one worker thread, codes memoized by the clip's bytes\n(concurrent requests for one clip share one encode, a failed encode is not memoized), sent to the tokenizer\nas speaker_reference_codes. A refused clip is a 400. TTSEncodeAudioMsg, TTSTokenizeMsg.speaker_reference_audio,\nplan.Speaker.reference_audio and the tokenizer's reference cache are gone; encode_reference_audio_bytes is a\nmodule function (the offline TTSLLM no longer builds a vocoder manager to encode).\n\nChecked on an H200 with the release checkpoint: 16 tokenizers, 8 different clips and 32 concurrent requests on\na default voice all return with one encoder in the API process; one shared tokenizer: 8 requests 3.4 s (7.8 s\nbefore).",
+      "tree": {
+        "sha": "d76638d01b4b296b23717366cc7abf1dbd2b38f5",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/trees/d76638d01b4b296b23717366cc7abf1dbd2b38f5"
+      },
+      "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/commits/3b41c5af583935cbf30fbb3fefff1b5ecb8d158d",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/3b41c5af583935cbf30fbb3fefff1b5ecb8d158d",
+    "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/3b41c5af583935cbf30fbb3fefff1b5ecb8d158d",
+    "comments_url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/3b41c5af583935cbf30fbb3fefff1b5ecb8d158d/comments",
+    "author": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "9de6e39a09f5fc3fba0a8bbf8ce946ea51a83222",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/9de6e39a09f5fc3fba0a8bbf8ce946ea51a83222",
+        "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/9de6e39a09f5fc3fba0a8bbf8ce946ea51a83222"
+      }
+    ]
+  },
+  {
+    "sha": "9de6e39a09f5fc3fba0a8bbf8ce946ea51a83222",
+    "node_id": "C_kwDOVcUGf9oAKDlkZTZlMzlhMDlmNWZjM2ZiYTBhOGJiZjhjZTk0NmVhNTFhODMyMjI",
+    "commit": {
+      "author": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-10T19:49:24Z"
+      },
+      "committer": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-10T19:49:24Z"
+      },
+      "message": "Space: speech editing within the visitor's ZeroGPU duration cap\n\nEdits failed with \"The requested GPU duration (360s) is larger than the maximum allowed\": every GPU session asks for\n240 s (360 s as ZeroGPU counts them on its RTX PRO 6000 nodes, 1.5x), and the edit routes ran without the visitor's\nquota token, so ZeroGPU applied the 60 s cap of a visitor it can't identify.\n- studio: the edit routes (/v2/edit, /v2/edit/transcribe, /v2/edit/align) forward the huggingface.co page's ZeroGPU\n  headers, as /v2/generate does.\n- Space: a session ZeroGPU refuses as too long reopens at 40 s (60 s counted) and is not renewed; the job it was\n  opened for runs there.",
+      "tree": {
+        "sha": "a092b6c1fccafbc4ce2fc22da1faf27875e95098",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/trees/a092b6c1fccafbc4ce2fc22da1faf27875e95098"
+      },
+      "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/commits/9de6e39a09f5fc3fba0a8bbf8ce946ea51a83222",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/9de6e39a09f5fc3fba0a8bbf8ce946ea51a83222",
+    "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/9de6e39a09f5fc3fba0a8bbf8ce946ea51a83222",
+    "comments_url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/9de6e39a09f5fc3fba0a8bbf8ce946ea51a83222/comments",
+    "author": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "ae9eff14b476979a45b87baf7012711af9d2a41c",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/ae9eff14b476979a45b87baf7012711af9d2a41c",
+        "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/ae9eff14b476979a45b87baf7012711af9d2a41c"
+      }
+    ]
+  },
+  {
+    "sha": "ae9eff14b476979a45b87baf7012711af9d2a41c",
+    "node_id": "C_kwDOVcUGf9oAKGFlOWVmZjE0YjQ3Njk3OWE0NWI4N2JhZjcwMTI3MTFhZjlkMmE0MWM",
+    "commit": {
+      "author": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-10T19:14:56Z"
+      },
+      "committer": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-10T19:14:56Z"
+      },
+      "message": "Direct: paint spans by tapping words on touch\n\nPainting needed a text selection, which a phone only makes one word at a time (long press). On touch, a tap on a word\nnow opens the brushes on it (a painted word: its whole span); a tap outside the range stretches it to that word, a tap\ninside starts over from that word, a tap on its only word puts it down. The tapped range is highlighted like a\nselection, the sheet says how to stretch it, and a double tap no longer opens the line editor (the pencil does).\nLong-press selection, pronunciation groups and the mouse paths are unchanged. studio/dist rebuilt.",
+      "tree": {
+        "sha": "4ef1cd6adc8605214a5d9b3040bf3825ff57b17e",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/trees/4ef1cd6adc8605214a5d9b3040bf3825ff57b17e"
+      },
+      "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/commits/ae9eff14b476979a45b87baf7012711af9d2a41c",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/ae9eff14b476979a45b87baf7012711af9d2a41c",
+    "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/ae9eff14b476979a45b87baf7012711af9d2a41c",
+    "comments_url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/ae9eff14b476979a45b87baf7012711af9d2a41c/comments",
+    "author": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "86793c410bb676db9c25264f8afa6e3dfd6a771c",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/86793c410bb676db9c25264f8afa6e3dfd6a771c",
+        "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/86793c410bb676db9c25264f8afa6e3dfd6a771c"
+      }
+    ]
+  },
+  {
+    "sha": "86793c410bb676db9c25264f8afa6e3dfd6a771c",
+    "node_id": "C_kwDOVcUGf9oAKDg2NzkzYzQxMGJiNjc2ZGI5YzI1MjY0ZjhhZmE2ZTNkZmQ2YTc3MWM",
+    "commit": {
+      "author": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-10T18:39:49Z"
+      },
+      "committer": {
+        "name": "Sofian Mejjoute",
+        "email": "sofian@zyphra.com",
+        "date": "2026-11-10T18:39:49Z"
+      },
+      "message": "Studio: default voices grouped by language, English first\n\nThe Voices rail and the lite page's voice menu list the default voices under the language their label names (\"Imogen en\nBritish F 1\" is English): English first, then the other languages A-Z, then the voices that name none (Other). The first\nEnglish voice is the one picked when nothing else is (lite menu, studio bench). Same change as the zyphra.com\nplayground's patches.diff (new-zyphra-website 749e659), studio/src/lib/voices.ts. studio/dist rebuilt.",
+      "tree": {
+        "sha": "bcabb9e1cd769ed67bc19b2643d76605aa57a13a",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/trees/bcabb9e1cd769ed67bc19b2643d76605aa57a13a"
+      },
+      "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/git/commits/86793c410bb676db9c25264f8afa6e3dfd6a771c",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/86793c410bb676db9c25264f8afa6e3dfd6a771c",
+    "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/86793c410bb676db9c25264f8afa6e3dfd6a771c",
+    "comments_url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/86793c410bb676db9c25264f8afa6e3dfd6a771c/comments",
+    "author": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Ryu1845",
+      "id": 77058942,
+      "node_id": "MDQ6VXNlcjc3MDU4OTQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77058942?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Ryu1845",
+      "html_url": "https://github.com/Ryu1845",
+      "followers_url": "https://api.github.com/users/Ryu1845/followers",
+      "following_url": "https://api.github.com/users/Ryu1845/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Ryu1845/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Ryu1845/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Ryu1845/subscriptions",
+      "organizations_url": "https://api.github.com/users/Ryu1845/orgs",
+      "repos_url": "https://api.github.com/users/Ryu1845/repos",
+      "events_url": "https://api.github.com/users/Ryu1845/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Ryu1845/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "b820f6da278862d7c2db3e628d21cbae85983720",
+        "url": "https://api.github.com/repos/Zyphra/ZONOS3-Mini/commits/b820f6da278862d7c2db3e628d21cbae85983720",
+        "html_url": "https://github.com/Zyphra/ZONOS3-Mini/commit/b820f6da278862d7c2db3e628d21cbae85983720"
+      }
+    ]
+  }
+]

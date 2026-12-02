@@ -1,0 +1,42 @@
+[
+  {
+    "file": "added_tokens.json",
+    "bytes": 1785,
+    "local_sha256": "34394b1e16d7da2db16618bd43a0f970902ade0075480bcd812fe62d559ec319"
+  },
+  {
+    "file": "config.json",
+    "bytes": 4754,
+    "local_sha256": "2fb0767361b3cd3f41dc9392709fc23fe5b40a39f19d70a38d04acabe991822c"
+  },
+  {
+    "file": "configuration.json",
+    "bytes": 51,
+    "local_sha256": "6720b8448f6ad5b4631689a60857bdeb238053a37f6cc6a5936eb50c2a3b9296"
+  },
+  {
+    "file": "merges.txt",
+    "bytes": 1671853,
+    "local_sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+  },
+  {
+    "file": "special_tokens_map.json",
+    "bytes": 2726,
+    "local_sha256": "2c2ec51b9da5db654ac20de8310350d0c9c1a65918ae0181b80dacd2919b4fc3"
+  },
+  {
+    "file": "tokenizer.json",
+    "bytes": 11431389,
+    "local_sha256": "87d54ca3b44ea2f822ba39a0a45cb1b61644bd6606d9d3536dea75367bffb06d"
+  },
+  {
+    "file": "tokenizer_config.json",
+    "bytes": 16260,
+    "local_sha256": "12d6162c815edef24f8606e65b60d43fe0d92b0a4e150a0db8fa01c523aaf36a"
+  },
+  {
+    "file": "vocab.json",
+    "bytes": 2776833,
+    "local_sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  }
+]

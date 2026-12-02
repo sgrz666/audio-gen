@@ -1,0 +1,14 @@
+[
+  {
+    "file": "campplus.onnx",
+    "bytes": 28303423,
+    "sha256": "a6ac6a63997761ae2997373e2ee1c47040854b4b759ea41ec48e4e42df0f4d73",
+    "verified": true
+  },
+  {
+    "file": "model.safetensors",
+    "bytes": 2959055504,
+    "sha256": "45c4d78d8ad6b1d942e3da86ba035fece02de569f7b2ca7e9d121dfaf18d674c",
+    "verified": true
+  }
+]

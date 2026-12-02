@@ -1,0 +1,1 @@
+{"role": "B", "text": "那这个三层的大蛋糕呢", "device": "cuda", "seed": 17, "reference": "HSK5-3_Q13_U02", "cache_limit": 768, "steps": {"available": 593, "used": 33}, "budget_reached": false, "sha256": "a2ec3aa5f33833e9103c207062acd92db94a1e3a9ef32b8bb339a28b375cc0f7"}

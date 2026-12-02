@@ -1,0 +1,284 @@
+[
+  {
+    "file": "HSK1-4_Q14_U02_A.wav",
+    "span": 1.83,
+    "text": "你的猫有名字吗?",
+    "transcript": "你的猫有名字吗?",
+    "differences": []
+  },
+  {
+    "file": "HSK1-4_Q14_U02_B.wav",
+    "span": 1.77,
+    "text": "你的猫有名字吗?",
+    "transcript": "你的猫有名字吗?",
+    "differences": []
+  },
+  {
+    "file": "HSK1-4_Q14_U02_C.wav",
+    "span": 1.63,
+    "text": "你的猫有名字吗?",
+    "transcript": "你的猫有名字吗?",
+    "differences": []
+  },
+  {
+    "file": "HSK1-4_Q10_U02_A.wav",
+    "span": 2.48,
+    "text": "儿子和老师说再见。",
+    "transcript": "儿子和老师说再见。",
+    "differences": []
+  },
+  {
+    "file": "HSK1-4_Q10_U02_B.wav",
+    "span": 2.29,
+    "text": "儿子和老师说再见。",
+    "transcript": "儿子和老师说再见。",
+    "differences": []
+  },
+  {
+    "file": "HSK1-4_Q10_U02_C.wav",
+    "span": 1.98,
+    "text": "儿子和老师说再见。",
+    "transcript": "儿子和老师说再见。",
+    "differences": []
+  },
+  {
+    "file": "HSK2-1_Q03_U03_A.wav",
+    "span": 1.75,
+    "text": "他看着我笑了。",
+    "transcript": "他看着我笑了。",
+    "differences": []
+  },
+  {
+    "file": "HSK2-1_Q03_U03_B.wav",
+    "span": 1.34,
+    "text": "他看着我笑了。",
+    "transcript": "他看着我笑了。",
+    "differences": []
+  },
+  {
+    "file": "HSK2-1_Q03_U03_C.wav",
+    "span": 1.22,
+    "text": "他看着我笑了。",
+    "transcript": "他看着我笑了。",
+    "differences": []
+  },
+  {
+    "file": "HSK2-1_Q14_U04_A.wav",
+    "span": 3.61,
+    "text": "报纸上介绍的这个人是我的朋友。",
+    "transcript": "报纸上介绍的这个人是我的朋友。",
+    "differences": []
+  },
+  {
+    "file": "HSK2-1_Q14_U04_B.wav",
+    "span": 3.09,
+    "text": "报纸上介绍的这个人是我的朋友。",
+    "transcript": "报纸上介绍的这个人是我的朋友。",
+    "differences": []
+  },
+  {
+    "file": "HSK2-1_Q14_U04_C.wav",
+    "span": 2.7,
+    "text": "报纸上介绍的这个人是我的朋友。",
+    "transcript": "报纸上介绍的这个人是我的朋友。",
+    "differences": []
+  },
+  {
+    "file": "HSK3-outline_Q36_U06_A.wav",
+    "span": 3.82,
+    "text": "这双皮鞋一只大,一只小。",
+    "transcript": "这双皮鞋一只大,一只小。",
+    "differences": []
+  },
+  {
+    "file": "HSK3-outline_Q36_U06_B.wav",
+    "span": 3.16,
+    "text": "这双皮鞋一只大,一只小。",
+    "transcript": "这双皮鞋一只大一只小。",
+    "differences": []
+  },
+  {
+    "file": "HSK3-outline_Q36_U06_C.wav",
+    "span": 2.51,
+    "text": "这双皮鞋一只大,一只小。",
+    "transcript": "这双皮鞋一只大一只小。",
+    "differences": []
+  },
+  {
+    "file": "HSK3-outline_Q20_U02_A.wav",
+    "span": 14.29,
+    "text": "王现在是中国第一大姓在中国,姓王的人有九千多万拿我们家来说我姓王,我妈和我妻子也姓王是不是很有意思?",
+    "transcript": "王现在是中国第一大姓在中国,姓王的人有九千多万,拿我们家来说我姓王。我妈和我妻子也姓王,是不是很有意思?",
+    "differences": []
+  },
+  {
+    "file": "HSK3-outline_Q20_U02_B.wav",
+    "span": 12.77,
+    "text": "王现在是中国第一大姓在中国,姓王的人有九千多万拿我们家来说我姓王,我妈和我妻子也姓王是不是很有意思?",
+    "transcript": "王现在是中国第一大姓在中国。姓王的人有九千多万,拿我们家来说我姓王。我妈和我妻子也姓王,是不是很有意思?",
+    "differences": []
+  },
+  {
+    "file": "HSK3-outline_Q20_U02_C.wav",
+    "span": 10.09,
+    "text": "王现在是中国第一大姓在中国,姓王的人有九千多万拿我们家来说我姓王,我妈和我妻子也姓王是不是很有意思?",
+    "transcript": "王现在是中国第一大姓在中国。姓王的人有9000多万拿我们家来说我姓王。我妈和我妻子也姓王是不是很有意思?",
+    "differences": [
+      [
+        "replace",
+        "九千",
+        "9000"
+      ]
+    ]
+  },
+  {
+    "file": "HSK4-4_Q11_U03_A.wav",
+    "span": 3.39,
+    "text": "同学,请问这个座位有人吗?",
+    "transcript": "同学,请问这个座位有人吗?",
+    "differences": []
+  },
+  {
+    "file": "HSK4-4_Q11_U03_B.wav",
+    "span": 3.17,
+    "text": "同学,请问这个座位有人吗?",
+    "transcript": "同学,请问这个座位有人吗?",
+    "differences": []
+  },
+  {
+    "file": "HSK4-4_Q11_U03_C.wav",
+    "span": 2.57,
+    "text": "同学,请问这个座位有人吗?",
+    "transcript": "同学,请问这个座位有人吗?",
+    "differences": []
+  },
+  {
+    "file": "HSK4-4_Q05_U02_A.wav",
+    "span": 16.55,
+    "text": "随着手机的普遍使用人们大多会通过打电话或发短信交流但我还是喜欢写信大概是因为看到信上的字会让我感到熟悉和愉快吧",
+    "transcript": "随着手机的普遍使用,人们大多会通过打电话或发短信交流,但我还是喜欢写信,大概是因为看到信上的字会让我感到熟悉和愉快吧。",
+    "differences": []
+  },
+  {
+    "file": "HSK4-4_Q05_U02_B.wav",
+    "span": 14.11,
+    "text": "随着手机的普遍使用人们大多会通过打电话或发短信交流但我还是喜欢写信大概是因为看到信上的字会让我感到熟悉和愉快吧",
+    "transcript": "随着手机的普遍使用,人们大多会通过打电话或发短信交流,但我还是喜欢写信,大概是因为看到信上的字会让我感到熟悉和愉快吧。",
+    "differences": []
+  },
+  {
+    "file": "HSK4-4_Q05_U02_C.wav",
+    "span": 12.31,
+    "text": "随着手机的普遍使用人们大多会通过打电话或发短信交流但我还是喜欢写信大概是因为看到信上的字会让我感到熟悉和愉快吧",
+    "transcript": "随着手机的普遍使用,人们大多会通过打电话或发短信交流。但我还是喜欢写信,大概是因为看到信上的字会让我感到熟悉和愉快吧。",
+    "differences": []
+  },
+  {
+    "file": "HSK5-2_Q39_U04_A.wav",
+    "span": 3.79,
+    "text": "关于那场比赛下列哪项正确",
+    "transcript": "关于那场比赛下列哪项正确。",
+    "differences": []
+  },
+  {
+    "file": "HSK5-2_Q39_U04_B.wav",
+    "span": 3.41,
+    "text": "关于那场比赛下列哪项正确",
+    "transcript": "关于那场比赛,下列哪项正确。",
+    "differences": []
+  },
+  {
+    "file": "HSK5-2_Q39_U04_C.wav",
+    "span": 2.85,
+    "text": "关于那场比赛下列哪项正确",
+    "transcript": "关于那场比赛下列哪项正确。",
+    "differences": []
+  },
+  {
+    "file": "HSK5-2_Q26_U06_A.wav",
+    "span": 4.82,
+    "text": "你可以休年假的时候去,避开旅游高峰期",
+    "transcript": "你可以休年假的时候去避开旅游高峰期。",
+    "differences": []
+  },
+  {
+    "file": "HSK5-2_Q26_U06_B.wav",
+    "span": 4.49,
+    "text": "你可以休年假的时候去,避开旅游高峰期",
+    "transcript": "你可以休年假的时候去,避开旅游高峰期。",
+    "differences": []
+  },
+  {
+    "file": "HSK5-2_Q26_U06_C.wav",
+    "span": 4.08,
+    "text": "你可以休年假的时候去,避开旅游高峰期",
+    "transcript": "你可以休年假的时候去,避开旅游高峰期。",
+    "differences": []
+  },
+  {
+    "file": "HSK6-4_Q30_U02_A.wav",
+    "span": 5.39,
+    "text": "男的认为怎样才能把双十一的竞争平台做好?",
+    "transcript": "男的认为怎样才能把双十一的竞争平台做好。",
+    "differences": []
+  },
+  {
+    "file": "HSK6-4_Q30_U02_B.wav",
+    "span": 4.98,
+    "text": "男的认为怎样才能把双十一的竞争平台做好?",
+    "transcript": "男的认为怎样才能把双十一的竞争平台做好。",
+    "differences": []
+  },
+  {
+    "file": "HSK6-4_Q30_U02_C.wav",
+    "span": 4.31,
+    "text": "男的认为怎样才能把双十一的竞争平台做好?",
+    "transcript": "蓝的认为,怎样才能把双十一的竞争平台做好。",
+    "differences": [
+      [
+        "replace",
+        "男",
+        "蓝"
+      ]
+    ]
+  },
+  {
+    "file": "HSK6-4_Q50_U02_A.wav",
+    "span": 5.86,
+    "text": "下列哪项属于太湖县保护曲子戏所采取的措施?",
+    "transcript": "下列哪项属于太湖县保护曲子系所采取的措施。",
+    "differences": [
+      [
+        "replace",
+        "戏",
+        "系"
+      ]
+    ]
+  },
+  {
+    "file": "HSK6-4_Q50_U02_B.wav",
+    "span": 5.19,
+    "text": "下列哪项属于太湖县保护曲子戏所采取的措施?",
+    "transcript": "下列哪项属于太湖县保护曲子系所采取的措施。",
+    "differences": [
+      [
+        "replace",
+        "戏",
+        "系"
+      ]
+    ]
+  },
+  {
+    "file": "HSK6-4_Q50_U02_C.wav",
+    "span": 4.59,
+    "text": "下列哪项属于太湖县保护曲子戏所采取的措施?",
+    "transcript": "下列哪项属于太湖县保护曲子系所采取的措施。",
+    "differences": [
+      [
+        "replace",
+        "戏",
+        "系"
+      ]
+    ]
+  }
+]

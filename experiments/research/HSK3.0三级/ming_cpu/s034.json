@@ -1,0 +1,1 @@
+{"role": "B", "text": "就在前面的路口你往前走几百米就到了", "device": "cuda", "seed": 17, "reference": "HSK5-3_Q13_U02", "cache_limit": 768, "steps": {"available": 588, "used": 60}, "budget_reached": false, "sha256": "c9f0f16548cb39daaa522f13494eb5976e10c1a2e86673b8f9ffef74eb1a2db4"}

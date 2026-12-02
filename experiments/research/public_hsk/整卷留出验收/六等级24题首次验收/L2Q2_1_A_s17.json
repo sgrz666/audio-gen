@@ -1,0 +1,12 @@
+{
+  "name": "L2Q2_1_A_s17",
+  "text": "你的电影票多少钱？",
+  "role": "A",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 2.48,
+  "sha256": "4722484745fa71e36a3d1a53d1a0b5fa5f75c1e2e23036ff27fa1d1e23510531",
+  "status": "generated"
+}

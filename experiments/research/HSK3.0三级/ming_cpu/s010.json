@@ -1,0 +1,13 @@
+{
+  "role": "A",
+  "text": "我发烧了不太舒服今天应该不能出门了",
+  "seed": 17,
+  "reference": "HSK4-1_Q01_U03",
+  "cache_limit": 768,
+  "steps": {
+    "available": 584,
+    "used": 66
+  },
+  "budget_reached": false,
+  "sha256": "99164b61bb0fdba9ecde03a371289e919dc21454c1b5119ee91ea11c48dc8e24"
+}

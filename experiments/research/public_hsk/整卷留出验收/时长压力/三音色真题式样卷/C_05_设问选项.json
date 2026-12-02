@@ -1,0 +1,11 @@
+{
+  "name": "C_05_设问选项",
+  "text": "第5题。请问，接力选手还需要提供什么？甲，团队名称。乙，家庭地址。丙，衣服颜色。",
+  "role": "C",
+  "seed": 17,
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 9.84,
+  "sha256": "fdb129239aacc2ffa516cc40212ebda410ee635cdc8c1cb6e9eabb0e496d4ba0",
+  "status": "generated"
+}

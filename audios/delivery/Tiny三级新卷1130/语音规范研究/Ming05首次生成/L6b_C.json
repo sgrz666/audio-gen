@@ -1,0 +1,13 @@
+{
+  "role": "C",
+  "text": "复查发现了什么？测量的次数越多，估计值越稳定，但系统偏差仍需单独排查。",
+  "seed": 17,
+  "reference": "HSK6-3_Q16_U01",
+  "cache_limit": 768,
+  "steps": {
+    "available": 574,
+    "used": 102
+  },
+  "budget_reached": false,
+  "sha256": "b90350a5998c6c3bf040c9cc5208578ace289ac5686d97a0abc36aef6bb9d48b"
+}

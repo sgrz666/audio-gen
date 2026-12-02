@@ -1,0 +1,74 @@
+{
+  "mode": "claim-audit+numeric-audit",
+  "updated": "2026-11-13T23:30:52.448328+08:00",
+  "findings": [
+    {
+      "claim": "emotion_prelabel full batch backed up",
+      "status": "supported",
+      "evidence": "evaluation\\cloud\\pro6000\\evaluation\\emotion_prelabel",
+      "scope": "Runtime completion and file integrity only; all human quality labels unverified."
+    },
+    {
+      "claim": "corpus_alignment full batch backed up",
+      "status": "supported",
+      "evidence": "evaluation\\cloud\\pro6000\\evaluation\\corpus_alignment",
+      "scope": "Runtime completion and file integrity only; all human quality labels unverified."
+    },
+    {
+      "claim": "corpus_vad full batch backed up",
+      "status": "supported",
+      "evidence": "evaluation\\cloud\\pro6000\\evaluation\\corpus_vad",
+      "scope": "Runtime completion and file integrity only; all human quality labels unverified."
+    },
+    {
+      "claim": "No unverified formal training release",
+      "status": "supported",
+      "evidence": "audit/training_readiness/summary.json",
+      "scope": "Human identity/text/control review incomplete; not a quality failure rate."
+    },
+    {
+      "claim": "Expanded six-model 1080 outputs",
+      "status": "supported",
+      "evidence": "evaluation/cloud/pro6000/evaluation/expanded_20261113/audit_summary.json",
+      "scope": "Prior hash audit summary reused; no repeated subjective listening claim."
+    },
+    {
+      "claim": "Targeted human feedback denominator",
+      "status": "supported",
+      "evidence": "evaluation/cloud/pro6000/evaluation/expanded_20261113/human_review_summary.json",
+      "scope": "10 targeted examples, not a representative error rate over 1080."
+    },
+    {
+      "claim": "Ming paired diagnostics132",
+      "status": "supported",
+      "evidence": "evaluation/cloud/pro6000/evaluation/ming_diagnostic_20261113/summary.json",
+      "scope": "Does not establish a quality fix; builtin ASR match is not human approval."
+    },
+    {
+      "claim": "Archived composition demonstration",
+      "status": "supported",
+      "evidence": "app/examples/archived_exam_demo.receipt.json",
+      "scope": "21.64 seconds from3 archived segments/5 playback occurrences; one development voice, no fresh generation."
+    },
+    {
+      "claim": "ASR shard uniqueness",
+      "status": "supported",
+      "evidence": "audit/corpus_asr/transcripts_*.jsonl",
+      "scope": "Running batch may be incomplete; snapshot count is not completion."
+    }
+  ],
+  "asr_snapshot": {
+    "records": 7046,
+    "failures": 0,
+    "planned": 7046
+  },
+  "unverified_scope": [
+    "Target speaker identities",
+    "Transcript correctness",
+    "Emotion and intonation quality",
+    "Final independent split",
+    "Formal fine-tuning benefit",
+    "Production end-to-end latency and stability"
+  ],
+  "failed_findings": 0
+}

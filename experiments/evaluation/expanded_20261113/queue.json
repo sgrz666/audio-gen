@@ -1,0 +1,44 @@
+[
+  {
+    "name": "vox",
+    "python": "env-vox/bin/python",
+    "script": "scripts/run_sleep_vox.py",
+    "output": "voxcpm2_optimized_ref_1",
+    "timeout_seconds": 2700
+  },
+  {
+    "name": "ming",
+    "python": "env-ming/bin/python",
+    "script": "scripts/run_sleep_ming.py",
+    "output": "ming05_ref_1",
+    "timeout_seconds": 2700
+  },
+  {
+    "name": "qwen",
+    "python": "env-qwen/bin/python",
+    "script": "scripts/run_sleep_qwen.py",
+    "output": "qwen17_base_ref_1",
+    "timeout_seconds": 2700
+  },
+  {
+    "name": "moss4",
+    "python": "env-moss/bin/python",
+    "script": "scripts/run_sleep_moss4.py",
+    "output": "moss4_ref_1",
+    "timeout_seconds": 2700
+  },
+  {
+    "name": "index",
+    "python": "/root/env-index/bin/python",
+    "script": "scripts/run_sleep_index.py",
+    "output": "index25_ref_1_retry1",
+    "timeout_seconds": 2700
+  },
+  {
+    "name": "firered",
+    "python": "env-firered/bin/python",
+    "script": "scripts/run_sleep_firered.py",
+    "output": "firered_instruct_sdpa_ref_1_retry2",
+    "timeout_seconds": 2700
+  }
+]

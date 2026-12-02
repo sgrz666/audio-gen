@@ -1,0 +1,13 @@
+{
+  "role": "A",
+  "text": "冰箱里还有你爱吃就多吃几块",
+  "seed": 17,
+  "reference": "HSK4-1_Q01_U03",
+  "cache_limit": 768,
+  "steps": {
+    "available": 585,
+    "used": 54
+  },
+  "budget_reached": false,
+  "sha256": "af7617f42cb7210e3399c86021431d2c04ef801fd0d471578c2906877d0b2a2d"
+}

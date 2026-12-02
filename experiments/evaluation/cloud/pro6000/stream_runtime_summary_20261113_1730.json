@@ -1,0 +1,140 @@
+{
+  "moss4_stream_ref1": {
+    "warm_generated": 36,
+    "warm_failed": 0,
+    "complete_36": true,
+    "boundary": "in-process CPU PCM; excludes network/playback; diagnostic, not production SLA",
+    "first_pcm_seconds": {
+      "median": 0.40126585215330124,
+      "p95_linear": 0.49870885722339153,
+      "max": 0.5615497082471848
+    },
+    "first_100ms_pcm_seconds": {
+      "median": 0.40126585215330124,
+      "p95_linear": 0.49870885722339153,
+      "max": 0.5615497082471848
+    },
+    "rtf": {
+      "median": 0.6021658426848587,
+      "p95_linear": 0.7250968083189269,
+      "max": 0.7926532339940712,
+      "above_1": 0
+    },
+    "peak_allocated_GiB": 18.006038665771484
+  },
+  "moss_realtime_stream": {
+    "warm_generated": 36,
+    "warm_failed": 0,
+    "complete_36": true,
+    "boundary": "in-process CPU PCM; excludes network/playback; diagnostic, not production SLA",
+    "first_pcm_seconds": {
+      "median": 0.10869206488132477,
+      "p95_linear": 0.12183037213981152,
+      "max": 35.56181453168392
+    },
+    "first_100ms_pcm_seconds": {
+      "median": 0.10869206488132477,
+      "p95_linear": 0.12183037213981152,
+      "max": 35.56181453168392
+    },
+    "rtf": {
+      "median": 0.6281599025045854,
+      "p95_linear": 0.6874979507032708,
+      "max": 18.02592992982162,
+      "above_1": 1
+    },
+    "peak_allocated_GiB": 11.592382907867432
+  },
+  "moss_realtime_stream_ref1": {
+    "warm_generated": 36,
+    "warm_failed": 0,
+    "complete_36": true,
+    "boundary": "in-process CPU PCM; excludes network/playback; diagnostic, not production SLA",
+    "first_pcm_seconds": {
+      "median": 0.10845978185534477,
+      "p95_linear": 0.13875615037977695,
+      "max": 4.924552217125893
+    },
+    "first_100ms_pcm_seconds": {
+      "median": 0.10845978185534477,
+      "p95_linear": 0.13875615037977695,
+      "max": 4.924552217125893
+    },
+    "rtf": {
+      "median": 0.6055448578596192,
+      "p95_linear": 0.8005933014430558,
+      "max": 2.017653211951256,
+      "above_1": 2
+    },
+    "peak_allocated_GiB": 11.855734825134277
+  },
+  "voxcpm2_stream": {
+    "warm_generated": 36,
+    "warm_failed": 0,
+    "complete_36": true,
+    "boundary": "in-process CPU PCM; excludes network/playback; diagnostic, not production SLA",
+    "first_pcm_seconds": {
+      "median": 0.08189510554075241,
+      "p95_linear": 0.08429382741451263,
+      "max": 0.10502628237009048
+    },
+    "first_100ms_pcm_seconds": {
+      "median": 0.08189510554075241,
+      "p95_linear": 0.08429382741451263,
+      "max": 0.10502628237009048
+    },
+    "rtf": {
+      "median": 0.4967242189307223,
+      "p95_linear": 0.5028599296010247,
+      "max": 0.5056722488786493,
+      "above_1": 0
+    },
+    "peak_allocated_GiB": 5.346624851226807
+  },
+  "voxcpm2_stream_optimized": {
+    "warm_generated": 36,
+    "warm_failed": 0,
+    "complete_36": true,
+    "boundary": "in-process CPU PCM; excludes network/playback; diagnostic, not production SLA",
+    "first_pcm_seconds": {
+      "median": 0.03641907870769501,
+      "p95_linear": 0.069170031696558,
+      "max": 0.0738431066274643
+    },
+    "first_100ms_pcm_seconds": {
+      "median": 0.03641907870769501,
+      "p95_linear": 0.069170031696558,
+      "max": 0.0738431066274643
+    },
+    "rtf": {
+      "median": 0.27779294894291806,
+      "p95_linear": 0.2896736537743556,
+      "max": 0.29399928462225944,
+      "above_1": 0
+    },
+    "peak_allocated_GiB": 5.269008159637451
+  },
+  "voxcpm2_stream_optimized_ref1": {
+    "warm_generated": 36,
+    "warm_failed": 0,
+    "complete_36": true,
+    "boundary": "in-process CPU PCM; excludes network/playback; diagnostic, not production SLA",
+    "first_pcm_seconds": {
+      "median": 0.05737227201461792,
+      "p95_linear": 0.06280224397778511,
+      "max": 0.06338770687580109
+    },
+    "first_100ms_pcm_seconds": {
+      "median": 0.05737227201461792,
+      "p95_linear": 0.06280224397778511,
+      "max": 0.06338770687580109
+    },
+    "rtf": {
+      "median": 0.2776178396552017,
+      "p95_linear": 0.28193514730797653,
+      "max": 0.28273783857002854,
+      "above_1": 0
+    },
+    "peak_allocated_GiB": 5.826537609100342
+  }
+}

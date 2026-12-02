@@ -1,0 +1,1 @@
+{"role": "A", "text": "这里的夏天没那么热春天和秋天很凉快冬天也不太冷一年四季都很舒服", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 575, "used": 117}, "budget_reached": false, "sha256": "3c8c176bae1a3b53d016894f08934f5833d994be94ef812950368e385ada77ee"}

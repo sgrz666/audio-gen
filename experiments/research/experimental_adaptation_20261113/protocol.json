@@ -1,0 +1,271 @@
+{
+  "version": "automatic-filter-adaptation-v1",
+  "frozen_at": "2026-11-13T23:39:52.359401+08:00",
+  "purpose": "User-authorized experimental adaptation of all practically trainable shortlisted models; compare pre/post, not final identity or quality approval.",
+  "identity_status": "Three provisional CAM++ clusters, not confirmed identities",
+  "selection": "Existing provisional_match, 3–15sec, technical checks pass, exact and cross-exam duplicate quarantine, independent ASR normalized match, no timing flags. Original transcript retained.",
+  "split_protocol": {
+    "status": "draft_not_frozen",
+    "rule": "Within each level, SHA256(hh2-corpus-split-v1|exam_key) order: first test, second validation, rest train. No adaptation to model results.",
+    "exam_split": {
+      "HSK1-4": "test",
+      "HSK1-2": "validation",
+      "HSK1-5": "train",
+      "HSK1-3": "train",
+      "HSK1-1": "train",
+      "HSK1-outline": "train",
+      "HSK2-1": "test",
+      "HSK2-2": "validation",
+      "HSK2-5": "train",
+      "HSK2-3": "train",
+      "HSK2-outline": "train",
+      "HSK2-4": "train",
+      "HSK3-outline": "test",
+      "HSK3-5": "validation",
+      "HSK3-4": "train",
+      "HSK3-1": "train",
+      "HSK3-3": "train",
+      "HSK3-2": "train",
+      "HSK4-4": "test",
+      "HSK4-3": "validation",
+      "HSK4-5": "train",
+      "HSK4-outline": "train",
+      "HSK4-2": "train",
+      "HSK4-1": "train",
+      "HSK5-2": "test",
+      "HSK5-outline": "validation",
+      "HSK5-4": "train",
+      "HSK5-1": "train",
+      "HSK5-3": "train",
+      "HSK5-5": "train",
+      "HSK6-4": "test",
+      "HSK6-5": "validation",
+      "HSK6-outline": "train",
+      "HSK6-3": "train",
+      "HSK6-2": "train",
+      "HSK6-1": "train"
+    },
+    "near_text_rule": "Normalized alphanumeric texts >=12 chars, bigram Jaccard >=0.85; candidate leakage exclusion only, not proof of acoustic duplication.",
+    "approval": "Speaker identity, transcript, timing and controls remain unverified; no training manifest is released."
+  },
+  "training_seed": 20261113,
+  "inference_seeds": [
+    17,
+    29,
+    43
+  ],
+  "training_exposure_target_epochs": 10,
+  "checkpoint_selection": "Minimum fixed validation loss among saved candidates for each model; losses not comparable across architectures. Test samples are not used for checkpoint selection.",
+  "quality_metrics": "ASR differences, source/within-voice speaker cosine, acoustic noise/naturalness proxies, timing/termination, same conditions before/after; proxies not human MOS.",
+  "human_approved": false,
+  "production_ready": false,
+  "models": {
+    "voxcpm2": {
+      "official_code_commit": "19b6bf7590025418821a86dcb817504e0ad7e5df",
+      "batch_size": 2,
+      "grad_accum_steps": 8,
+      "lora_rank": 32,
+      "lora_alpha": 32,
+      "learning_rate": 0.0001,
+      "lora_modules": [
+        "LM",
+        "DiT"
+      ],
+      "projection_lora": false,
+      "saved_candidates": "approximately 2.5,5,7.5,10 epochs, plus startup checkpoint; final selected only by fixed20-utterance validation"
+    }
+  },
+  "clusters": {
+    "0": {
+      "train": {
+        "records": 115,
+        "minutes": 9.97218329554044,
+        "manifest_sha256": "6ab0755df0a388242785126f9a8b41b409cd63d79a40ecffe0a837cfeb17817e",
+        "exam_keys": [
+          "HSK2-3",
+          "HSK2-4",
+          "HSK2-5",
+          "HSK3-1",
+          "HSK3-2",
+          "HSK3-3",
+          "HSK3-4",
+          "HSK4-1",
+          "HSK4-2",
+          "HSK4-5",
+          "HSK5-1",
+          "HSK5-3",
+          "HSK5-4",
+          "HSK5-5",
+          "HSK6-1",
+          "HSK6-2",
+          "HSK6-3",
+          "HSK6-outline"
+        ]
+      },
+      "validation": {
+        "records": 20,
+        "minutes": 1.6485166288737718,
+        "manifest_sha256": "7c615b45c1856c9e29d06e05f384adb5c6cea6a8ab0625842b8f14d03b4ddacd",
+        "exam_keys": [
+          "HSK3-5",
+          "HSK4-3",
+          "HSK6-5"
+        ]
+      },
+      "test": {
+        "records": 17,
+        "minutes": 1.6171832955404384,
+        "manifest_sha256": "60b2d4e7e50e430cfce538234faabf007e95ab63e5b907d08eee99b22f52f4f8",
+        "exam_keys": [
+          "HSK1-4",
+          "HSK2-1",
+          "HSK4-4",
+          "HSK5-2",
+          "HSK6-4"
+        ]
+      },
+      "reference": {
+        "sample_id": "HSK5-3_Q13_U02",
+        "text": "这个演员把小说里的人物演活了简直跟我心目中的女主角一模一样",
+        "input_sha256": "b9b21ba37da304625f9a891f9dbc35e197b3e0531f484e70736b783f10186271",
+        "source": "training split only; provisional identity"
+      },
+      "voxcpm_steps": 72,
+      "effective_epochs": 10.017391304347827
+    },
+    "1": {
+      "train": {
+        "records": 669,
+        "minutes": 68.6311700680272,
+        "manifest_sha256": "c3d61d50b563c529bb7c3687b7d854134f7b4877b6cd26bf6ac77a26a8a62a6d",
+        "exam_keys": [
+          "HSK1-1",
+          "HSK1-3",
+          "HSK1-5",
+          "HSK1-outline",
+          "HSK2-3",
+          "HSK2-4",
+          "HSK2-5",
+          "HSK2-outline",
+          "HSK3-1",
+          "HSK3-2",
+          "HSK3-3",
+          "HSK3-4",
+          "HSK4-1",
+          "HSK4-2",
+          "HSK4-5",
+          "HSK4-outline",
+          "HSK5-1",
+          "HSK5-3",
+          "HSK5-4",
+          "HSK5-5",
+          "HSK6-1",
+          "HSK6-2",
+          "HSK6-3",
+          "HSK6-outline"
+        ]
+      },
+      "validation": {
+        "records": 20,
+        "minutes": 1.8423673469387756,
+        "manifest_sha256": "699d8907ecd068b7e75580cc02e539416b0a05781209241625b824c17f174bd0",
+        "exam_keys": [
+          "HSK1-2",
+          "HSK2-2",
+          "HSK3-5",
+          "HSK4-3",
+          "HSK5-outline",
+          "HSK6-5"
+        ]
+      },
+      "test": {
+        "records": 20,
+        "minutes": 2.0391678004535145,
+        "manifest_sha256": "7855ffd5430cf668a8b126989e69be8ab92568f577b5f111384cc396bfdee2e0",
+        "exam_keys": [
+          "HSK1-4",
+          "HSK2-1",
+          "HSK3-outline",
+          "HSK4-4",
+          "HSK5-2",
+          "HSK6-4"
+        ]
+      },
+      "reference": {
+        "sample_id": "HSK4-1_Q01_U03",
+        "text": "不好意思,房间有点乱,我昨天刚搬过来,还没来得及收拾。",
+        "input_sha256": "187544eaf1871224d19ea5c81d9bd97c272ab4af1e228607744ca256153c4453",
+        "source": "training split only; provisional identity"
+      },
+      "voxcpm_steps": 419,
+      "effective_epochs": 10.020926756352765
+    },
+    "2": {
+      "train": {
+        "records": 275,
+        "minutes": 19.137416099773244,
+        "manifest_sha256": "e7c17eea22b6a331fcb6a3e58fc2462f0f80accb3d9df91e1d63327aa5a562f4",
+        "exam_keys": [
+          "HSK1-1",
+          "HSK1-3",
+          "HSK1-5",
+          "HSK1-outline",
+          "HSK2-3",
+          "HSK2-4",
+          "HSK2-5",
+          "HSK2-outline",
+          "HSK3-1",
+          "HSK3-2",
+          "HSK3-3",
+          "HSK3-4",
+          "HSK4-1",
+          "HSK4-2",
+          "HSK4-5",
+          "HSK4-outline",
+          "HSK5-1",
+          "HSK5-3",
+          "HSK5-4",
+          "HSK5-5",
+          "HSK6-1",
+          "HSK6-2",
+          "HSK6-3",
+          "HSK6-outline"
+        ]
+      },
+      "validation": {
+        "records": 20,
+        "minutes": 1.426900604686319,
+        "manifest_sha256": "f38ce2b52684280ba78585a6d9bc34d01496b83740882cdfae2fdcf5c46cb4b5",
+        "exam_keys": [
+          "HSK1-2",
+          "HSK2-2",
+          "HSK3-5",
+          "HSK4-3",
+          "HSK5-outline",
+          "HSK6-5"
+        ]
+      },
+      "test": {
+        "records": 20,
+        "minutes": 1.3404157218442934,
+        "manifest_sha256": "f4f8fc56ef5ac2dd7224f23b9e977df897561a6c06a5f266761e35d5d9ecaccf",
+        "exam_keys": [
+          "HSK1-4",
+          "HSK2-1",
+          "HSK3-outline",
+          "HSK4-4",
+          "HSK5-2",
+          "HSK6-4"
+        ]
+      },
+      "reference": {
+        "sample_id": "HSK6-3_Q16_U01",
+        "text": "第二部分第十六到三十题请选出正确答案现在开始第十六到二十题",
+        "input_sha256": "a6ef29ab1d14a6a02fa22480f28f34e2850e0376dfe73980476b1365e42eaa01",
+        "source": "training split only; provisional identity"
+      },
+      "voxcpm_steps": 172,
+      "effective_epochs": 10.007272727272728
+    }
+  }
+}

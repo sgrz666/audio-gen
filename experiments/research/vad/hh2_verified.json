@@ -1,0 +1,32 @@
+[
+  {
+    "file": "README.md",
+    "bytes": 2289,
+    "sha256": "bc7ed04222f932ea519e5969140a7fa14944becbbb3c0728a267c5bf9dc9c200",
+    "official_lfs_match": false
+  },
+  {
+    "file": "am.mvn",
+    "bytes": 8033,
+    "sha256": "df189fd5f4352df84a0fd464eeab4e450a5e645665d6b38f13c832492261a739",
+    "official_lfs_match": false
+  },
+  {
+    "file": "config.yaml",
+    "bytes": 1215,
+    "sha256": "486861ca26ddb79081663b6179cb204c6bfae71c52f04aafc48a9e9d8dde1e93",
+    "official_lfs_match": false
+  },
+  {
+    "file": "configuration.json",
+    "bytes": 365,
+    "sha256": "7bce8867e37d55c3dd8f672695ced18077a2be199ea529a5d432d5350fc0acba",
+    "official_lfs_match": false
+  },
+  {
+    "file": "model.pt",
+    "bytes": 1721366,
+    "sha256": "b3be75be477f0780277f3bae0fe489f48718f585f3a6e45d7dd1fbb1a4255fc5",
+    "official_lfs_match": true
+  }
+]

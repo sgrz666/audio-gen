@@ -1,0 +1,13 @@
+{
+  "role": "A",
+  "text": "嗯，那我先去书店取书。如果你比我先到，就在收银台旁边的长椅上等我。",
+  "seed": 29,
+  "reference": "HSK4-1_Q01_U03",
+  "cache_limit": 768,
+  "steps": {
+    "available": 568,
+    "used": 120
+  },
+  "budget_reached": false,
+  "sha256": "6576e9f927a44b3987b9143c4d485e2ba4e5c6822c004a009f7a334240e820de"
+}

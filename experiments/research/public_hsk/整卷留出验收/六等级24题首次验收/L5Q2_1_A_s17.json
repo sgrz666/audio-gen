@@ -1,0 +1,12 @@
+{
+  "name": "L5Q2_1_A_s17",
+  "text": "你们这次还要求每个人提交纸质材料吗？",
+  "role": "A",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 5.36,
+  "sha256": "16c1678527743d0f892358dfdbafd63dcff790f8672a7a831e1cf72f3b34a59c",
+  "status": "generated"
+}

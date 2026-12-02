@@ -1,0 +1,13 @@
+{
+  "role": "C",
+  "text": "广播说了什么？工作人员不要求提前排队，只提醒大家带好证件。",
+  "seed": 17,
+  "reference": "HSK6-3_Q16_U01",
+  "cache_limit": 768,
+  "steps": {
+    "available": 579,
+    "used": 84
+  },
+  "budget_reached": false,
+  "sha256": "41fa6d2374e5cb207043ad8e05b938b0b7e9cf17b4a3d3da80f1e8894cd2417b"
+}

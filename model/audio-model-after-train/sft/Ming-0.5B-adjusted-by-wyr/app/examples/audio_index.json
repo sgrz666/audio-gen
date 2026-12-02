@@ -1,0 +1,98 @@
+{
+  "2246e1275d737f525018fefba7bb903f069994fce6651a7cb06ccf00c3bdf2e4": {
+    "path": "D:\\keti\\hh_2\\demand\\evaluation\\cloud\\pro6000\\evaluation\\expanded_20261113\\voxcpm2_optimized_ref_1\\D037_seed17.wav",
+    "sha256": "7affec19dd9328ebe00f98ea25f989a0c9f7430c509678be7e38e3de966eb7b4",
+    "request": {
+      "text": "请大家安静，现在开始听录音。",
+      "voice": "archived_development_reference_1",
+      "model": {
+        "name": "openbmb/VoxCPM2",
+        "revision": "7936080b41163874f38610f46f438e2c0757f9fd",
+        "archived_run_config_sha256": "6f9eed8e2b59b9275d0b888c7e622763c9a9d6a660d73bd113f5ad668a2f60a0"
+      },
+      "controls": {
+        "seed": 17,
+        "mode": "archived_audio_only"
+      }
+    },
+    "source_attempt": {
+      "case_id": "D037",
+      "category": "语气语境",
+      "text": "请大家安静，现在开始听录音。",
+      "seed": 17,
+      "quality_review_status": "pending",
+      "audio": "D037_seed17.wav",
+      "generation_seconds": 0.8979650884866714,
+      "runtime_status": "generated",
+      "duration_s": 3.52,
+      "peak_absolute": 0.5033482313156128,
+      "audio_sha256": "7affec19dd9328ebe00f98ea25f989a0c9f7430c509678be7e38e3de966eb7b4",
+      "peak_cuda_bytes": 6256197120
+    },
+    "quality_review_status": "pending"
+  },
+  "eb900e7a3f15c1c721094ae90c1d412105cc8cb2bf835abc82c1ea3aeaa17840": {
+    "path": "D:\\keti\\hh_2\\demand\\evaluation\\cloud\\pro6000\\evaluation\\expanded_20261113\\voxcpm2_optimized_ref_1\\D007_seed17.wav",
+    "sha256": "0b5cc6a88dda2f8674053e9830617e63f8cee6a0204cb4367e264142656ec059",
+    "request": {
+      "text": "图书馆今天还开放吗？",
+      "voice": "archived_development_reference_1",
+      "model": {
+        "name": "openbmb/VoxCPM2",
+        "revision": "7936080b41163874f38610f46f438e2c0757f9fd",
+        "archived_run_config_sha256": "6f9eed8e2b59b9275d0b888c7e622763c9a9d6a660d73bd113f5ad668a2f60a0"
+      },
+      "controls": {
+        "seed": 17,
+        "mode": "archived_audio_only"
+      }
+    },
+    "source_attempt": {
+      "case_id": "D007",
+      "category": "多音字",
+      "text": "图书馆今天还开放吗？",
+      "seed": 17,
+      "quality_review_status": "pending",
+      "audio": "D007_seed17.wav",
+      "generation_seconds": 0.7551524639129639,
+      "runtime_status": "generated",
+      "duration_s": 2.88,
+      "peak_absolute": 0.5082590579986572,
+      "audio_sha256": "0b5cc6a88dda2f8674053e9830617e63f8cee6a0204cb4367e264142656ec059",
+      "peak_cuda_bytes": 6253968896
+    },
+    "quality_review_status": "pending"
+  },
+  "48c511a6ef8afbdaee4941336bdfa2c44fa3ccd31ba05f9c8de32aa8e56f70ca": {
+    "path": "D:\\keti\\hh_2\\demand\\evaluation\\cloud\\pro6000\\evaluation\\expanded_20261113\\voxcpm2_optimized_ref_1\\D008_seed17.wav",
+    "sha256": "32839c5859486e25d59fd8aaeda0d047af22e142cde14e85cf05d3b6fc1161d3",
+    "request": {
+      "text": "我明天把借来的书还给你。",
+      "voice": "archived_development_reference_1",
+      "model": {
+        "name": "openbmb/VoxCPM2",
+        "revision": "7936080b41163874f38610f46f438e2c0757f9fd",
+        "archived_run_config_sha256": "6f9eed8e2b59b9275d0b888c7e622763c9a9d6a660d73bd113f5ad668a2f60a0"
+      },
+      "controls": {
+        "seed": 17,
+        "mode": "archived_audio_only"
+      }
+    },
+    "source_attempt": {
+      "case_id": "D008",
+      "category": "多音字",
+      "text": "我明天把借来的书还给你。",
+      "seed": 17,
+      "quality_review_status": "pending",
+      "audio": "D008_seed17.wav",
+      "generation_seconds": 0.7576477378606796,
+      "runtime_status": "generated",
+      "duration_s": 2.88,
+      "peak_absolute": 0.5302806496620178,
+      "audio_sha256": "32839c5859486e25d59fd8aaeda0d047af22e142cde14e85cf05d3b6fc1161d3",
+      "peak_cuda_bytes": 6253575680
+    },
+    "quality_review_status": "pending"
+  }
+}

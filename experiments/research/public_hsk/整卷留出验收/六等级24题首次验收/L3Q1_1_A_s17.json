@@ -1,0 +1,12 @@
+{
+  "name": "L3Q1_1_A_s17",
+  "text": "这件衣服有些大，有小一点儿的吗？",
+  "role": "A",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 4.4,
+  "sha256": "d257a086a135e20fa021cd9f49033dd720baf4b9dd15e318ee3c796b09ae412e",
+  "status": "generated"
+}

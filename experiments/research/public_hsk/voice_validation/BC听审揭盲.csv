@@ -1,0 +1,7 @@
+﻿样音,甲版本,乙版本,音色偏好,播读偏好,原始备注
+B_D052_seed43,base,adapted,adapted,adapted,甲有颤音、杂音和截断，乙正常。
+B_D056_seed29,adapted,base,adapted,adapted,甲正常，乙有颤音、截断和杂音。
+B_D022_seed17,base,adapted,两者接近,两者接近,甲乙都正常。
+C_D052_seed43,adapted,base,adapted,adapted,甲正常，乙有杂音，最后声音减弱，但没截断。
+C_D056_seed29,base,adapted,adapted,adapted,甲有颤音、截断和杂音，乙正常。
+C_D022_seed17,adapted,base,两者接近,两者接近,两者都正常。

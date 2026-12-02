@@ -1,0 +1,1 @@
+{"role": "A", "text": "您好我已经进小区了马上给您送过去", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 585, "used": 64}, "budget_reached": false, "sha256": "4528dd3374e5e28d65a2618685e5606a3077dcb74964c58fef55e68c5a9abc47"}

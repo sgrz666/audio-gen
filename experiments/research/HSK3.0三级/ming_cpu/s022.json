@@ -1,0 +1,1 @@
+{"role": "B", "text": "我打算讲个故事", "device": "cuda", "seed": 17, "reference": "HSK5-3_Q13_U02", "cache_limit": 768, "steps": {"available": 594, "used": 27}, "budget_reached": false, "sha256": "7662bb980d597a6093bced1bd4db3ee0ec7f7d9b2a00f1fd0723eb11c3e14971"}

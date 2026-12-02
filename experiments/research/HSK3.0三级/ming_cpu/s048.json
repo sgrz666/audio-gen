@@ -1,0 +1,1 @@
+{"role": "B", "text": "便宜的房子就没那么方便了", "device": "cuda", "seed": 17, "reference": "HSK5-3_Q13_U02", "cache_limit": 768, "steps": {"available": 593, "used": 40}, "budget_reached": false, "sha256": "a62f856b1f0751f90dbdd2634cc94ae8017994b302c7ef23c3391dcf10e2d213"}

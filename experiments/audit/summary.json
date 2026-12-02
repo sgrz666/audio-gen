@@ -1,0 +1,127 @@
+{
+  "archives": [
+    {
+      "path": "data\\考试数据\\01_中文听力_一级_真题1-5及大纲样卷.zip",
+      "sha256": "888ba1aee461d923ac0a314200d721ae7f94696bd6480af901842bfd968e95cb",
+      "crc_bad_member": null
+    },
+    {
+      "path": "data\\考试数据\\02_中文听力_二级_真题1-5及大纲样卷.zip",
+      "sha256": "46ee10b6242772fae5acb738a86599c1770c94b7d8f9a745b4de8440e9925209",
+      "crc_bad_member": null
+    },
+    {
+      "path": "data\\考试数据\\03_中文听力_三级_真题1-5及大纲样卷.zip",
+      "sha256": "4c8574f96556d993c7ebb3f24cdffc49fb2722941f20f0e0c7fcd49186987ecf",
+      "crc_bad_member": null
+    },
+    {
+      "path": "data\\考试数据\\04_中文听力_四级_真题1-5及大纲样卷.zip",
+      "sha256": "19543fd3eababea7872c45c89b192098e27ce43283711b50d1f557a0cd08fa90",
+      "crc_bad_member": null
+    },
+    {
+      "path": "data\\考试数据\\05_中文听力_五级_真题1-5及大纲样卷.zip",
+      "sha256": "45c4b4c9a055e0889a4202d51aa8c429770b71789f301957d1342dae168ea044",
+      "crc_bad_member": null
+    },
+    {
+      "path": "data\\考试数据\\06_中文听力_六级_真题1-3.zip",
+      "sha256": "12ccfa94240a1bf451013fd6b7f78bf70581bc3540de1cc22fd2b2796891be64",
+      "crc_bad_member": null
+    },
+    {
+      "path": "data\\考试数据\\07_中文听力_六级_真题4-5及大纲样卷.zip",
+      "sha256": "31d8c55e2fdac09229a6f4e98c40e404a58695f4440e58ffbc3f3fe5f68b1652",
+      "crc_bad_member": null
+    }
+  ],
+  "samples": 7046,
+  "technical_issue_samples": 0,
+  "issues": {},
+  "decoded_hours": 9.044078325774754,
+  "exact_duplicate_groups": [
+    [
+      "HSK1-1_Q01_U01",
+      "HSK1-2_Q01_U01",
+      "HSK1-3_Q01_U01",
+      "HSK1-5_Q01_U01"
+    ],
+    [
+      "HSK1-1_Q01_U02",
+      "HSK1-2_Q01_U02",
+      "HSK1-3_Q01_U02",
+      "HSK1-4_Q01_U02",
+      "HSK1-5_Q01_U02"
+    ],
+    [
+      "HSK2-1_Q01_U01",
+      "HSK2-2_Q01_U01",
+      "HSK2-3_Q01_U01",
+      "HSK2-4_Q01_U01",
+      "HSK2-5_Q01_U01"
+    ],
+    [
+      "HSK2-1_Q01_U02",
+      "HSK2-2_Q01_U02",
+      "HSK2-3_Q01_U02",
+      "HSK2-4_Q01_U02",
+      "HSK2-5_Q01_U02"
+    ],
+    [
+      "HSK2-outline_Q28_U02",
+      "HSK2-outline_Q28_U07"
+    ],
+    [
+      "HSK2-outline_Q28_U03",
+      "HSK2-outline_Q28_U08"
+    ],
+    [
+      "HSK3-outline_Q06_U03",
+      "HSK3-outline_Q06_U08"
+    ],
+    [
+      "HSK4-2_Q01_U01",
+      "HSK4-3_Q01_U01"
+    ],
+    [
+      "HSK4-2_Q01_U02",
+      "HSK4-3_Q01_U02"
+    ],
+    [
+      "HSK4-4_Q01_U01",
+      "HSK4-5_Q01_U01"
+    ],
+    [
+      "HSK4-4_Q01_U02",
+      "HSK4-5_Q01_U02"
+    ],
+    [
+      "HSK5-1_Q01_U01",
+      "HSK5-2_Q01_U01"
+    ],
+    [
+      "HSK6-1_Q01_U01",
+      "HSK6-2_Q01_U01"
+    ],
+    [
+      "HSK6-1_Q01_U02",
+      "HSK6-2_Q01_U02"
+    ],
+    [
+      "HSK6-3_Q01_U02",
+      "HSK6-4_Q01_U02",
+      "HSK6-5_Q01_U02"
+    ],
+    [
+      "HSK6-4_Q01_U01",
+      "HSK6-5_Q01_U01"
+    ]
+  ],
+  "training_ready": 0,
+  "limitations": [
+    "No listening or phonetic verification",
+    "Exact hashes do not detect near duplicates",
+    "No speaker identity confirmation"
+  ]
+}

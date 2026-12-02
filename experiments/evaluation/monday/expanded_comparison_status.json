@@ -1,0 +1,26 @@
+{
+  "updated_at": "2026-11-13T08:22:55.245617+08:00",
+  "user_review": "72 clips reviewed; VoxCPM2 two known content errors, Ming no content errors reported; earlier Ming error attribution corrected",
+  "new_candidates": {
+    "ZONOS3-Mini": {
+      "code_revision": "3a294675a06dd496242e8dbdf2232116a874f67a",
+      "stage": "official_code_downloaded_and_indexed",
+      "runtime_issue": "Official SGL path Linux/CUDA12.8; local toolkit12.6; GGUF is distinct quantized condition"
+    },
+    "Qwen3-TTS": {
+      "code_revision": "022e286b98fbec7e1e916cb940cdf532cd9f488e",
+      "stage": "isolated_environment_installed_import_exit0",
+      "environment": ".venv-qwen",
+      "weights_downloaded": false,
+      "inference_completed": false,
+      "local_deviation": "Reuses torch2.12.0+cu132 and torchaudio2.11.1; not full deployment validation"
+    }
+  },
+  "protocol": "research/多模型与实时性对照计划.md",
+  "next_actions": [
+    "Pin and download Qwen 12Hz 1.7B CustomVoice weights for fixed native-voice diagnostic; keep Base checkpoint separate for cloning",
+    "Resolve ZONOS CUDA toolchain or full-precision Linux runtime",
+    "Add MOSS-TTS-Realtime latency benchmark and IndexTTS2.5 controllability comparison",
+    "Retain large-model quality ceiling queue"
+  ]
+}

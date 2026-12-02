@@ -1,0 +1,44 @@
+{
+  "protocol": "expanded_20261113",
+  "reviewed_at": "2026-11-13T13:26:02.370Z",
+  "feedback": {
+    "firered/D044/29": {
+      "verdict": "incorrect",
+      "notes": "录读为误"
+    },
+    "firered/D047/29": {
+      "verdict": "incorrect",
+      "notes": "漏读了一个明"
+    },
+    "firered/D058/17": {
+      "verdict": "incorrect",
+      "notes": "等读为顶"
+    },
+    "ming/D052/43": {
+      "verdict": "incorrect",
+      "notes": "周末常有同学一起去漏读"
+    },
+    "ming/D056/17": {
+      "verdict": "incorrect",
+      "notes": "听懂别人怎样使用这些词同样重要 漏读"
+    },
+    "ming/D056/29": {
+      "verdict": "incorrect",
+      "notes": "听懂别人怎样使用这些词同样重要 漏读，而且有杂音"
+    },
+    "vox/D048/29": {
+      "verdict": "incorrect",
+      "notes": "请读为您"
+    },
+    "index/D047/43": {
+      "verdict": "correct"
+    },
+    "ming/D001/17": {
+      "verdict": "correct",
+      "notes": "感觉是杂音"
+    },
+    "moss4/D047/43": {
+      "verdict": "correct"
+    }
+  }
+}

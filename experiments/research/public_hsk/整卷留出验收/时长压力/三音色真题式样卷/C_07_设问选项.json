@@ -1,0 +1,11 @@
+{
+  "name": "C_07_设问选项",
+  "text": "第7题。请问，步行小组为什么绕行？甲，桥上人太多。乙，雨水冲坏山路。丙，为了观看日出。",
+  "role": "C",
+  "seed": 17,
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 10.24,
+  "sha256": "d96b165dc6723e776186989785ab9fabc5e4a865512c7c42ee002fd5d3c1fc21",
+  "status": "generated"
+}

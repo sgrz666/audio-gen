@@ -1,0 +1,1 @@
+{"role": "A", "text": "屋子里有点黑把沙发旁边的灯打开吧", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 584, "used": 67}, "budget_reached": false, "sha256": "e20d515e30aff030c68076132d519a990c5c457d3f415f9d747c8c99c35e6a53"}

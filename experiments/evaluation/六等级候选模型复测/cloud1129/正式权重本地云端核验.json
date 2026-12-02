@@ -1,0 +1,26 @@
+[
+  {
+    "role": "B",
+    "local_zip": "delivery\\GitHub发布包\\B_best.zip",
+    "member": "research/public_hsk/首尾缺字修复/B_best.pt",
+    "bytes": 824605013,
+    "cloud_path": "/root/autodl-fs/hh2/results/experimental_adaptation/ming05/cluster_0/best.pt",
+    "sha256": "d8ae04dc2df63ce889d0a1eac0c4eb30c4802314f1a07ffb006079b868470a96"
+  },
+  {
+    "role": "A",
+    "local_zip": "delivery\\GitHub发布包\\A_best.zip",
+    "member": "research/public_hsk/首尾缺字修复/A_best.pt",
+    "bytes": 824605141,
+    "cloud_path": "/root/autodl-fs/hh2/results/experimental_adaptation/ming05/cluster_1/best.pt",
+    "sha256": "9be91bfd14278372dfd78457c0d13a96f096fd1bd17cbbdc06bf0f1cf1012a4b"
+  },
+  {
+    "role": "C",
+    "local_zip": "delivery\\GitHub发布包\\C_best.zip",
+    "member": "research/public_hsk/首尾缺字修复/C_best.pt",
+    "bytes": 824605141,
+    "cloud_path": "/root/autodl-fs/hh2/results/experimental_adaptation/ming05/cluster_2/best.pt",
+    "sha256": "15ddb47654b58e5e34b16781a750fb8eee54b1e4f5f21933d012482e4890fd5e"
+  }
+]

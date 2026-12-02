@@ -1,0 +1,13 @@
+{
+  "role": "B",
+  "text": "你觉得这件衬衫怎么样",
+  "seed": 17,
+  "reference": "HSK5-3_Q13_U02",
+  "cache_limit": 768,
+  "steps": {
+    "available": 595,
+    "used": 35
+  },
+  "budget_reached": false,
+  "sha256": "14e3ca11601b5ee064aad8b03ef3188a6675b5eb1f695454d22e5cdd9373de4d"
+}

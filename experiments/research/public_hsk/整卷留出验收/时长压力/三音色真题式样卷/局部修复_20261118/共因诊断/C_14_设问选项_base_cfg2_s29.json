@@ -1,0 +1,27 @@
+{
+  "id": "C_14_设问选项_base_cfg2_s29",
+  "case": "C_14_设问选项",
+  "role": "C",
+  "text": "第十四题。请问，师傅先要做什么？甲，清理阳台。乙，联系物业。丙，到仓库领零件。",
+  "adapter": false,
+  "cfg": 2.0,
+  "seed": 29,
+  "group": "mechanism",
+  "device": "cuda:0",
+  "reference": "HSK6-3_Q16_U01",
+  "prompt_text": "第二部分第十六到三十题请选出正确答案现在开始第十六到二十题。",
+  "cache": 1024,
+  "sigma": 0.25,
+  "temperature": 0.0,
+  "raw_text": true,
+  "trim_silence": false,
+  "max_decode_steps": 1000,
+  "status": "generated",
+  "seconds": 5.76,
+  "sha256": "39bfe9bbbdcf10d5a6a64ebfb3f3c47ba9253378c15374fd1886d23266466cd4",
+  "elapsed_seconds": 9.141000000000076,
+  "steps": {
+    "available": 824,
+    "used": 72
+  }
+}

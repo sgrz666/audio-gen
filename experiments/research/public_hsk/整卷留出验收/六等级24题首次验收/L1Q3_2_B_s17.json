@@ -1,0 +1,12 @@
+{
+  "name": "L1Q3_2_B_s17",
+  "text": "他在学校。",
+  "role": "B",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 1.36,
+  "sha256": "d8d37378a80a8dbe243ef77328a470737c8a5f4bc2c82be7cf7a8b3ea2b047f3",
+  "status": "generated"
+}

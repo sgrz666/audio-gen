@@ -1,0 +1,23 @@
+{
+  "segments": 126,
+  "counts": {
+    "('base', 17, 'A')": 12,
+    "('base', 17, 'B')": 12,
+    "('base', 17, 'C')": 12,
+    "('adapted', 29, 'A')": 15,
+    "('adapted', 43, 'A')": 15,
+    "('adapted', 29, 'B')": 15,
+    "('adapted', 43, 'B')": 15,
+    "('adapted', 29, 'C')": 15,
+    "('adapted', 43, 'C')": 15
+  },
+  "speech_seconds": 737.0,
+  "generate_seconds": 1264.0223677754402,
+  "sha256": {
+    "tiny/三音色样卷.wav": "b02df815b195c30bc3d2f9ed197f795beddded6e8a0b9e0602fc9352c6356bd0",
+    "tiny/播放时间线.json": "579913fcc12f9b00a03879771fa8d92a756f16c1be07f471d3abb7a3fdaa54c4",
+    "run.log": "93ad176d4d5b010783aa15b9e5999b7a5d0e34e325daac52072db79d88e17318",
+    "run_tiny_stability.py": "652ea06a21a34a10beef4575431bc129130192779c0d759606402744322e070f",
+    "大卡集中补验126段.json": "b60299bbcf4972f9630a71b3bca5a5061412753e5d1f9fe048665827d78a2bd8"
+  }
+}

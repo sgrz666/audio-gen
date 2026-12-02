@@ -1,0 +1,14 @@
+{
+  "source": "轻停顿_s17.wav",
+  "rejected": [
+    "短停顿",
+    "中停顿"
+  ],
+  "feedback": "短版本还是停顿太长了。中版本就更不行了。",
+  "cut_seconds": [
+    3.56,
+    3.865
+  ],
+  "crossfade_ms": 12,
+  "review": "待听审"
+}

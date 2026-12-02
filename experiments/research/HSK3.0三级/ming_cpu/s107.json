@@ -1,0 +1,1 @@
+{"role": "C", "text": "每题听两次例如", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 591, "used": 26}, "budget_reached": false, "sha256": "5b0c388e33fbf0df070d34a6c37378c2ca29212577a54e9398e66124df97f07f"}

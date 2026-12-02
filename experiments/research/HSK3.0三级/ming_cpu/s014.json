@@ -1,0 +1,1 @@
+{"role": "A", "text": "没关系我有伞我送你去公交车站", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 584, "used": 61}, "budget_reached": false, "sha256": "390d76b5f31ecb8cf5697decafe157df8269b3cb1775e2b0d41a0dbbd9906326"}

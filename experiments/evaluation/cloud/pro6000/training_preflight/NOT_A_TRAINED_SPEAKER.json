@@ -1,0 +1,7 @@
+{
+  "purpose": "Forward/backward, checkpoint, optimizer/scheduler resume and inference-load engineering test only",
+  "data": "Three unverified development references from different candidate speakers, not an identity-labeled corpus",
+  "quality_claim": false,
+  "deliverable_adapter": false,
+  "training_ready_corpus": false
+}

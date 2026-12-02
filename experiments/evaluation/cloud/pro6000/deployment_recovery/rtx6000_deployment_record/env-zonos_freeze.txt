@@ -1,0 +1,3 @@
+
+STDERR
+/root/autodl-tmp/hh2/env-zonos/bin/python: No module named pip

@@ -1,0 +1,12 @@
+{
+  "bytes": 1498896,
+  "sha256": "a6fd00f6f3933f7073be938e46df53b071282067d6af0d649ed76b712b3271a9",
+  "files": 10,
+  "summary": {
+    "records": 7046,
+    "failures": 0,
+    "training_ready": 0,
+    "human_approved": 0,
+    "labels_are_candidates_only": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "phase": "resume",
+  "status": "completed",
+  "elapsed_seconds": 38.082484014332294,
+  "optimizer_steps_observed": 5,
+  "intervals_between_optimizer_steps_s": [
+    5.772089660167694,
+    0.1512288674712181,
+    0.12945668399333954,
+    0.920227475464344
+  ],
+  "peak_allocated_bytes": 15661782016,
+  "peak_reserved_bytes": 15961423872,
+  "torch": "2.8.0+cu128",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "scope": "Engineering-only; intervals include instrumentation and occasional saves, not a full-training duration estimate"
+}

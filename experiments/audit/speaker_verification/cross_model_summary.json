@@ -1,0 +1,10 @@
+{
+  "model": "eres2net_base.onnx",
+  "model_sha256": "1a331345f04805badbb495c775a6ddffcdd1a732567d5ec8b3d5749e3c7a5e4b",
+  "selected_samples": 54,
+  "nonanchor_samples": 51,
+  "nonanchor_agreements": 49,
+  "nonanchor_disagreements": 2,
+  "accuracy_measured": false,
+  "note": "Targeted review subset; agreement is not correctness. Shared short anchors remain a limitation. Scores from different architectures are not calibrated against each other."
+}

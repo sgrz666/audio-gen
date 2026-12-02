@@ -1,0 +1,11 @@
+{
+  "bytes": 1281270,
+  "sha256": "b8627b3a14d0aee684880efd1770258355389657766e2462c605a72bd8ddfa36",
+  "files": 8,
+  "summary": {
+    "records": 7046,
+    "failures": 0,
+    "human_verified": 0,
+    "alignment_is_not_transcript_verification": true
+  }
+}

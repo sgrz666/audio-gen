@@ -1,0 +1,1 @@
+{"role": "B", "text": "弟弟你每次刷牙的时间太短了得刷两分钟以上才行一直不好好刷牙的话以后会牙疼的", "device": "cuda", "seed": 17, "reference": "HSK5-3_Q13_U02", "cache_limit": 768, "steps": {"available": 573, "used": 118}, "budget_reached": false, "sha256": "8683c912fd5fc2cdfdc9182e22c7e97bfb867fe827cac4e6a644dc3c095691d3"}

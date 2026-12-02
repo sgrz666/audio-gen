@@ -1,0 +1,32 @@
+{
+  "frozen_at": "2026-11-14T00:03:54.958492+08:00",
+  "clusters": {
+    "0": {
+      "cases": 27,
+      "sha256": "4e30858bc9250fee2927239d929889101febf76c79820aa905f08864171fb380"
+    },
+    "1": {
+      "cases": 30,
+      "sha256": "aca1ba4b7c56d073870fe6430870b54adfde246201dd004178dd2f78cadff18e"
+    },
+    "2": {
+      "cases": 30,
+      "sha256": "7e637729d9121deb28cce51284beba71a9c8dfa8500e115e36bdc5f78ed07154"
+    }
+  },
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "states": [
+    "base",
+    "adapted"
+  ],
+  "reference": "fixed training-only reference in adaptation protocol; native source for Ming/Qwen/Audio8, official16k encoder input for Vox",
+  "test_selection": "held-out test never used for checkpoint selection",
+  "diagnostics": "Previously exposed cases reported separately; not unseen generalization",
+  "inference": "Identical native decoding options before/after; raw unsplit text; no postprocessing. Runtime during shared GPU activity is not isolated latency benchmark. Separate isolated timing follows.",
+  "human_quality": "unreviewed; ASR and speaker similarity are proxy measurements, not final acceptance",
+  "trained_models": "eligible models only; retain failed and untrained baselines"
+}

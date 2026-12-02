@@ -1,0 +1,12 @@
+{
+  "name": "L2Q3_1_A_s17",
+  "text": "我想坐公共汽车去，可是车还没来。",
+  "role": "A",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 5.28,
+  "sha256": "9cf0e053a5a4d94b2af46af6b10db15c7b321710c19494bb34b9e3d96f416bf8",
+  "status": "generated"
+}

@@ -1,0 +1,111 @@
+{
+  "_id": "65bb9cdaff80913e34309d1f",
+  "id": "funasr/fsmn-vad",
+  "private": false,
+  "pipeline_tag": "voice-activity-detection",
+  "library_name": "funasr",
+  "tags": [
+    "funasr",
+    "VAD",
+    "FunASR",
+    "voice-activity-detection",
+    "speech-segmentation",
+    "zh",
+    "en",
+    "license:apache-2.0",
+    "region:us"
+  ],
+  "downloads": 6121,
+  "likes": 28,
+  "modelId": "funasr/fsmn-vad",
+  "author": "funasr",
+  "sha": "df20e6b30c653645fa4ff125cacfcabd1020a669",
+  "lastModified": "2026-06-19T09:39:05.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "apache-2.0",
+    "language": [
+      "zh",
+      "en"
+    ],
+    "pipeline_tag": "voice-activity-detection",
+    "tags": [
+      "VAD",
+      "FunASR",
+      "voice-activity-detection",
+      "speech-segmentation"
+    ],
+    "library_name": "funasr"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "daab921837ffe7c2a4981ae0eb0101259e1409a7",
+      "size": 1631
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "b18b15693e76b445d735b4daec39bba97571e7b9",
+      "size": 2289
+    },
+    {
+      "rfilename": "am.mvn",
+      "blobId": "77070ed5b1c53322ccbcd1e866e715a8b08a5d4c",
+      "size": 8033
+    },
+    {
+      "rfilename": "config.yaml",
+      "blobId": "4664aef9579e7aeea8a6081045a84dcbd354ce3e",
+      "size": 1215
+    },
+    {
+      "rfilename": "configuration.json",
+      "blobId": "c5f8b9e15c29b9e71e6a8991e7444c8376270de7",
+      "size": 365
+    },
+    {
+      "rfilename": "example/vad_example.wav",
+      "blobId": "662a099f15303625769d4bb197441d9d15199c09",
+      "size": 2261722,
+      "lfs": {
+        "sha256": "a7431f0169ef76ef630c945a1d2c3675d8c8c2df2ae4a6b16f8a88ba1bccfbbb",
+        "size": 2261722,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "fig/struct.png",
+      "blobId": "1d102a97cddb36ecac275f7d7fcc0504503455cd",
+      "size": 27914
+    },
+    {
+      "rfilename": "model.pt",
+      "blobId": "71f70b83cd129c16d401fef5aaf7a070753ee5db",
+      "size": 1721366,
+      "lfs": {
+        "sha256": "b3be75be477f0780277f3bae0fe489f48718f585f3a6e45d7dd1fbb1a4255fc5",
+        "size": 1721366,
+        "pointerSize": 132
+      }
+    }
+  ],
+  "spaces": [
+    "eustlb/vad-models-on-the-hub",
+    "FunAudioLLM/Fun-ASR-Nano",
+    "FunAudioLLM/Fun-CineForge-Demo",
+    "FunAudioLLM/FunClip",
+    "FunAudioLLM/Fun-ASR-Nano-GPU-Debug",
+    "bingoood/Fun-ASR-Nano",
+    "ksrgszk/Fun-ASR-Nano",
+    "feeday/Fun-ASR-Nano",
+    "yellow60852/LinuxTypeless-ASR",
+    "cstorm125/Fun-ASR-Nano",
+    "hoangquocvietbro/demo",
+    "mrfakename/paraformer-zh"
+  ],
+  "createdAt": "2024-02-01T13:30:02.000Z",
+  "usedStorage": 3983088
+}

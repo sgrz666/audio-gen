@@ -1,0 +1,102 @@
+{
+  "source": {
+    "repo": "ASLP-lab/M5-TTS-50M-CustomVoice",
+    "revision": "e871c4f80156efcd698fc22d4e6f55cd3e6c00d9",
+    "download_endpoint": "https://hf-mirror.com",
+    "files": [
+      {
+        "file": ".gitattributes",
+        "size": 1580,
+        "sha256": null
+      },
+      {
+        "file": "README.md",
+        "size": 2331,
+        "sha256": null
+      },
+      {
+        "file": "README_zh.md",
+        "size": 2214,
+        "sha256": null
+      },
+      {
+        "file": "conditioning.json",
+        "size": 895,
+        "sha256": null
+      },
+      {
+        "file": "config.json",
+        "size": 150,
+        "sha256": null
+      },
+      {
+        "file": "model.safetensors",
+        "size": 599414424,
+        "sha256": "faf964d33ff0e02f5a319914980b00abd1eed56c79bc27df56b543a38eab0b90"
+      },
+      {
+        "file": "tokenizer/special_tokens_map.json",
+        "size": 22851,
+        "sha256": null
+      },
+      {
+        "file": "tokenizer/tokenizer.json",
+        "size": 17524745,
+        "sha256": "c8e344fb99b05f0a3f8a126a137d6a21a4af73470548c1a4031c89935e67713d"
+      },
+      {
+        "file": "tokenizer/tokenizer_config.json",
+        "size": 369401,
+        "sha256": null
+      }
+    ]
+  },
+  "codec_source": {
+    "repo": "ASLP-lab/M5-TTS-Audio-Tokenizer",
+    "revision": "1466860350eac199280b6eaa8e90e55dc5cf051e",
+    "download_endpoint": "https://hf-mirror.com",
+    "files": [
+      {
+        "file": ".gitattributes",
+        "size": 1519,
+        "sha256": null
+      },
+      {
+        "file": "README.md",
+        "size": 2525,
+        "sha256": null
+      },
+      {
+        "file": "README_zh.md",
+        "size": 2341,
+        "sha256": null
+      },
+      {
+        "file": "config.json",
+        "size": 2336,
+        "sha256": null
+      },
+      {
+        "file": "configuration.json",
+        "size": 76,
+        "sha256": null
+      },
+      {
+        "file": "model.safetensors",
+        "size": 682293092,
+        "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+      },
+      {
+        "file": "preprocessor_config.json",
+        "size": 234,
+        "sha256": null
+      }
+    ]
+  },
+  "python": "3.12.3",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.6",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "runner_sha256": "907d6f4a084649c9cb3b7acd804653701b8102e4078916a4260792f57d4e5f13",
+  "protocol_sha256": "9150e4263fd599bd2903bbf07f0de5145adfc7a5d9aca99f969240e6d611cd09"
+}

@@ -1,0 +1,127 @@
+{
+  "template_source": [
+    {
+      "file": "chat_template.jinja",
+      "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+      "pinned_revision": "be7766a6735b98bd793f7c79fb720b4d0f5d13b8",
+      "source": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5/resolve/be7766a6735b98bd793f7c79fb720b4d0f5d13b8/chat_template.jinja"
+    }
+  ],
+  "model_source": {
+    "repo": "OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5",
+    "revision": "be7766a6735b98bd793f7c79fb720b4d0f5d13b8",
+    "download_endpoint": "https://hf-mirror.com",
+    "files": [
+      {
+        "file": "__init__.py",
+        "size": 254,
+        "sha256": null
+      },
+      {
+        "file": "added_tokens.json",
+        "size": 790,
+        "sha256": null
+      },
+      {
+        "file": "config.json",
+        "size": 10045,
+        "sha256": null
+      },
+      {
+        "file": "configuration_moss_tts.py",
+        "size": 7160,
+        "sha256": null
+      },
+      {
+        "file": "gpt2_decoder.py",
+        "size": 30896,
+        "sha256": null
+      },
+      {
+        "file": "merges.txt",
+        "size": 1671853,
+        "sha256": null
+      },
+      {
+        "file": "model.safetensors",
+        "size": 9100859544,
+        "sha256": "608f1ff64bc6caa9be836060fc7c78a15c4658c4a07b8d73c78d6f70d1b39c23"
+      },
+      {
+        "file": "modeling_moss_tts.py",
+        "size": 26379,
+        "sha256": null
+      },
+      {
+        "file": "processing_moss_tts.py",
+        "size": 37496,
+        "sha256": null
+      },
+      {
+        "file": "processor_config.json",
+        "size": 210,
+        "sha256": null
+      },
+      {
+        "file": "qwen3_decoder.py",
+        "size": 25473,
+        "sha256": null
+      },
+      {
+        "file": "special_tokens_map.json",
+        "size": 394,
+        "sha256": null
+      },
+      {
+        "file": "tokenizer.json",
+        "size": 11423220,
+        "sha256": "06902d1fb775216338802205886a24bc715ccc606bd872a892e3d3c83ca1b9e2"
+      },
+      {
+        "file": "tokenizer_config.json",
+        "size": 5727,
+        "sha256": null
+      },
+      {
+        "file": "vocab.json",
+        "size": 2776833,
+        "sha256": null
+      }
+    ],
+    "selected_patterns": [
+      "*.json",
+      "*.safetensors",
+      "*.py",
+      "*.txt",
+      "*.model"
+    ]
+  },
+  "reference": {
+    "sample_id": "HSK4-4_Q04_U02",
+    "candidate_cluster": "1",
+    "text": "这座城市不但气候很适合人们生活,而且景色也很漂亮。我真希望自己可以永远留在这里",
+    "duration": 13.088,
+    "identity_confirmed": false,
+    "audio": "HSK4-4_Q04_U02.wav",
+    "sha256": "254c009cd6bd2cc40ab5610550884702eb21a530d825a216a6c141d1a63969f5",
+    "usage": "Fixed development reference; identity and transcript not yet independently human-verified; not a final training speaker label"
+  },
+  "condition": "Base voice cloning; fixed development reference, identity and transcript unverified",
+  "attention_backend": "sdpa; cudnn_sdp disabled",
+  "dtype": "bfloat16",
+  "generation": {
+    "max_new_tokens": 4096,
+    "do_sample": true,
+    "audio_temperature": 1.7,
+    "audio_top_p": 0.8,
+    "audio_top_k": 25,
+    "audio_repetition_penalty": 1.0
+  },
+  "language": "Chinese",
+  "torch": "2.8.0+cu128",
+  "python": "3.12.3",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "runner_sha256": "38541531e55508e85e3788e65e3d9b42372f5784a5bbd9b4c4a33d2305806a0f",
+  "protocol_sha256": "a78c800aaf325d8764068a6cf5e7380ce230254bdf325f5c4f06826d765af355",
+  "seed_method": "random.seed + numpy.random.seed + torch.manual_seed + torch.cuda.manual_seed_all"
+}

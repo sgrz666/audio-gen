@@ -1,0 +1,1 @@
+{"role": "C", "text": "说话人在什么地方发现的小猫", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 590, "used": 38}, "budget_reached": false, "sha256": "fc8082892d5a7721ce129d1f80a36ebf2df744d5358bee90436c5f1719aeb052"}

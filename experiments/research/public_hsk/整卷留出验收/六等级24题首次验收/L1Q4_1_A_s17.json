@@ -1,0 +1,12 @@
+{
+  "name": "L1Q4_1_A_s17",
+  "text": "今天我坐车去商店买苹果。",
+  "role": "A",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 3.76,
+  "sha256": "1fde894631a476dc26610c4159689b2d9aff5f032c1746a7184ea4d21ec494bc",
+  "status": "generated"
+}

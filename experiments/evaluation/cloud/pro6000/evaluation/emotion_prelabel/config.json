@@ -1,0 +1,42 @@
+{
+  "source": {
+    "repo": "emotion2vec/emotion2vec_plus_large",
+    "revision": "6c303ba987b86b93193de93e34bb2b077a6bedc4",
+    "files": [
+      {
+        "file": "README.md",
+        "size": 5755,
+        "sha256": null
+      },
+      {
+        "file": "config.yaml",
+        "size": 5552,
+        "sha256": null
+      },
+      {
+        "file": "configuration.json",
+        "size": 343,
+        "sha256": null
+      },
+      {
+        "file": "model.pt",
+        "size": 1945790254,
+        "sha256": "be501a01f26fcdc7663a062dff86af839afbaef7c4de32f5e42d7e1ad2784da4"
+      },
+      {
+        "file": "tokens.txt",
+        "size": 119,
+        "sha256": null
+      }
+    ],
+    "purpose": "Candidate acoustic emotion labels; no automatic training acceptance"
+  },
+  "input_manifest_sha256": "38c5093c5d1f1b02bc08e84bf5baf5e28e6082b92e0df9f394a6c8c944e7cbf4",
+  "device": "cuda:0",
+  "granularity": "utterance",
+  "extract_embedding": false,
+  "purpose": "Acoustic emotion candidates only; no training labels approved; no text used to infer emotion",
+  "pilot": "100 length-stratified deterministic clips first",
+  "torch": "2.8.0+cu128",
+  "samples": 7046
+}

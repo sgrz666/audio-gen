@@ -1,0 +1,15 @@
+{
+  "model": "ming05",
+  "cluster": "1",
+  "state": "base",
+  "reference": {
+    "sample_id": "HSK4-1_Q01_U03",
+    "text": "不好意思,房间有点乱,我昨天刚搬过来,还没来得及收拾。",
+    "input_sha256": "187544eaf1871224d19ea5c81d9bd97c272ab4af1e228607744ca256153c4453",
+    "source": "training split only; provisional identity"
+  },
+  "evaluation_protocol_sha256": "0f3549d0140b93aa03a3bbbbf5d44cf33023968fb31b0ccaa87e98cebc664bc2",
+  "runtime_scope": "shared GPU; not isolated latency",
+  "seed_method": "python numpy torch cuda",
+  "postprocessing": "none"
+}

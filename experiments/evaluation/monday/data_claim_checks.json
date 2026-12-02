@@ -1,0 +1,20 @@
+{
+  "samples": 7046,
+  "exams": 36,
+  "levels": 6,
+  "decoded_hours": 9.044078325774754,
+  "audio_formats": [
+    [
+      44100,
+      1,
+      16
+    ]
+  ],
+  "duplicate_groups": 16,
+  "training_ready": 0,
+  "source_hash_matches": 7046,
+  "changed_samples": 270,
+  "cross_model_agree": 201,
+  "cross_model_disagree": 69,
+  "scope": "Recomputed from retained row-level audit records; archive bytes not re-read in this pass. Speaker identity accuracy remains unmeasured."
+}

@@ -1,0 +1,29 @@
+# Large binaries and experiment data (not included in this snapshot)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.msgpack
+*.wav
+*.mp3
+*.flac
+*.npz
+*.npy
+*.tar.gz
+*.part
+*.so
+
+# Python / environment artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.local_packages/
+.git/
+
+# Nested repositories and checkpoints
+**/.git/
+**/checkpoints/

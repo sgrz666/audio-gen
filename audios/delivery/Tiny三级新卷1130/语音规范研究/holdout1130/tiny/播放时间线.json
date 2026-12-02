@@ -1,0 +1,290 @@
+[
+  {
+    "id": "L1a_A",
+    "role": "A",
+    "text": "桌上有三个苹果。我只拿一个。",
+    "start": 0.0,
+    "seconds": 4.0,
+    "fragments": 1
+  },
+  {
+    "id": "L1b_A",
+    "role": "A",
+    "text": "你看见了什么？我看见一只小猫。",
+    "start": 4.5,
+    "seconds": 4.4,
+    "fragments": 1
+  },
+  {
+    "id": "L2a_A",
+    "role": "A",
+    "text": "小王把水倒了吗？他倒了一杯水。",
+    "start": 10.9,
+    "seconds": 4.0,
+    "fragments": 1
+  },
+  {
+    "id": "L2b_A",
+    "role": "A",
+    "text": "椅子怎么了？那把椅子倒了。",
+    "start": 15.4,
+    "seconds": 3.6,
+    "fragments": 1
+  },
+  {
+    "id": "L3a_A",
+    "role": "A",
+    "text": "借来的雨衣怎么办？还得明天还。",
+    "start": 21.0,
+    "seconds": 4.4,
+    "fragments": 1
+  },
+  {
+    "id": "L3b_A",
+    "role": "A",
+    "text": "这件雨衣干了吗？还得再等一会儿。",
+    "start": 25.9,
+    "seconds": 4.4,
+    "fragments": 1
+  },
+  {
+    "id": "L4a_A",
+    "role": "A",
+    "text": "是小周星期五来取吗？是小林星期五来取。",
+    "start": 32.3,
+    "seconds": 6.2,
+    "fragments": 1
+  },
+  {
+    "id": "L4b_A",
+    "role": "A",
+    "text": "是小林星期四来取吗？是小林星期五来取。",
+    "start": 39.0,
+    "seconds": 5.6,
+    "fragments": 1
+  },
+  {
+    "id": "L5a_A",
+    "role": "A",
+    "text": "排队时情况如何？等候的人越多，队伍移动得越慢。",
+    "start": 46.6,
+    "seconds": 6.8,
+    "fragments": 1
+  },
+  {
+    "id": "L5b_A",
+    "role": "A",
+    "text": "广播说了什么？工作人员不要求提前排队，只提醒大家带好证件。",
+    "start": 53.9,
+    "seconds": 8.7,
+    "fragments": 2
+  },
+  {
+    "id": "L6a_A",
+    "role": "A",
+    "text": "归档有时间限制吗？这批材料还得逐项核对，核对完才能还给原单位。",
+    "start": 64.6,
+    "seconds": 9.4,
+    "fragments": 2
+  },
+  {
+    "id": "L6b_A",
+    "role": "A",
+    "text": "复查发现了什么？测量的次数越多，估计值越稳定，但系统偏差仍需单独排查。",
+    "start": 74.5,
+    "seconds": 10.2,
+    "fragments": 2
+  },
+  {
+    "id": "L1a_B",
+    "role": "B",
+    "text": "桌上有三个苹果。我只拿一个。",
+    "start": 86.7,
+    "seconds": 3.7,
+    "fragments": 1
+  },
+  {
+    "id": "L1b_B",
+    "role": "B",
+    "text": "你看见了什么？我看见一只小猫。",
+    "start": 90.9,
+    "seconds": 3.5,
+    "fragments": 1
+  },
+  {
+    "id": "L2a_B",
+    "role": "B",
+    "text": "小王把水倒了吗？他倒了一杯水。",
+    "start": 96.4,
+    "seconds": 3.7,
+    "fragments": 1
+  },
+  {
+    "id": "L2b_B",
+    "role": "B",
+    "text": "椅子怎么了？那把椅子倒了。",
+    "start": 100.6,
+    "seconds": 3.1,
+    "fragments": 1
+  },
+  {
+    "id": "L3a_B",
+    "role": "B",
+    "text": "借来的雨衣怎么办？还得明天还。",
+    "start": 105.7,
+    "seconds": 3.5,
+    "fragments": 1
+  },
+  {
+    "id": "L3b_B",
+    "role": "B",
+    "text": "这件雨衣干了吗？还得再等一会儿。",
+    "start": 109.7,
+    "seconds": 4.0,
+    "fragments": 1
+  },
+  {
+    "id": "L4a_B",
+    "role": "B",
+    "text": "是小周星期五来取吗？是小林星期五来取。",
+    "start": 115.7,
+    "seconds": 5.6,
+    "fragments": 1
+  },
+  {
+    "id": "L4b_B",
+    "role": "B",
+    "text": "是小林星期四来取吗？是小林星期五来取。",
+    "start": 121.8,
+    "seconds": 4.7,
+    "fragments": 1
+  },
+  {
+    "id": "L5a_B",
+    "role": "B",
+    "text": "排队时情况如何？等候的人越多，队伍移动得越慢。",
+    "start": 128.5,
+    "seconds": 6.0,
+    "fragments": 1
+  },
+  {
+    "id": "L5b_B",
+    "role": "B",
+    "text": "广播说了什么？工作人员不要求提前排队，只提醒大家带好证件。",
+    "start": 135.0,
+    "seconds": 7.0,
+    "fragments": 2
+  },
+  {
+    "id": "L6a_B",
+    "role": "B",
+    "text": "归档有时间限制吗？这批材料还得逐项核对，核对完才能还给原单位。",
+    "start": 144.0,
+    "seconds": 7.9,
+    "fragments": 2
+  },
+  {
+    "id": "L6b_B",
+    "role": "B",
+    "text": "复查发现了什么？测量的次数越多，估计值越稳定，但系统偏差仍需单独排查。",
+    "start": 152.4,
+    "seconds": 9.2,
+    "fragments": 2
+  },
+  {
+    "id": "L1a_C",
+    "role": "C",
+    "text": "桌上有三个苹果。我只拿一个。",
+    "start": 163.6,
+    "seconds": 3.6,
+    "fragments": 1
+  },
+  {
+    "id": "L1b_C",
+    "role": "C",
+    "text": "你看见了什么？我看见一只小猫。",
+    "start": 167.7,
+    "seconds": 3.6,
+    "fragments": 1
+  },
+  {
+    "id": "L2a_C",
+    "role": "C",
+    "text": "小王把水倒了吗？他倒了一杯水。",
+    "start": 173.3,
+    "seconds": 3.3,
+    "fragments": 1
+  },
+  {
+    "id": "L2b_C",
+    "role": "C",
+    "text": "椅子怎么了？那把椅子倒了。",
+    "start": 177.1,
+    "seconds": 2.9,
+    "fragments": 1
+  },
+  {
+    "id": "L3a_C",
+    "role": "C",
+    "text": "借来的雨衣怎么办？还得明天还。",
+    "start": 182.0,
+    "seconds": 3.8,
+    "fragments": 1
+  },
+  {
+    "id": "L3b_C",
+    "role": "C",
+    "text": "这件雨衣干了吗？还得再等一会儿。",
+    "start": 186.3,
+    "seconds": 3.3,
+    "fragments": 1
+  },
+  {
+    "id": "L4a_C",
+    "role": "C",
+    "text": "是小周星期五来取吗？是小林星期五来取。",
+    "start": 191.6,
+    "seconds": 5.5,
+    "fragments": 1
+  },
+  {
+    "id": "L4b_C",
+    "role": "C",
+    "text": "是小林星期四来取吗？是小林星期五来取。",
+    "start": 197.6,
+    "seconds": 5.2,
+    "fragments": 1
+  },
+  {
+    "id": "L5a_C",
+    "role": "C",
+    "text": "排队时情况如何？等候的人越多，队伍移动得越慢。",
+    "start": 204.8,
+    "seconds": 5.5,
+    "fragments": 1
+  },
+  {
+    "id": "L5b_C",
+    "role": "C",
+    "text": "广播说了什么？工作人员不要求提前排队，只提醒大家带好证件。",
+    "start": 210.8,
+    "seconds": 6.8,
+    "fragments": 2
+  },
+  {
+    "id": "L6a_C",
+    "role": "C",
+    "text": "归档有时间限制吗？这批材料还得逐项核对，核对完才能还给原单位。",
+    "start": 219.6,
+    "seconds": 7.8,
+    "fragments": 2
+  },
+  {
+    "id": "L6b_C",
+    "role": "C",
+    "text": "复查发现了什么？测量的次数越多，估计值越稳定，但系统偏差仍需单独排查。",
+    "start": 227.9,
+    "seconds": 8.4,
+    "fragments": 2
+  }
+]

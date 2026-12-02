@@ -1,0 +1,1 @@
+{"role": "A", "text": "黄阿姨是我以前的邻居和我们一家关系很好虽然她已经搬家了但我们还是会经常打电话", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 574, "used": 139}, "budget_reached": false, "sha256": "5cf1aa26af32a8bd9c25844f843f160882fd3bbd4e6e6b8bf88cef1976550b4e"}

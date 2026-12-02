@@ -1,0 +1,1 @@
+{"role": "C", "text": "第二十九到三十题是根据下面一段话", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 586, "used": 48}, "budget_reached": false, "sha256": "ac05fd207d7bc9a9eb9c38a37fac72f6f408890349ca4116bc0ee54841dacd00"}

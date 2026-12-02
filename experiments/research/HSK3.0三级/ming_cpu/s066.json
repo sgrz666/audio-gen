@@ -1,0 +1,1 @@
+{"role": "C", "text": "关于老李可以知道什么", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 590, "used": 29}, "budget_reached": false, "sha256": "3067dc214da69a4f300572adf4f4d8c58b6029c5366b41abf5afded75bdd881b"}

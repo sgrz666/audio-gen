@@ -1,0 +1,12 @@
+{
+  "name": "L1Q2_1_B_s17",
+  "text": "妹妹不喝茶，她喝水。",
+  "role": "B",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 2.96,
+  "sha256": "b86080caa039e3b5bd594274c94bcaacf4b1154b1e3c9b045909d3fc50f6af24",
+  "status": "generated"
+}

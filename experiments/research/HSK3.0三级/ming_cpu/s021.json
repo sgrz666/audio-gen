@@ -1,0 +1,1 @@
+{"role": "A", "text": "你准备在晚会上表演什么节目", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 586, "used": 53}, "budget_reached": false, "sha256": "b4b4bd01bba1e44b01a86ce56765a06cbf9b4ecd62bd05c2232dd7facaaf99fc"}

@@ -1,0 +1,6 @@
+{
+  "captured_utc": "2026-11-13T14:42:34.270586+00:00",
+  "purpose": "Rebuild metadata; excludes weights and environment binaries. Rebuild is not yet tested from clean machine.",
+  "models": 21,
+  "environments": 11
+}

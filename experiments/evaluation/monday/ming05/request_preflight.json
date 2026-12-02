@@ -1,0 +1,210 @@
+{
+  "status": "passed",
+  "scope": "Official task request validation only; weights not loaded; synthesis not tested",
+  "requests": [
+    {
+      "case_id": "D001",
+      "resolved_request": {
+        "prompt": "Please generate speech based on the following description.\n",
+        "text": "银行旁边新开了一家书店。",
+        "use_spk_emb": false,
+        "use_zero_spk_emb": true,
+        "instruction": "{\"audio_sequence\": [{\"序号\": 1, \"说话人\": \"speaker_1\", \"方言\": null, \"风格\": null, \"语速\": null, \"基频\": null, \"音量\": null, \"情感\": null, \"BGM\": {\"Genre\": null, \"Mood\": null, \"Instrument\": null, \"Theme\": null, \"ENV\": null, \"SNR\": null}, \"IP\": \"灵楷\"}]}",
+        "prompt_wav_path": null,
+        "prompt_text": null,
+        "cfg": 2.0,
+        "sigma": 0.25,
+        "temperature": 0.0,
+        "taskname": "IP",
+        "text_language": null
+      }
+    },
+    {
+      "case_id": "D002",
+      "resolved_request": {
+        "prompt": "Please generate speech based on the following description.\n",
+        "text": "请把行李放在座位下面。",
+        "use_spk_emb": false,
+        "use_zero_spk_emb": true,
+        "instruction": "{\"audio_sequence\": [{\"序号\": 1, \"说话人\": \"speaker_1\", \"方言\": null, \"风格\": null, \"语速\": null, \"基频\": null, \"音量\": null, \"情感\": null, \"BGM\": {\"Genre\": null, \"Mood\": null, \"Instrument\": null, \"Theme\": null, \"ENV\": null, \"SNR\": null}, \"IP\": \"灵楷\"}]}",
+        "prompt_wav_path": null,
+        "prompt_text": null,
+        "cfg": 2.0,
+        "sigma": 0.25,
+        "temperature": 0.0,
+        "taskname": "IP",
+        "text_language": null
+      }
+    },
+    {
+      "case_id": "D011",
+      "resolved_request": {
+        "prompt": "Please generate speech based on the following description.\n",
+        "text": "会议将于2026年11月21日上午9点开始。",
+        "use_spk_emb": false,
+        "use_zero_spk_emb": true,
+        "instruction": "{\"audio_sequence\": [{\"序号\": 1, \"说话人\": \"speaker_1\", \"方言\": null, \"风格\": null, \"语速\": null, \"基频\": null, \"音量\": null, \"情感\": null, \"BGM\": {\"Genre\": null, \"Mood\": null, \"Instrument\": null, \"Theme\": null, \"ENV\": null, \"SNR\": null}, \"IP\": \"灵楷\"}]}",
+        "prompt_wav_path": null,
+        "prompt_text": null,
+        "cfg": 2.0,
+        "sigma": 0.25,
+        "temperature": 0.0,
+        "taskname": "IP",
+        "text_language": null
+      }
+    },
+    {
+      "case_id": "D012",
+      "resolved_request": {
+        "prompt": "Please generate speech based on the following description.\n",
+        "text": "这本书原价38元，现在打八折。",
+        "use_spk_emb": false,
+        "use_zero_spk_emb": true,
+        "instruction": "{\"audio_sequence\": [{\"序号\": 1, \"说话人\": \"speaker_1\", \"方言\": null, \"风格\": null, \"语速\": null, \"基频\": null, \"音量\": null, \"情感\": null, \"BGM\": {\"Genre\": null, \"Mood\": null, \"Instrument\": null, \"Theme\": null, \"ENV\": null, \"SNR\": null}, \"IP\": \"灵楷\"}]}",
+        "prompt_wav_path": null,
+        "prompt_text": null,
+        "cfg": 2.0,
+        "sigma": 0.25,
+        "temperature": 0.0,
+        "taskname": "IP",
+        "text_language": null
+      }
+    },
+    {
+      "case_id": "D021",
+      "resolved_request": {
+        "prompt": "Please generate speech based on the following description.\n",
+        "text": "你想买一把雨伞吗？",
+        "use_spk_emb": false,
+        "use_zero_spk_emb": true,
+        "instruction": "{\"audio_sequence\": [{\"序号\": 1, \"说话人\": \"speaker_1\", \"方言\": null, \"风格\": null, \"语速\": null, \"基频\": null, \"音量\": null, \"情感\": null, \"BGM\": {\"Genre\": null, \"Mood\": null, \"Instrument\": null, \"Theme\": null, \"ENV\": null, \"SNR\": null}, \"IP\": \"灵楷\"}]}",
+        "prompt_wav_path": null,
+        "prompt_text": null,
+        "cfg": 2.0,
+        "sigma": 0.25,
+        "temperature": 0.0,
+        "taskname": "IP",
+        "text_language": null
+      }
+    },
+    {
+      "case_id": "D022",
+      "resolved_request": {
+        "prompt": "Please generate speech based on the following description.\n",
+        "text": "这不是我的书，是他的。",
+        "use_spk_emb": false,
+        "use_zero_spk_emb": true,
+        "instruction": "{\"audio_sequence\": [{\"序号\": 1, \"说话人\": \"speaker_1\", \"方言\": null, \"风格\": null, \"语速\": null, \"基频\": null, \"音量\": null, \"情感\": null, \"BGM\": {\"Genre\": null, \"Mood\": null, \"Instrument\": null, \"Theme\": null, \"ENV\": null, \"SNR\": null}, \"IP\": \"灵楷\"}]}",
+        "prompt_wav_path": null,
+        "prompt_text": null,
+        "cfg": 2.0,
+        "sigma": 0.25,
+        "temperature": 0.0,
+        "taskname": "IP",
+        "text_language": null
+      }
+    },
+    {
+      "case_id": "D031",
+      "resolved_request": {
+        "prompt": "Please generate speech based on the following description.\n",
+        "text": "你已经把作业交给老师了。",
+        "use_spk_emb": false,
+        "use_zero_spk_emb": true,
+        "instruction": "{\"audio_sequence\": [{\"序号\": 1, \"说话人\": \"speaker_1\", \"方言\": null, \"风格\": null, \"语速\": null, \"基频\": null, \"音量\": null, \"情感\": null, \"BGM\": {\"Genre\": null, \"Mood\": null, \"Instrument\": null, \"Theme\": null, \"ENV\": null, \"SNR\": null}, \"IP\": \"灵楷\"}]}",
+        "prompt_wav_path": null,
+        "prompt_text": null,
+        "cfg": 2.0,
+        "sigma": 0.25,
+        "temperature": 0.0,
+        "taskname": "IP",
+        "text_language": null
+      }
+    },
+    {
+      "case_id": "D032",
+      "resolved_request": {
+        "prompt": "Please generate speech based on the following description.\n",
+        "text": "你已经把作业交给老师了吗？",
+        "use_spk_emb": false,
+        "use_zero_spk_emb": true,
+        "instruction": "{\"audio_sequence\": [{\"序号\": 1, \"说话人\": \"speaker_1\", \"方言\": null, \"风格\": null, \"语速\": null, \"基频\": null, \"音量\": null, \"情感\": null, \"BGM\": {\"Genre\": null, \"Mood\": null, \"Instrument\": null, \"Theme\": null, \"ENV\": null, \"SNR\": null}, \"IP\": \"灵楷\"}]}",
+        "prompt_wav_path": null,
+        "prompt_text": null,
+        "cfg": 2.0,
+        "sigma": 0.25,
+        "temperature": 0.0,
+        "taskname": "IP",
+        "text_language": null
+      }
+    },
+    {
+      "case_id": "D041",
+      "resolved_request": {
+        "prompt": "Please generate speech based on the following description.\n",
+        "text": "别着急，我们还有时间，可以慢慢商量。",
+        "use_spk_emb": false,
+        "use_zero_spk_emb": true,
+        "instruction": "{\"audio_sequence\": [{\"序号\": 1, \"说话人\": \"speaker_1\", \"方言\": null, \"风格\": null, \"语速\": null, \"基频\": null, \"音量\": null, \"情感\": null, \"BGM\": {\"Genre\": null, \"Mood\": null, \"Instrument\": null, \"Theme\": null, \"ENV\": null, \"SNR\": null}, \"IP\": \"灵楷\"}]}",
+        "prompt_wav_path": null,
+        "prompt_text": null,
+        "cfg": 2.0,
+        "sigma": 0.25,
+        "temperature": 0.0,
+        "taskname": "IP",
+        "text_language": null
+      }
+    },
+    {
+      "case_id": "D042",
+      "resolved_request": {
+        "prompt": "Please generate speech based on the following description.\n",
+        "text": "这里很安静，你可以先休息一会儿。",
+        "use_spk_emb": false,
+        "use_zero_spk_emb": true,
+        "instruction": "{\"audio_sequence\": [{\"序号\": 1, \"说话人\": \"speaker_1\", \"方言\": null, \"风格\": null, \"语速\": null, \"基频\": null, \"音量\": null, \"情感\": null, \"BGM\": {\"Genre\": null, \"Mood\": null, \"Instrument\": null, \"Theme\": null, \"ENV\": null, \"SNR\": null}, \"IP\": \"灵楷\"}]}",
+        "prompt_wav_path": null,
+        "prompt_text": null,
+        "cfg": 2.0,
+        "sigma": 0.25,
+        "temperature": 0.0,
+        "taskname": "IP",
+        "text_language": null
+      }
+    },
+    {
+      "case_id": "D051",
+      "resolved_request": {
+        "prompt": "Please generate speech based on the following description.\n",
+        "text": "如果明天下雨，我们就把原定在操场上举行的活动改到体育馆，请各班班长提前通知同学。",
+        "use_spk_emb": false,
+        "use_zero_spk_emb": true,
+        "instruction": "{\"audio_sequence\": [{\"序号\": 1, \"说话人\": \"speaker_1\", \"方言\": null, \"风格\": null, \"语速\": null, \"基频\": null, \"音量\": null, \"情感\": null, \"BGM\": {\"Genre\": null, \"Mood\": null, \"Instrument\": null, \"Theme\": null, \"ENV\": null, \"SNR\": null}, \"IP\": \"灵楷\"}]}",
+        "prompt_wav_path": null,
+        "prompt_text": null,
+        "cfg": 2.0,
+        "sigma": 0.25,
+        "temperature": 0.0,
+        "taskname": "IP",
+        "text_language": null
+      }
+    },
+    {
+      "case_id": "D052",
+      "resolved_request": {
+        "prompt": "Please generate speech based on the following description.\n",
+        "text": "虽然这家饭店离学校比较远，但是价格合适，饭菜也不错，所以周末常有同学一起去。",
+        "use_spk_emb": false,
+        "use_zero_spk_emb": true,
+        "instruction": "{\"audio_sequence\": [{\"序号\": 1, \"说话人\": \"speaker_1\", \"方言\": null, \"风格\": null, \"语速\": null, \"基频\": null, \"音量\": null, \"情感\": null, \"BGM\": {\"Genre\": null, \"Mood\": null, \"Instrument\": null, \"Theme\": null, \"ENV\": null, \"SNR\": null}, \"IP\": \"灵楷\"}]}",
+        "prompt_wav_path": null,
+        "prompt_text": null,
+        "cfg": 2.0,
+        "sigma": 0.25,
+        "temperature": 0.0,
+        "taskname": "IP",
+        "text_language": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "repo": "funasr/fa-zh",
+  "revision": "d7701644d6e336f093501241beca010519c0986f",
+  "files": [
+    {
+      "file": "README.md",
+      "size": 10889,
+      "sha256": null
+    },
+    {
+      "file": "am.mvn",
+      "size": 11203,
+      "sha256": null
+    },
+    {
+      "file": "config.yaml",
+      "size": 2455,
+      "sha256": null
+    },
+    {
+      "file": "configuration.json",
+      "size": 448,
+      "sha256": null
+    },
+    {
+      "file": "model.pt",
+      "size": 158469618,
+      "sha256": "f34ede558af831fb504206b25f1c2f27ca2f77753c26c4dd38d03323153b6f73"
+    },
+    {
+      "file": "seg_dict",
+      "size": 8287834,
+      "sha256": null
+    },
+    {
+      "file": "tokens.json",
+      "size": 93676,
+      "sha256": null
+    }
+  ]
+}

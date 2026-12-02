@@ -1,0 +1,1 @@
+{"role": "C", "text": "女的遇到了什么问题", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 591, "used": 28}, "budget_reached": false, "sha256": "f8da3a1284570ab3ad19c65135a96f6caa6918054a0de15af145de4aaa97f47b"}

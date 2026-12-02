@@ -1,0 +1,1 @@
+{"role": "B", "text": "你最近在忙什么", "device": "cuda", "seed": 17, "reference": "HSK5-3_Q13_U02", "cache_limit": 768, "steps": {"available": 594, "used": 27}, "budget_reached": false, "sha256": "ca593f49d65c57e01edb6116658c6550b13870cfdd02e20f0c414bc66f95f869"}

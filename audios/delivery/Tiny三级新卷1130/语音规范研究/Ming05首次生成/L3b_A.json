@@ -1,0 +1,13 @@
+{
+  "role": "A",
+  "text": "这件雨衣干了吗？还得再等一会儿。",
+  "seed": 17,
+  "reference": "HSK4-1_Q01_U03",
+  "cache_limit": 768,
+  "steps": {
+    "available": 583,
+    "used": 52
+  },
+  "budget_reached": false,
+  "sha256": "bc5cba7a5c23deeb25de3de7c0b9dbf958fca9d908409bd7672d6346c8aadc81"
+}

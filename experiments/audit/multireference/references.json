@@ -1,0 +1,65 @@
+[
+  {
+    "sample_id": "HSK4-4_Q04_U02",
+    "candidate_cluster": "1",
+    "text": "这座城市不但气候很适合人们生活,而且景色也很漂亮。我真希望自己可以永远留在这里",
+    "duration": 13.088,
+    "identity_confirmed": false
+  },
+  {
+    "sample_id": "HSK5-4_Q07_U04",
+    "candidate_cluster": "1",
+    "text": "我小时候特别淘气,老是坐不住。我父母为了训练我的耐力,特意给我报了象棋班。",
+    "duration": 9.753,
+    "identity_confirmed": false
+  },
+  {
+    "sample_id": "HSK3-3_Q13_U02",
+    "candidate_cluster": "1",
+    "text": "做事情以前想清楚,先做什么,后做什么,做的时候就可以少花很多时间。",
+    "duration": 10.031,
+    "identity_confirmed": false
+  },
+  {
+    "sample_id": "HSK5-3_Q31_U04",
+    "candidate_cluster": "0",
+    "text": "也不愿下功夫结果同样跟着名师学习前者学有所成后者的棋义却没有任何进步",
+    "duration": 10.742,
+    "identity_confirmed": false
+  },
+  {
+    "sample_id": "HSK5-2_Q44_U04",
+    "candidate_cluster": "0",
+    "text": "银行职员发现商人的账户上竟然有好几百万便询问他借钱的原因商人说十五元两周的停车场在金融街是永远找不到的",
+    "duration": 14.5920625,
+    "identity_confirmed": false
+  },
+  {
+    "sample_id": "HSK3-1_Q40_U09",
+    "candidate_cluster": "0",
+    "text": "我不小心把护照忘在出租车上了,那位司机给我送了回来。",
+    "duration": 6.64,
+    "identity_confirmed": false
+  },
+  {
+    "sample_id": "HSK6-3_Q16_U01",
+    "candidate_cluster": "2",
+    "text": "第二部分第十六到三十题请选出正确答案现在开始第十六到二十题",
+    "duration": 8.04,
+    "identity_confirmed": false
+  },
+  {
+    "sample_id": "HSK5-4_Q31_U03",
+    "candidate_cluster": "2",
+    "text": "三十一.如果每天只吃两顿饭,要注意什么?",
+    "duration": 6.004,
+    "identity_confirmed": false
+  },
+  {
+    "sample_id": "HSK6-5_Q31_U02",
+    "candidate_cluster": "2",
+    "text": "现在开始第三十一到三十三题第三十一到三十三题是根据下面一段话",
+    "duration": 10.241,
+    "identity_confirmed": false
+  }
+]

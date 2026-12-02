@@ -1,0 +1,24 @@
+{
+  "planned": 36,
+  "attempted": 36,
+  "missing": 0,
+  "generated_and_wav_verified": 36,
+  "runtime_failed": 0,
+  "median_generation_seconds": 30.90000819999841,
+  "median_rtf": 8.905990318117102,
+  "rtf_scope": "generation only, model loading and file writing excluded; first generation may include warm-up",
+  "quality_evaluation": "User reviewed 36 clips; 2 content-error clips reported; single non-blind reviewer, no MOS or population error-rate claim",
+  "success_rate_boundary": "API invocation success only; installed default retry_badcase=True may retry internally. First-pass synthesis success not measured; timing includes internal retries.",
+  "snapshot_at": "2026-11-13T08:17:02.364537+08:00",
+  "user_confirmed_issue_clips": 2,
+  "human_reviewed_clips": 36,
+  "batch_complete": true,
+  "first_successful_call_seconds": 159.10624980001012,
+  "subsequent_successful_calls_median_seconds": 29.79342980000365,
+  "generation_seconds_range": [
+    8.149126999996952,
+    159.10624980001012
+  ],
+  "total_generated_duration_seconds": 123.68,
+  "aggregate_rtf": 11.374183810640417
+}

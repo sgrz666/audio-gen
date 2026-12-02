@@ -1,0 +1,50 @@
+{
+  "cases": [
+    "D001",
+    "D051",
+    "D052",
+    "D053",
+    "D054",
+    "D055",
+    "D056",
+    "D057",
+    "D058",
+    "D059",
+    "D060"
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "conditions": [
+    "clone_raw",
+    "clone_split",
+    "clone_no_spk",
+    "builtin_raw"
+  ],
+  "planned": 132,
+  "reference": {
+    "sample_id": "HSK4-4_Q04_U02",
+    "candidate_cluster": "1",
+    "text": "这座城市不但气候很适合人们生活,而且景色也很漂亮。我真希望自己可以永远留在这里",
+    "duration": 13.088,
+    "identity_confirmed": false,
+    "audio": "HSK4-4_Q04_U02.wav",
+    "sha256": "254c009cd6bd2cc40ab5610550884702eb21a530d825a216a6c141d1a63969f5",
+    "usage": "Fixed development reference; identity and transcript not yet independently human-verified; not a final training speaker label"
+  },
+  "case_source_sha256": "511d0c38ec31a9b3632425ebcd44b76356de0fcb0e1c1ea3bfa5b7ebfb7a019c",
+  "cfg": 2.0,
+  "sigma": 0.25,
+  "temperature": 0.0,
+  "max_decode_steps": 1000,
+  "trim_silence": false,
+  "text_normalization": false,
+  "split_max_length": 24,
+  "purpose": "Post-feedback development diagnostic, not independent validation. Split changes official frontend pipeline; no-spk retains acoustic prompt.",
+  "runner_sha256": "0d132b704d51fa1d189927dd2e9b9391391ce5158784a9d006689bc4b3c3cf1e",
+  "torch": "2.8.0+cu128",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "shutdown_automatically": false
+}

@@ -1,0 +1,11 @@
+{
+  "name": "C_02_设问选项",
+  "text": "第2题。请问，应该在哪里右转？甲，邮局里面。乙，第一个路口。丙，第二个路口。",
+  "role": "C",
+  "seed": 17,
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 8.64,
+  "sha256": "f1bc967f1574a220809907d41c7a8e099bd4f1169730c5f93ce8124eb3fe6e21",
+  "status": "generated"
+}

@@ -1,0 +1,356 @@
+{
+  "summary": {
+    "snapshot_at": "2026-11-13T22:20:13.835631+08:00",
+    "transcripts": 33,
+    "counts": {
+      "text_discrepancy": 4,
+      "numeric_reference_review": 0,
+      "punctuation_only_match": 29,
+      "asr_failed": 0
+    },
+    "scope": "Exploratory triage defined after first ASR inspection, not preregistered CER. Only whitespace and Unicode punctuation removed; numeric source text routed to review. Matches do not verify pronunciation or naturalness; discrepancies do not prove TTS error.",
+    "user_confirmed_issue_clips": 0,
+    "user_confirmed_content_error_clips": 0,
+    "human_reviewed_clips": 0,
+    "remaining_clips_not_human_reviewed": 33
+  },
+  "groups": {
+    "text_discrepancy": [
+      {
+        "case_id": "D056",
+        "seed": 17,
+        "audio": "D056_seed17.wav",
+        "audio_sha256": "6f6d93532c1f2b54019dff661402326093681feffb2a1c9a13769ad6b9b16ec3",
+        "text": "我原来以为学习一门语言最重要的是记住足够多的词，后来才发现，听懂别人怎样使用这些词同样重要。",
+        "status": "transcribed_unverified",
+        "asr_text": "我原来以为学习一门语言最重要的是记住足够多的词后来才发现",
+        "seconds": 5.2891142000153195
+      },
+      {
+        "case_id": "D058",
+        "seed": 29,
+        "audio": "D058_seed29.wav",
+        "audio_sha256": "e8ff298d3a578c5d187041df91330faaa6e989f7a30c52bf933913dd0ef7e1a6",
+        "text": "请注意，开往机场的公交车今天临时改道，原来在图书馆门口上车的乘客，需要到前方路口的临时站点等候。",
+        "status": "transcribed_unverified",
+        "asr_text": "请注意开往机场的公交车今天临时改到需要到前方路口的临时站点等候",
+        "seconds": 7.27693230001023
+      },
+      {
+        "case_id": "D058",
+        "seed": 43,
+        "audio": "D058_seed43.wav",
+        "audio_sha256": "377cb78d37f19a094d21e68048e6d5a073e80622698c1c6c6bdab1882d2d6fdc",
+        "text": "请注意，开往机场的公交车今天临时改道，原来在图书馆门口上车的乘客，需要到前方路口的临时站点等候。",
+        "status": "transcribed_unverified",
+        "asr_text": "请注意开往机场的公交车今天临时改到原来在图书馆门口上车的乘客需要到前方路口的临时站点等候",
+        "seconds": 7.453806500008795
+      },
+      {
+        "case_id": "D060",
+        "seed": 17,
+        "audio": "D060_seed17.wav",
+        "audio_sha256": "0811428e3fa4fc1e3964b167dec728463146354db5d127ff0ada3f80b97cfe5b",
+        "text": "第一次听到这个消息时，我并没有马上相信；直到第二天看到正式通知，才知道我们准备了很久的活动真的要开始了。",
+        "status": "transcribed_unverified",
+        "asr_text": "第一次听到这个消息时我并没有马上相信直到第二天看到正式通知才知道我们准备了开始了",
+        "seconds": 6.976284100004705
+      }
+    ],
+    "numeric_reference_review": [],
+    "punctuation_only_match": [
+      {
+        "case_id": "D001",
+        "seed": 17,
+        "audio": "D001_seed17.wav",
+        "audio_sha256": "9f6e44e125a146b30c06989fab40ca2e8d0b56ef9ca555eaff7e5cfaf9aa5e44",
+        "text": "银行旁边新开了一家书店。",
+        "status": "transcribed_unverified",
+        "asr_text": "银行旁边新开了一家书店",
+        "seconds": 2.212567000009585
+      },
+      {
+        "case_id": "D001",
+        "seed": 29,
+        "audio": "D001_seed29.wav",
+        "audio_sha256": "5d4fc31dd2689f56cadc7a7e6ae57c2cdb868cfad716ff3cdff26bbca5237d79",
+        "text": "银行旁边新开了一家书店。",
+        "status": "transcribed_unverified",
+        "asr_text": "银行旁边新开了一家书店",
+        "seconds": 1.976990700000897
+      },
+      {
+        "case_id": "D001",
+        "seed": 43,
+        "audio": "D001_seed43.wav",
+        "audio_sha256": "4b056a503a6437910f90057701aa3e01168a065f8f2e7248edeae3443647e548",
+        "text": "银行旁边新开了一家书店。",
+        "status": "transcribed_unverified",
+        "asr_text": "银行旁边新开了一家书店",
+        "seconds": 2.072474099986721
+      },
+      {
+        "case_id": "D051",
+        "seed": 17,
+        "audio": "D051_seed17.wav",
+        "audio_sha256": "46de52dff689435777cce4779e45bcab15f47b8998aba1aefa4497e606462e07",
+        "text": "如果明天下雨，我们就把原定在操场上举行的活动改到体育馆，请各班班长提前通知同学。",
+        "status": "transcribed_unverified",
+        "asr_text": "如果明天下雨我们就把原定在操场上举行的活动改到体育馆请各班班长提前通知同学",
+        "seconds": 6.731943999999203
+      },
+      {
+        "case_id": "D051",
+        "seed": 29,
+        "audio": "D051_seed29.wav",
+        "audio_sha256": "6d38b1b41c7922974019bd956ada33ebbd9904b57e2928537200e2bde2cb9a71",
+        "text": "如果明天下雨，我们就把原定在操场上举行的活动改到体育馆，请各班班长提前通知同学。",
+        "status": "transcribed_unverified",
+        "asr_text": "如果明天下雨我们就把原定在操场上举行的活动改到体育馆请各班班长提前通知同学",
+        "seconds": 6.5394669999950565
+      },
+      {
+        "case_id": "D051",
+        "seed": 43,
+        "audio": "D051_seed43.wav",
+        "audio_sha256": "9ea134583456cc194a87bd5fb48b9691e33d770a33217a9013dc81f04a065ed8",
+        "text": "如果明天下雨，我们就把原定在操场上举行的活动改到体育馆，请各班班长提前通知同学。",
+        "status": "transcribed_unverified",
+        "asr_text": "如果明天下雨我们就把原定在操场上举行的活动改到体育馆请各班班长提前通知同学",
+        "seconds": 6.567480900004739
+      },
+      {
+        "case_id": "D052",
+        "seed": 17,
+        "audio": "D052_seed17.wav",
+        "audio_sha256": "d6e8cbe138faff50ef65ca826270cca5c9295564810718f565c292f86ef180f8",
+        "text": "虽然这家饭店离学校比较远，但是价格合适，饭菜也不错，所以周末常有同学一起去。",
+        "status": "transcribed_unverified",
+        "asr_text": "虽然这家饭店离学校比较远但是价格合适饭菜也不错所以周末常有同学一起去",
+        "seconds": 6.605990399984876
+      },
+      {
+        "case_id": "D052",
+        "seed": 29,
+        "audio": "D052_seed29.wav",
+        "audio_sha256": "26116db348fa6008a1f14ddf698355a8f42cce769f3f30bd01cbe8f46c7cd14b",
+        "text": "虽然这家饭店离学校比较远，但是价格合适，饭菜也不错，所以周末常有同学一起去。",
+        "status": "transcribed_unverified",
+        "asr_text": "虽然这家饭店离学校比较远但是价格合适饭菜也不错所以周末常有同学一起去",
+        "seconds": 6.437750199984293
+      },
+      {
+        "case_id": "D052",
+        "seed": 43,
+        "audio": "D052_seed43.wav",
+        "audio_sha256": "12e476d4c230394f1ed24b57941cbe7939b677609627b3b5ef4bb46d0fc37618",
+        "text": "虽然这家饭店离学校比较远，但是价格合适，饭菜也不错，所以周末常有同学一起去。",
+        "status": "transcribed_unverified",
+        "asr_text": "虽然这家饭店离学校比较远但是价格合适饭菜也不错所以周末常有同学一起去",
+        "seconds": 6.324241299997084
+      },
+      {
+        "case_id": "D053",
+        "seed": 17,
+        "audio": "D053_seed17.wav",
+        "audio_sha256": "e6fdf7991d04cb11d29e6685fe941e1fe4839c5bc3af1ec06f42db7db6912844",
+        "text": "老师提醒我们，回答问题之前，先认真阅读题目，再根据录音中的信息选择最合适的答案。",
+        "status": "transcribed_unverified",
+        "asr_text": "老师提醒我们回答问题之前先认真阅读题目再根据录音中的信息选择最合适的答案",
+        "seconds": 6.573982899979455
+      },
+      {
+        "case_id": "D053",
+        "seed": 29,
+        "audio": "D053_seed29.wav",
+        "audio_sha256": "02d4f72131fecdb4457f48be74cf7fb58130f94ac87d5f84658239c5fe861421",
+        "text": "老师提醒我们，回答问题之前，先认真阅读题目，再根据录音中的信息选择最合适的答案。",
+        "status": "transcribed_unverified",
+        "asr_text": "老师提醒我们回答问题之前先认真阅读题目再根据录音中的信息选择最合适的答案",
+        "seconds": 6.164832399983425
+      },
+      {
+        "case_id": "D053",
+        "seed": 43,
+        "audio": "D053_seed43.wav",
+        "audio_sha256": "50f3666551e13e37a38d1d4900e2c511e55fc8d566413bf4ff0dd94262f76891",
+        "text": "老师提醒我们，回答问题之前，先认真阅读题目，再根据录音中的信息选择最合适的答案。",
+        "status": "transcribed_unverified",
+        "asr_text": "老师提醒我们回答问题之前先认真阅读题目再根据录音中的信息选择最合适的答案",
+        "seconds": 13.113400000002002
+      },
+      {
+        "case_id": "D054",
+        "seed": 17,
+        "audio": "D054_seed17.wav",
+        "audio_sha256": "f0dd4e61de2ddfdbae921cf17dcfde9557925b3fd09f08c9822294a922053c36",
+        "text": "为了赶上早上的第一班车，他前一天晚上就收拾好了行李，还特意把闹钟提前了二十分钟。",
+        "status": "transcribed_unverified",
+        "asr_text": "为了赶上早上的第一班车他前一天晚上就收拾好了行李还特意把闹钟提前了二十分钟",
+        "seconds": 6.013401199976215
+      },
+      {
+        "case_id": "D054",
+        "seed": 29,
+        "audio": "D054_seed29.wav",
+        "audio_sha256": "aa4901c9c030318e6f9dc308e52d908dfda0bfa852a9645370728d9c52d07b83",
+        "text": "为了赶上早上的第一班车，他前一天晚上就收拾好了行李，还特意把闹钟提前了二十分钟。",
+        "status": "transcribed_unverified",
+        "asr_text": "为了赶上早上的第一班车他前一天晚上就收拾好了行李还特意把闹钟提前了二十分钟",
+        "seconds": 6.31815330000245
+      },
+      {
+        "case_id": "D054",
+        "seed": 43,
+        "audio": "D054_seed43.wav",
+        "audio_sha256": "b5d8b382172c1c1f0ca1846b4b67e33f81a9f50cc760bf1d2acab20013b648b1",
+        "text": "为了赶上早上的第一班车，他前一天晚上就收拾好了行李，还特意把闹钟提前了二十分钟。",
+        "status": "transcribed_unverified",
+        "asr_text": "为了赶上早上的第一班车他前一天晚上就收拾好了行李还特意把闹钟提前了二十分钟",
+        "seconds": 5.673284499993315
+      },
+      {
+        "case_id": "D055",
+        "seed": 17,
+        "audio": "D055_seed17.wav",
+        "audio_sha256": "2167848adc64094b5187a881199a13951e51b04216723d0c0cfe5207154198bb",
+        "text": "王老师说，参加活动的同学应先在教学楼前集合，然后由工作人员带领，按小组顺序进入会场。",
+        "status": "transcribed_unverified",
+        "asr_text": "王老师说参加活动的同学应先在教学楼前集合然后由工作人员带领按小组顺序进入会场",
+        "seconds": 6.812309300003108
+      },
+      {
+        "case_id": "D055",
+        "seed": 29,
+        "audio": "D055_seed29.wav",
+        "audio_sha256": "7b76f04e82954739727895cb8a45442c9f658b182981874160a79a4655a3db53",
+        "text": "王老师说，参加活动的同学应先在教学楼前集合，然后由工作人员带领，按小组顺序进入会场。",
+        "status": "transcribed_unverified",
+        "asr_text": "王老师说参加活动的同学应先在教学楼前集合然后由工作人员带领按小组顺序进入会场",
+        "seconds": 6.617991099978099
+      },
+      {
+        "case_id": "D055",
+        "seed": 43,
+        "audio": "D055_seed43.wav",
+        "audio_sha256": "4516b5914fffa6db8fe85ea6b9964387d85b04a6258361afb6e0894235363ffa",
+        "text": "王老师说，参加活动的同学应先在教学楼前集合，然后由工作人员带领，按小组顺序进入会场。",
+        "status": "transcribed_unverified",
+        "asr_text": "王老师说参加活动的同学应先在教学楼前集合然后由工作人员带领按小组顺序进入会场",
+        "seconds": 6.781491400004597
+      },
+      {
+        "case_id": "D056",
+        "seed": 29,
+        "audio": "D056_seed29.wav",
+        "audio_sha256": "108a1e6a4e581cb5622bf06c41a5fc27580e62ede859ed3af3813f5ab31ad3e3",
+        "text": "我原来以为学习一门语言最重要的是记住足够多的词，后来才发现，听懂别人怎样使用这些词同样重要。",
+        "status": "transcribed_unverified",
+        "asr_text": "我原来以为学习一门语言最重要的是记住足够多的词后来才发现听懂别人怎样使用这些词同样重要",
+        "seconds": 7.663908799993806
+      },
+      {
+        "case_id": "D056",
+        "seed": 43,
+        "audio": "D056_seed43.wav",
+        "audio_sha256": "50117d578ae628738306f7d41ad3f8010b6815a6a2d363365243e54cf98dfb06",
+        "text": "我原来以为学习一门语言最重要的是记住足够多的词，后来才发现，听懂别人怎样使用这些词同样重要。",
+        "status": "transcribed_unverified",
+        "asr_text": "我原来以为学习一门语言最重要的是记住足够多的词后来才发现听懂别人怎样使用这些词同样重要",
+        "seconds": 7.183628600003431
+      },
+      {
+        "case_id": "D057",
+        "seed": 17,
+        "audio": "D057_seed17.wav",
+        "audio_sha256": "f0105b21f0923f9aa73cccc1a7a3f25086fe7c67b418948bcaabb5b30c1b4e89",
+        "text": "这次展览不仅介绍了城市过去的生活，还通过照片和录音，让参观者了解不同年代的人们怎样工作和学习。",
+        "status": "transcribed_unverified",
+        "asr_text": "这次展览不仅介绍了城市过去的生活还通过照片和录音让参观者了解不同年代的人们怎样工作和学习",
+        "seconds": 7.979598000005353
+      },
+      {
+        "case_id": "D057",
+        "seed": 29,
+        "audio": "D057_seed29.wav",
+        "audio_sha256": "72601b67bba0de78a35d2cd4ad00326cfe38023ee9bfdb63ec7594c340c9e37a",
+        "text": "这次展览不仅介绍了城市过去的生活，还通过照片和录音，让参观者了解不同年代的人们怎样工作和学习。",
+        "status": "transcribed_unverified",
+        "asr_text": "这次展览不仅介绍了城市过去的生活还通过照片和录音让参观者了解不同年代的人们怎样工作和学习",
+        "seconds": 7.683829000015976
+      },
+      {
+        "case_id": "D057",
+        "seed": 43,
+        "audio": "D057_seed43.wav",
+        "audio_sha256": "d856e62fb0c4138a40dc282546f85f081249b7ec40c6eb13cca4a9c419c1d5ae",
+        "text": "这次展览不仅介绍了城市过去的生活，还通过照片和录音，让参观者了解不同年代的人们怎样工作和学习。",
+        "status": "transcribed_unverified",
+        "asr_text": "这次展览不仅介绍了城市过去的生活还通过照片和录音让参观者了解不同年代的人们怎样工作和学习",
+        "seconds": 6.867960000003222
+      },
+      {
+        "case_id": "D058",
+        "seed": 17,
+        "audio": "D058_seed17.wav",
+        "audio_sha256": "2e1414f8a16422f9328b8b2d97bdc00b39b89d3f77d51487424e42b863b480f3",
+        "text": "请注意，开往机场的公交车今天临时改道，原来在图书馆门口上车的乘客，需要到前方路口的临时站点等候。",
+        "status": "transcribed_unverified",
+        "asr_text": "请注意开往机场的公交车今天临时改道原来在图书馆门口上车的乘客需要到前方路口的临时站点等候",
+        "seconds": 7.6022569999913685
+      },
+      {
+        "case_id": "D059",
+        "seed": 17,
+        "audio": "D059_seed17.wav",
+        "audio_sha256": "ffa8f3d7a73d47d70965739e31e1405880686ee5bfe6171651f17eb19c01de4f",
+        "text": "他本来打算下课后先去图书馆还书，再去超市买东西，可是临时接到朋友的电话，只好先去车站接人。",
+        "status": "transcribed_unverified",
+        "asr_text": "他本来打算下课后先去图书馆还书再去超市买东西可是临时接到朋友的电话只好先去车站接人",
+        "seconds": 7.1213256000191905
+      },
+      {
+        "case_id": "D059",
+        "seed": 29,
+        "audio": "D059_seed29.wav",
+        "audio_sha256": "ac1bd8d716b14b47be86a236183427ae9d8ea91c2647a3eda5463d654311d683",
+        "text": "他本来打算下课后先去图书馆还书，再去超市买东西，可是临时接到朋友的电话，只好先去车站接人。",
+        "status": "transcribed_unverified",
+        "asr_text": "他本来打算下课后先去图书馆还书再去超市买东西可是临时接到朋友的电话只好先去车站接人",
+        "seconds": 7.767633300012676
+      },
+      {
+        "case_id": "D059",
+        "seed": 43,
+        "audio": "D059_seed43.wav",
+        "audio_sha256": "4b80fb08c8264b779b96b8c96fb0c3ab5b77b6bd1a169ed96b0a5d82b8a2a658",
+        "text": "他本来打算下课后先去图书馆还书，再去超市买东西，可是临时接到朋友的电话，只好先去车站接人。",
+        "status": "transcribed_unverified",
+        "asr_text": "他本来打算下课后先去图书馆还书再去超市买东西可是临时接到朋友的电话只好先去车站接人",
+        "seconds": 7.286625299981097
+      },
+      {
+        "case_id": "D060",
+        "seed": 29,
+        "audio": "D060_seed29.wav",
+        "audio_sha256": "2a91abe578245cccfaf7fe4eb1fc01b4a486d226f47b94592771a625d57faf54",
+        "text": "第一次听到这个消息时，我并没有马上相信；直到第二天看到正式通知，才知道我们准备了很久的活动真的要开始了。",
+        "status": "transcribed_unverified",
+        "asr_text": "第一次听到这个消息时我并没有马上相信直到第二天看到正式通知才知道我们准备了很久的活动真的要开始了",
+        "seconds": 8.058327299979283
+      },
+      {
+        "case_id": "D060",
+        "seed": 43,
+        "audio": "D060_seed43.wav",
+        "audio_sha256": "a50ed24b6b9daaec89c4fce4fe943cf876241ef138c7582d067d1f511d117c89",
+        "text": "第一次听到这个消息时，我并没有马上相信；直到第二天看到正式通知，才知道我们准备了很久的活动真的要开始了。",
+        "status": "transcribed_unverified",
+        "asr_text": "第一次听到这个消息时我并没有马上相信直到第二天看到正式通知才知道我们准备了很久的活动真的要开始了",
+        "seconds": 8.18367520000902
+      }
+    ],
+    "asr_failed": []
+  },
+  "human_feedback": []
+}

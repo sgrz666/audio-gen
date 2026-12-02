@@ -1,0 +1,119 @@
+[
+  {
+    "text_a": "以三十三到三十五题是根据下面一段话",
+    "text_b": "第三十三到三十五题是根据下面一段话",
+    "bigram_jaccard": 0.875,
+    "sample_ids": [
+      "HSK5-1_Q33_U01",
+      "HSK5-2_Q33_U01",
+      "HSK5-3_Q33_U01",
+      "HSK5-5_Q33_U01",
+      "HSK5-outline_Q33_U01"
+    ]
+  },
+  {
+    "text_a": "第三十六到三十八题是根据下面一段画",
+    "text_b": "第三十六到三十八题是根据下面一段话",
+    "bigram_jaccard": 0.875,
+    "sample_ids": [
+      "HSK5-1_Q36_U01",
+      "HSK5-2_Q36_U01",
+      "HSK5-3_Q36_U01",
+      "HSK5-5_Q36_U01",
+      "HSK5-outline_Q36_U01",
+      "HSK5-4_Q36_U01"
+    ]
+  },
+  {
+    "text_a": "比二十一到二十五题是根据下面一段采访",
+    "text_b": "第二十一到二十五题是根据下面一段采访",
+    "bigram_jaccard": 0.8823529411764706,
+    "sample_ids": [
+      "HSK6-1_Q21_U01",
+      "HSK6-3_Q21_U01",
+      "HSK6-4_Q21_U01",
+      "HSK6-5_Q21_U01",
+      "HSK6-outline_Q21_U01",
+      "HSK6-2_Q21_U01"
+    ]
+  },
+  {
+    "text_a": "第十六到二十题是根据下面一段采访",
+    "text_b": "第十六到二十题第十六到二十题是根据下面一段采访",
+    "bigram_jaccard": 0.9375,
+    "sample_ids": [
+      "HSK6-4_Q16_U02",
+      "HSK6-1_Q16_U02",
+      "HSK6-2_Q16_U02",
+      "HSK6-3_Q16_U02",
+      "HSK6-5_Q16_U04",
+      "HSK6-outline_Q16_U03"
+    ]
+  },
+  {
+    "text_a": "比四十二到四十三题是根据下面一段话",
+    "text_b": "第四十二到四十三题是根据下面一段话",
+    "bigram_jaccard": 0.875,
+    "sample_ids": [
+      "HSK4-2_Q42_U01",
+      "HSK4-3_Q42_U01",
+      "HSK4-4_Q42_U01",
+      "HSK4-5_Q42_U01",
+      "HSK4-outline_Q42_U01",
+      "HSK5-1_Q42_U01",
+      "HSK5-2_Q42_U01",
+      "HSK5-3_Q42_U01",
+      "HSK5-4_Q42_U01",
+      "HSK5-5_Q42_U01",
+      "HSK5-outline_Q42_U01"
+    ]
+  },
+  {
+    "text_a": "比四十四到四十七题是根据下面一段话",
+    "text_b": "第四十四到四十七题是根据下面一段话",
+    "bigram_jaccard": 0.875,
+    "sample_ids": [
+      "HSK6-1_Q44_U01",
+      "HSK6-2_Q44_U01",
+      "HSK6-3_Q44_U01",
+      "HSK6-5_Q44_U01",
+      "HSK6-outline_Q44_U01",
+      "HSK6-4_Q44_U01"
+    ]
+  },
+  {
+    "text_a": "以四十四到四十五题是根据下面一段话",
+    "text_b": "第四十四到四十五题是根据下面一段话",
+    "bigram_jaccard": 0.875,
+    "sample_ids": [
+      "HSK4-2_Q44_U01",
+      "HSK4-3_Q44_U01",
+      "HSK4-4_Q44_U01",
+      "HSK4-outline_Q44_U01",
+      "HSK5-1_Q44_U01",
+      "HSK5-2_Q44_U01",
+      "HSK5-3_Q44_U01",
+      "HSK5-5_Q44_U01",
+      "HSK5-outline_Q44_U01"
+    ]
+  },
+  {
+    "text_a": "为了让自己更健康他每天都花一个小时去锻炼身体",
+    "text_b": "让自己更健康他每天都花一个小时去锻炼身体",
+    "bigram_jaccard": 0.9047619047619048,
+    "sample_ids": [
+      "HSK3-2_Q10_U05",
+      "HSK3-1_Q10_U05",
+      "HSK3-1_Q10_U07",
+      "HSK3-2_Q10_U07",
+      "HSK3-3_Q10_U05",
+      "HSK3-3_Q10_U07",
+      "HSK3-4_Q10_U05",
+      "HSK3-4_Q10_U07",
+      "HSK3-5_Q10_U05",
+      "HSK3-5_Q10_U07",
+      "HSK3-outline_Q10_U05",
+      "HSK3-outline_Q10_U07"
+    ]
+  }
+]

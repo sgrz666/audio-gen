@@ -1,0 +1,12 @@
+{
+  "clone_raw": {
+    "verified_attempts": 33,
+    "verified_audio_files": 66,
+    "local_asr_complete": true
+  },
+  "clone_split": {
+    "verified_attempts": 33,
+    "verified_audio_files": 66,
+    "local_asr_complete": true
+  }
+}

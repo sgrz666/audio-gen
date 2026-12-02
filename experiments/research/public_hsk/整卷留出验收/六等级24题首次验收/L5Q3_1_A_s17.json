@@ -1,0 +1,12 @@
+{
+  "name": "L5Q3_1_A_s17",
+  "text": "图书馆试行延长开放时间，一个月后发现，晚上来的读者大多集中在考试周。于是馆方决定只在考试周延时开放。",
+  "role": "A",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 15.2,
+  "sha256": "ad2cb2917402d527a2799eb5845b4a9ab228aa7d06256823fb3cf3031a5d0d17",
+  "status": "generated"
+}

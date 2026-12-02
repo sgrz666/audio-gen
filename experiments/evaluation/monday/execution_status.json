@@ -1,0 +1,32 @@
+{
+  "stage": "generation_and_machine_screening_complete",
+  "model": "VoxCPM2",
+  "package_install": "completed",
+  "import_check": "passed",
+  "frozen_cases": 12,
+  "planned_attempts": 36,
+  "synthesis_completed": true,
+  "next_action": "Reconcile all deliverables; human quality and visual review pending",
+  "runner": "scripts/run_monday_voxcpm.py",
+  "download_transport": "verified HTTP ranges, 8 workers, resumable parts",
+  "previous_download_session": "99761 deliberately stopped after range test succeeded",
+  "report_draft": "research/导师汇报稿.md",
+  "download_log": "evaluation/monday/download_ranges.log",
+  "pipeline_log": "evaluation/monday/pipeline.log",
+  "weights_verified": true,
+  "active_session_id": null,
+  "active_log": "evaluation/monday/pread_seed_fixed.log",
+  "prior_attempts": {
+    "path": "evaluation/monday/voxcpm2_failed_seed_api/attempts.jsonl",
+    "failed_calls": 36,
+    "cause": "unsupported seed keyword; failure before audio generation"
+  },
+  "updated_at": "2026-11-13T00:27:40.058238+08:00",
+  "model_load": {
+    "load_seconds": 148.62229990000196,
+    "sample_rate": 48000
+  },
+  "batch_exit_code": 0,
+  "completed_attempts": 36,
+  "generated_wav_verified": 36
+}

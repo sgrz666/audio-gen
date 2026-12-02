@@ -1,0 +1,11 @@
+{
+  "name": "C_09_设问选项",
+  "text": "第9题。请问，第一次课学习什么？甲，光线和构图。乙，清洗相机。丙，打印照片。",
+  "role": "C",
+  "seed": 17,
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 9.68,
+  "sha256": "ccbeb01d43176ee262c72488e1852e6113ae52551aa9f6ac1c76cb236d97839a",
+  "status": "generated"
+}

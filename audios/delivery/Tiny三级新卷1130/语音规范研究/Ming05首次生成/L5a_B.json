@@ -1,0 +1,13 @@
+{
+  "role": "B",
+  "text": "排队时情况如何？等候的人越多，队伍移动得越慢。",
+  "seed": 17,
+  "reference": "HSK5-3_Q13_U02",
+  "cache_limit": 768,
+  "steps": {
+    "available": 584,
+    "used": 79
+  },
+  "budget_reached": false,
+  "sha256": "07b216307e27d3b7877a3d7fd0ddd017ed4664d25a60937c753d5dde1759943e"
+}

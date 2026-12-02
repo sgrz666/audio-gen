@@ -1,0 +1,12 @@
+{
+  "name": "L4Q3_1_C_s17",
+  "text": "展览期间，持学生证可以买半价票。周一上午展厅进行检查，下午才开放。",
+  "role": "C",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 7.68,
+  "sha256": "51df2b8ae7e180421601e99be77f6ce742ad61b65b20bc1bb35741db7a716c8f",
+  "status": "generated"
+}

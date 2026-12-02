@@ -1,0 +1,167 @@
+{
+  "scope": "Development only; same reference1. Full-utterance runtime, not first PCM or end-to-end latency; quality pending. Background backup may contend for IO.",
+  "models": {
+    "vox": {
+      "planned": 180,
+      "attempts": 180,
+      "verified_wavs": 180,
+      "missing": [],
+      "unexpected": [],
+      "runtime_failed": 0,
+      "integrity_errors": [],
+      "channels": [
+        1
+      ],
+      "sample_rates": [
+        48000
+      ],
+      "generation_seconds": {
+        "median": 0.939849141985178,
+        "p95_nearest_rank": 2.651272587478161,
+        "max": 3.0562764182686806
+      },
+      "rtf": {
+        "median": 0.2558854475824369,
+        "p95_nearest_rank": 0.26424363763494924,
+        "max": 0.40070731192827225
+      },
+      "rtf_gt_1": 0,
+      "peak_allocated_GiB": 5.827514171600342
+    },
+    "ming": {
+      "planned": 180,
+      "attempts": 180,
+      "verified_wavs": 180,
+      "missing": [],
+      "unexpected": [],
+      "runtime_failed": 0,
+      "integrity_errors": [],
+      "channels": [
+        1
+      ],
+      "sample_rates": [
+        44100
+      ],
+      "generation_seconds": {
+        "median": 2.761195234954357,
+        "p95_nearest_rank": 8.454304940998554,
+        "max": 9.02418164908886
+      },
+      "rtf": {
+        "median": 0.6698677657620659,
+        "p95_nearest_rank": 0.7499804218801168,
+        "max": 1.0420635646290104
+      },
+      "rtf_gt_1": 1,
+      "peak_allocated_GiB": 2.881986618041992
+    },
+    "qwen": {
+      "planned": 180,
+      "attempts": 180,
+      "verified_wavs": 180,
+      "missing": [],
+      "unexpected": [],
+      "runtime_failed": 0,
+      "integrity_errors": [],
+      "channels": [
+        1
+      ],
+      "sample_rates": [
+        24000
+      ],
+      "generation_seconds": {
+        "median": 3.225570809096098,
+        "p95_nearest_rank": 10.655212379992008,
+        "max": 11.792930029332638
+      },
+      "rtf": {
+        "median": 0.854128921807215,
+        "p95_nearest_rank": 0.9645741578995013,
+        "max": 1.1479274465296512
+      },
+      "rtf_gt_1": 2,
+      "peak_allocated_GiB": 4.642870903015137
+    },
+    "moss4": {
+      "planned": 180,
+      "attempts": 180,
+      "verified_wavs": 180,
+      "missing": [],
+      "unexpected": [],
+      "runtime_failed": 0,
+      "integrity_errors": [],
+      "channels": [
+        2
+      ],
+      "sample_rates": [
+        48000
+      ],
+      "generation_seconds": {
+        "median": 1.6176610253751278,
+        "p95_nearest_rank": 5.413720525801182,
+        "max": 6.446826547384262
+      },
+      "rtf": {
+        "median": 0.4260712828615616,
+        "p95_nearest_rank": 0.4606954992881843,
+        "max": 0.7683093182560875
+      },
+      "rtf_gt_1": 0,
+      "peak_allocated_GiB": 12.043180465698242
+    },
+    "index": {
+      "planned": 180,
+      "attempts": 180,
+      "verified_wavs": 180,
+      "missing": [],
+      "unexpected": [],
+      "runtime_failed": 0,
+      "integrity_errors": [],
+      "channels": [
+        1
+      ],
+      "sample_rates": [
+        22050
+      ],
+      "generation_seconds": {
+        "median": 1.544809453189373,
+        "p95_nearest_rank": 3.514130711555481,
+        "max": 3.822850503027439
+      },
+      "rtf": {
+        "median": 0.3608093621536227,
+        "p95_nearest_rank": 0.38894369484704183,
+        "max": 0.7221327290142991
+      },
+      "rtf_gt_1": 0,
+      "peak_allocated_GiB": 5.8626508712768555
+    },
+    "firered": {
+      "planned": 180,
+      "attempts": 180,
+      "verified_wavs": 180,
+      "missing": [],
+      "unexpected": [],
+      "runtime_failed": 0,
+      "integrity_errors": [],
+      "channels": [
+        1
+      ],
+      "sample_rates": [
+        24000
+      ],
+      "generation_seconds": {
+        "median": 2.5653714016079903,
+        "p95_nearest_rank": 6.843685761094093,
+        "max": 7.344930477440357
+      },
+      "rtf": {
+        "median": 0.6179613777350228,
+        "p95_nearest_rank": 0.7020028967720767,
+        "max": 0.8226347821099418
+      },
+      "rtf_gt_1": 0,
+      "peak_allocated_GiB": 14.101959705352783
+    }
+  }
+}

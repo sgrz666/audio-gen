@@ -1,0 +1,21 @@
+{
+  "wav_counts": {
+    "tiny_training_1129/holdout_base": 18,
+    "tiny_training_1129/holdout_sft": 50,
+    "tiny_training_1129/ming05_holdout": 18,
+    "tiny_training_1129/A": 14,
+    "tiny_training_1129/B": 13,
+    "tiny_training_1129/C": 3,
+    "tiny_lora_1129/A": 14,
+    "tiny_lora_1129/B": 13,
+    "tiny_lora_1129/C": 3,
+    "tiny_lora_1129/holdout_sft": 50
+  },
+  "source_files_and_links": 280081,
+  "public_exclusion_paths": 91,
+  "uncovered": {
+    "/root/autodl-tmp/hh2": [],
+    "/root/autodl-fs/hh2": []
+  },
+  "archive_receipts": 202
+}

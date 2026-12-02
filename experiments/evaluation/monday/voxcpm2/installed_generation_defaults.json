@@ -1,0 +1,15 @@
+{
+  "source": "installed voxcpm/core.py VoxCPM._generate, graph-inspected",
+  "source_sha256": "aa8965af33ebbbc611b2bad18c67b99cfffac7b7b87900f49efa8d454f2755d2",
+  "defaults": {
+    "normalize": false,
+    "denoise": false,
+    "retry_badcase": true,
+    "retry_badcase_max_times": 3,
+    "retry_badcase_ratio_threshold": 6.0,
+    "min_len": 2,
+    "max_len": 4096,
+    "streaming": false
+  },
+  "measurement_boundary": "One record is one API invocation, potentially including internal retries. First-pass generation success is not measured. Timing includes retries. Current run settings unchanged."
+}

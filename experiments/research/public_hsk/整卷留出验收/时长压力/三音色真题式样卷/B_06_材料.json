@@ -1,0 +1,12 @@
+{
+  "device": "cpu",
+  "name": "B_06_材料",
+  "text": "失物招领。今天下午有人在阅览室拾到一本红色笔记本，里面夹着一张旧照片。失主请在下班前到一楼服务台说明照片内容。",
+  "role": "B",
+  "seed": 17,
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 13.76,
+  "sha256": "cb368530fb5e092a6a89f2ce56f17e8dbfc62c2e41979b9b00f4d6d5b7d44651",
+  "status": "generated"
+}

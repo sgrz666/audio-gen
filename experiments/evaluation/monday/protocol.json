@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-12",
+  "deadline": "2026-11-16",
+  "case_sha256": "967aaf2f862a7eea71507f18d6a50695a57593985d444f138f89c020b29d1971",
+  "case_ids": [
+    "D001",
+    "D002",
+    "D011",
+    "D012",
+    "D021",
+    "D022",
+    "D031",
+    "D032",
+    "D041",
+    "D042",
+    "D051",
+    "D052"
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "attempts_per_model": 36,
+  "selection": "first two per original category, before generation",
+  "mode": "native TTS first; clone condition separately recorded",
+  "quality_review": "pending",
+  "purpose": "development diagnostic, not independent final test"
+}

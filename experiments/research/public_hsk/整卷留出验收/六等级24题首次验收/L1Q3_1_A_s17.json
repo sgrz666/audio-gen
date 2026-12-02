@@ -1,0 +1,12 @@
+{
+  "name": "L1Q3_1_A_s17",
+  "text": "爸爸在哪儿？",
+  "role": "A",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 1.76,
+  "sha256": "018312728d815c540e061caf0a0ce0413ce0aad93ce8880a849bf3f415eda084",
+  "status": "generated"
+}

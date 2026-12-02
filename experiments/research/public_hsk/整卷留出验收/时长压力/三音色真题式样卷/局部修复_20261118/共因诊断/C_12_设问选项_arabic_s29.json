@@ -1,0 +1,27 @@
+{
+  "id": "C_12_设问选项_arabic_s29",
+  "case": "C_12_设问选项",
+  "role": "C",
+  "text": "第12题。请问，排练先从哪里开始？甲，第一段。乙，中间一段。丙，最后一段。",
+  "adapter": true,
+  "cfg": 2.0,
+  "seed": 29,
+  "group": "number_form",
+  "device": "cuda:0",
+  "reference": "HSK6-3_Q16_U01",
+  "prompt_text": "第二部分第十六到三十题请选出正确答案现在开始第十六到二十题。",
+  "cache": 1024,
+  "sigma": 0.25,
+  "temperature": 0.0,
+  "raw_text": true,
+  "trim_silence": false,
+  "max_decode_steps": 1000,
+  "status": "generated",
+  "seconds": 8.88,
+  "sha256": "727691648e5e9f50406a6dbca2db6eaad79656d848b112b521f9c08cc0651558",
+  "elapsed_seconds": 12.639999999999873,
+  "steps": {
+    "available": 823,
+    "used": 111
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "B_08_材料_s29",
+  "text": "食堂供餐。厨房本周更换设备，晚餐提前半小时供应。早餐时间照旧，午餐期间只有东边的窗口开放。设备调试完成后会张贴新的通知。",
+  "role": "B",
+  "seed": 29,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 16.32,
+  "sha256": "8db644c32429045ecaba1a2a12dc01e812fa4177e44c2cf3aac341f4c060a83f",
+  "status": "generated"
+}

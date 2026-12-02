@@ -1,0 +1,40 @@
+{
+  "source": {
+    "repo": "funasr/fsmn-vad",
+    "revision": "df20e6b30c653645fa4ff125cacfcabd1020a669",
+    "files": [
+      {
+        "file": "README.md",
+        "size": 2289,
+        "sha256": null
+      },
+      {
+        "file": "am.mvn",
+        "size": 8033,
+        "sha256": null
+      },
+      {
+        "file": "config.yaml",
+        "size": 1215,
+        "sha256": null
+      },
+      {
+        "file": "configuration.json",
+        "size": 365,
+        "sha256": null
+      },
+      {
+        "file": "model.pt",
+        "size": 1721366,
+        "sha256": "b3be75be477f0780277f3bae0fe489f48718f585f3a6e45d7dd1fbb1a4255fc5"
+      }
+    ]
+  },
+  "text_manifest_sha256": "7cec99c98237926569030f5f288b8ae964af1f543ab126eca3d601fae55e0663",
+  "audio_manifest_sha256": "38c5093c5d1f1b02bc08e84bf5baf5e28e6082b92e0df9f394a6c8c944e7cbf4",
+  "device": "cuda:0",
+  "data_type": [
+    "sound"
+  ],
+  "purpose": "Speech activity intervals only; VAD is not word alignment or proof of clean speech. Text retained for provenance but not passed to VAD."
+}

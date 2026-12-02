@@ -1,0 +1,91 @@
+{
+  "model_source": {
+    "repo": "FireRedTeam/FireRedTTS3",
+    "revision": "dcf1bdcd1b8b25b382fa84c3e34eb82e3054a610",
+    "download_endpoint": "https://hf-mirror.com",
+    "files": [
+      {
+        "file": ".gitattributes",
+        "size": 1585,
+        "sha256": null
+      },
+      {
+        "file": "README.md",
+        "size": 33433,
+        "sha256": null
+      },
+      {
+        "file": "campp/campplus_voxceleb.bin",
+        "size": 29357703,
+        "sha256": "5b1a88b6f8d85826fabef804779c3372b42f3af21457fa48bd5c097c0686b2de"
+      },
+      {
+        "file": "fireredtts3_base/config.json",
+        "size": 420,
+        "sha256": null
+      },
+      {
+        "file": "fireredtts3_base/model.safetensors",
+        "size": 8482608484,
+        "sha256": "d6ceed109a04207ef48bc669fb68248d3a44d990fcf2b9641990a6134d2ebb8a"
+      },
+      {
+        "file": "fireredtts3_instruct/config.json",
+        "size": 403,
+        "sha256": null
+      },
+      {
+        "file": "fireredtts3_instruct/model.safetensors",
+        "size": 8475259708,
+        "sha256": "a145074153202871f759f52480bbf022bdb70c062a1da90a94b797db8511d889"
+      },
+      {
+        "file": "redae/config.json",
+        "size": 853,
+        "sha256": null
+      },
+      {
+        "file": "redae/model.safetensors",
+        "size": 3775160672,
+        "sha256": "0723e87fdaf46d377f01aa32ce56b43f43f9b249415bc8b8f81040eaa8b14abe"
+      },
+      {
+        "file": "text_tokenizer/tokenizer.json",
+        "size": 11422654,
+        "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+      },
+      {
+        "file": "text_tokenizer/tokenizer_config.json",
+        "size": 9732,
+        "sha256": null
+      },
+      {
+        "file": "text_tokenizer/vocab.json",
+        "size": 2776833,
+        "sha256": null
+      }
+    ]
+  },
+  "reference": {
+    "sample_id": "HSK4-4_Q04_U02",
+    "candidate_cluster": "1",
+    "text": "这座城市不但气候很适合人们生活,而且景色也很漂亮。我真希望自己可以永远留在这里",
+    "duration": 13.088,
+    "identity_confirmed": false,
+    "audio": "HSK4-4_Q04_U02.wav",
+    "sha256": "254c009cd6bd2cc40ab5610550884702eb21a530d825a216a6c141d1a63969f5",
+    "usage": "Fixed development reference; identity and transcript not yet independently human-verified; not a final training speaker label"
+  },
+  "condition": "Instruct voice cloning; fixed development reference, identity and transcript unverified",
+  "attention_backend": "sdpa compatibility copy; original source preserved",
+  "wrapper_fix": "generate_tts unpack2 rather than3; see logs/firered_instruct_return_adapter.json",
+  "do_tn": false,
+  "use_wetext": false,
+  "language": "Chinese",
+  "torch": "2.8.0+cu128",
+  "python": "3.12.3",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "runner_sha256": "fa8e1c5bd8a27bbf1124ac5cb8f93df4ecf42a16217a566806d78df224cd0d0f",
+  "protocol_sha256": "a78c800aaf325d8764068a6cf5e7380ce230254bdf325f5c4f06826d765af355",
+  "seed_method": "explicit generate(seed=seed) + random.seed + numpy.random.seed + torch.manual_seed + torch.cuda.manual_seed_all"
+}

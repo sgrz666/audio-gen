@@ -1,0 +1,26 @@
+[
+  {
+    "role": "B",
+    "resumed_step": 115,
+    "loss": 0.4501703679561615,
+    "grad": 0.6443306803703308,
+    "max_abs_update": 1.0192394256591797e-05,
+    "two_reloads_equal": true
+  },
+  {
+    "role": "C",
+    "resumed_step": 275,
+    "loss": 0.4672374725341797,
+    "grad": 0.8187080025672913,
+    "max_abs_update": 9.57585871219635e-06,
+    "two_reloads_equal": true
+  },
+  {
+    "role": "A",
+    "resumed_step": 669,
+    "loss": 0.47248753905296326,
+    "grad": 0.6902960538864136,
+    "max_abs_update": 1.1730939149856567e-05,
+    "two_reloads_equal": true
+  }
+]

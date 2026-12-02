@@ -1,0 +1,46 @@
+[
+  {
+    "environment": "/root/autodl-tmp/hh2/env-audio8",
+    "freeze_exit": 0
+  },
+  {
+    "environment": "/root/autodl-tmp/hh2/env-emotion",
+    "freeze_exit": 0
+  },
+  {
+    "environment": "/root/autodl-tmp/hh2/env-firered",
+    "freeze_exit": 0
+  },
+  {
+    "environment": "/root/autodl-tmp/hh2/env-fish",
+    "freeze_exit": 0
+  },
+  {
+    "environment": "/root/autodl-tmp/hh2/env-m5",
+    "freeze_exit": 0
+  },
+  {
+    "environment": "/root/autodl-tmp/hh2/env-ming",
+    "freeze_exit": 0
+  },
+  {
+    "environment": "/root/autodl-tmp/hh2/env-ming-tiny",
+    "freeze_exit": 0
+  },
+  {
+    "environment": "/root/autodl-tmp/hh2/env-moss",
+    "freeze_exit": 0
+  },
+  {
+    "environment": "/root/autodl-tmp/hh2/env-qwen",
+    "freeze_exit": 0
+  },
+  {
+    "environment": "/root/autodl-tmp/hh2/env-vox",
+    "freeze_exit": 0
+  },
+  {
+    "environment": "/root/autodl-tmp/hh2/env-zonos",
+    "freeze_exit": 1
+  }
+]

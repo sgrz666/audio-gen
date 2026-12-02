@@ -1,0 +1,13 @@
+{
+  "role": "C",
+  "text": "你看见了什么？我看见一只小猫。",
+  "seed": 17,
+  "reference": "HSK6-3_Q16_U01",
+  "cache_limit": 768,
+  "steps": {
+    "available": 585,
+    "used": 42
+  },
+  "budget_reached": false,
+  "sha256": "ed5efc1d37a91c8de3d639880f97a4ba3939ef27465dbf45037aab6d41bd6e3e"
+}

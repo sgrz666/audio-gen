@@ -1,0 +1,12 @@
+{
+  "name": "轻停顿_s17",
+  "text": "摄影课程。第一次上课不、要求自带相机，老师先讲光线和构图。第二次到公园练习，届时每组三人共用一台相机，最后一起挑选照片。",
+  "role": "A",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 17.68,
+  "sha256": "4ea8b90e38f53d6fcf70caf53af47a420dd4bcca1667f30176067823bebc5e85",
+  "status": "generated"
+}

@@ -1,0 +1,72 @@
+{
+  "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+  "revision": "0c0e3051f131929182e2c023b9537f8b1c68adfe",
+  "code_revision": "022e286b98fbec7e1e916cb940cdf532cd9f488e",
+  "files": [
+    {
+      "file": ".gitattributes",
+      "bytes": 1519,
+      "sha256": null
+    },
+    {
+      "file": "README.md",
+      "bytes": 57846,
+      "sha256": null
+    },
+    {
+      "file": "config.json",
+      "bytes": 4908,
+      "sha256": null
+    },
+    {
+      "file": "generation_config.json",
+      "bytes": 245,
+      "sha256": null
+    },
+    {
+      "file": "merges.txt",
+      "bytes": 1671839,
+      "sha256": null
+    },
+    {
+      "file": "model.safetensors",
+      "bytes": 3833402552,
+      "sha256": "38b1d5971bdbd982b561cccec982669a53b0537c3cf5e9bd4778ed07bb2f5137"
+    },
+    {
+      "file": "preprocessor_config.json",
+      "bytes": 127,
+      "sha256": null
+    },
+    {
+      "file": "speech_tokenizer/config.json",
+      "bytes": 2336,
+      "sha256": null
+    },
+    {
+      "file": "speech_tokenizer/configuration.json",
+      "bytes": 76,
+      "sha256": null
+    },
+    {
+      "file": "speech_tokenizer/model.safetensors",
+      "bytes": 682293092,
+      "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+    },
+    {
+      "file": "speech_tokenizer/preprocessor_config.json",
+      "bytes": 234,
+      "sha256": null
+    },
+    {
+      "file": "tokenizer_config.json",
+      "bytes": 7344,
+      "sha256": null
+    },
+    {
+      "file": "vocab.json",
+      "bytes": 2776833,
+      "sha256": null
+    }
+  ]
+}

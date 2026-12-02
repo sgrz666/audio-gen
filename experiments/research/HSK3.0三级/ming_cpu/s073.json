@@ -1,0 +1,1 @@
+{"role": "B", "text": "小雪从小就害怕水所以直到今天她也没学会游泳", "device": "cuda", "seed": 17, "reference": "HSK5-3_Q13_U02", "cache_limit": 768, "steps": {"available": 587, "used": 76}, "budget_reached": false, "sha256": "299877d06cd717552022aa6654263493a9e4230fca25edb54f32820b20e0361e"}

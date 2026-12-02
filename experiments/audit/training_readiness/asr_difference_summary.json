@@ -1,0 +1,11 @@
+{
+  "processed": 7046,
+  "differences": 2534,
+  "categories": {
+    "content_difference_candidate": 1017,
+    "number_or_english_reference": 1414,
+    "pronoun_orthography_candidate": 103
+  },
+  "priority_candidate_content_review": 349,
+  "scope": "Machine disagreements only. Categories aid review; no source transcript error rate or ASR CER claim."
+}

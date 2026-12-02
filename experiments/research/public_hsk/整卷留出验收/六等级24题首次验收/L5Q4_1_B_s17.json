@@ -1,0 +1,12 @@
+{
+  "name": "L5Q4_1_B_s17",
+  "text": "我们把出发时间提前了半小时，倒不是担心堵车，而是司机第一次走这条路线，想留出找入口的时间。",
+  "role": "B",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 10.56,
+  "sha256": "e5b36824cdd0ced658e16363b2b2486d93a7b5e07db3573abdf06319ace0c74f",
+  "status": "generated"
+}

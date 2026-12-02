@@ -1,0 +1,12 @@
+{
+  "name": "布_s29",
+  "text": "第一次上课布要求自带相机，老师先讲光线和构图。",
+  "role": "A",
+  "seed": 29,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 7.04,
+  "sha256": "f00fe1d92d79eeaea54caa73219502af3484ed9455adb49054dc7dafd04d1ea2",
+  "status": "generated"
+}

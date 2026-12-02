@@ -1,0 +1,7 @@
+{
+  "source": "moss_tts_realtime/app.py",
+  "source_sha256": "ee0fc42312e8a40c5bbfea379a58acce294d76623ac1a2cfa9194baa32a29bb9",
+  "kept_through_line": 651,
+  "changes": "Only remove Gradio import and omit UI/warmup-manager declarations after StreamingTTSDemo; synthesis code unchanged",
+  "adapter_sha256": "3229c56a889dba6e6609aa6ab0beab3a11e47055eb6b62d38178ee502c11e746"
+}

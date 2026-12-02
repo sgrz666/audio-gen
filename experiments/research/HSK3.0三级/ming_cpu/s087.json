@@ -1,0 +1,1 @@
+{"role": "C", "text": "大家好欢迎参加 HSK 三级考试", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 587, "used": 44}, "budget_reached": false, "sha256": "cadc045e410d7b94f01eee12321b6c8de6d0539385241c87a63aa8f096840939"}

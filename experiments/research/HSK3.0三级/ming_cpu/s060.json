@@ -1,0 +1,1 @@
+{"role": "C", "text": "他们最后选了什么样的蛋糕", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 590, "used": 32}, "budget_reached": false, "sha256": "34947cfdabf3e7f059e015766f6f00017f5d51fdf2b01428839164abb764e722"}

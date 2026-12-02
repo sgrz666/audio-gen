@@ -1,0 +1,1 @@
+{"role": "A", "text": "我的叔叔是中学校长受到他的影响我长大后也想去学校工作做一名老师", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 575, "used": 118}, "budget_reached": false, "sha256": "aa1a478988387dba52d5c4911a04e341b273b4c6f870edd3fffea4129387aa0d"}

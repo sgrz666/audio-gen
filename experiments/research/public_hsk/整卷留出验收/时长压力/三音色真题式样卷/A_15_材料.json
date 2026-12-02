@@ -1,0 +1,12 @@
+{
+  "device": "cpu",
+  "name": "A_15_材料",
+  "text": "展览布置。学校征集毕业照片，电子文件要写清拍摄年份。负责人将按时间顺序布置展板，纸质照片扫描后会还给提供者。",
+  "role": "A",
+  "seed": 17,
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 15.52,
+  "sha256": "6a3a6487f04bd4d03be3e07dc14c0394e0da42bb373798c9c686b9a5f588d6c0",
+  "status": "generated"
+}

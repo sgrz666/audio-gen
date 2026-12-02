@@ -1,0 +1,11 @@
+{
+  "name": "C_04_设问选项",
+  "text": "第4题。请问，个人参观者什么时候可以领票？甲，上午八点。乙，中午十二点以前。丙，下午一点以后。",
+  "role": "C",
+  "seed": 17,
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 10.64,
+  "sha256": "1ceda471304ad323256ada167a33fdfacee98d8adfaf9d58ce3d3b76d0542bc9",
+  "status": "generated"
+}

@@ -1,0 +1,373 @@
+{
+  "references": {
+    "A": {
+      "audio": "HSK4-1_Q01_U03.wav",
+      "text": "不好意思,房间有点乱,我昨天刚搬过来,还没来得及收拾。",
+      "sha256": "2ba234c212822ace5447dea81e3e53bc54041349d0d9a3667b863447aa5fb0a3",
+      "role": "A"
+    },
+    "B": {
+      "audio": "HSK5-3_Q13_U02.wav",
+      "text": "这个演员把小说里的人物演活了简直跟我心目中的女主角一模一样。",
+      "sha256": "b3897638c2174e333a7a9cac7ee0aebb61ed1e331c7915bb4dd874548b02e8b0",
+      "role": "B"
+    },
+    "C": {
+      "audio": "HSK6-3_Q16_U01.wav",
+      "text": "第二部分第十六到三十题请选出正确答案现在开始第十六到二十题。",
+      "sha256": "fb3594c62d1f9d087533bce050f0b7d7328e48cdf7eaac8624295d952e21d924",
+      "role": "C"
+    }
+  },
+  "source": {
+    "repo": "inclusionAI/Ming-3.0-tts-tiny",
+    "revision": "4715ef5a2f02901f75687d538b6920fd0dd11e6b",
+    "download_endpoint": "https://hf-mirror.com",
+    "files": [
+      {
+        "file": ".gitattributes",
+        "size": 1776,
+        "sha256": null
+      },
+      {
+        "file": "CFM.py",
+        "size": 7414,
+        "sha256": null
+      },
+      {
+        "file": "Ming-3.0-tts-tiny-TDS2026.pdf",
+        "size": 389858,
+        "sha256": "36df01a5edc1591b13262a5b8e7e5f54adf143c9905381468b6c74f706aedf2e"
+      },
+      {
+        "file": "README.md",
+        "size": 61992,
+        "sha256": null
+      },
+      {
+        "file": "__init__.py",
+        "size": 563,
+        "sha256": null
+      },
+      {
+        "file": "aggregator.py",
+        "size": 3259,
+        "sha256": null
+      },
+      {
+        "file": "campplus.onnx",
+        "size": 28303423,
+        "sha256": "a6ac6a63997761ae2997373e2ee1c47040854b4b759ea41ec48e4e42df0f4d73"
+      },
+      {
+        "file": "chat_template.jinja",
+        "size": 5984,
+        "sha256": null
+      },
+      {
+        "file": "config.json",
+        "size": 5873,
+        "sha256": null
+      },
+      {
+        "file": "configuration_audio_vae.py",
+        "size": 1182,
+        "sha256": null
+      },
+      {
+        "file": "configuration_bailing_moe_v3.py",
+        "size": 4725,
+        "sha256": null
+      },
+      {
+        "file": "configuration_lingv3_tts.py",
+        "size": 5378,
+        "sha256": null
+      },
+      {
+        "file": "conversion_manifest.json",
+        "size": 8475,
+        "sha256": null
+      },
+      {
+        "file": "dit.py",
+        "size": 7148,
+        "sha256": null
+      },
+      {
+        "file": "figures/ant-bailing.png",
+        "size": 58712,
+        "sha256": null
+      },
+      {
+        "file": "figures/icons/github-color.svg",
+        "size": 837,
+        "sha256": null
+      },
+      {
+        "file": "figures/icons/modelscope-color.svg",
+        "size": 423,
+        "sha256": null
+      },
+      {
+        "file": "figures/icons/technical-report.svg",
+        "size": 414,
+        "sha256": null
+      },
+      {
+        "file": "figures/ming-3.0-tts-tiny-architecture.png",
+        "size": 629806,
+        "sha256": "8ccb87480ca0d3b5a852cd69c0e4974c9330733685afc87e155fa37dd8b2d55a"
+      },
+      {
+        "file": "figures/ming_3.0_tts.png",
+        "size": 629806,
+        "sha256": "8ccb87480ca0d3b5a852cd69c0e4974c9330733685afc87e155fa37dd8b2d55a"
+      },
+      {
+        "file": "flowloss.py",
+        "size": 2221,
+        "sha256": null
+      },
+      {
+        "file": "fm_utils.py",
+        "size": 240,
+        "sha256": null
+      },
+      {
+        "file": "generation_config.json",
+        "size": 133,
+        "sha256": null
+      },
+      {
+        "file": "istft.py",
+        "size": 7530,
+        "sha256": null
+      },
+      {
+        "file": "mlp.py",
+        "size": 11971,
+        "sha256": null
+      },
+      {
+        "file": "model-00001-of-00030.safetensors",
+        "size": 965741912,
+        "sha256": "4ca80f04a78064932cbed455aa1a4cdee352feb4f6f758b5ec76329d2455d32e"
+      },
+      {
+        "file": "model-00002-of-00030.safetensors",
+        "size": 80331128,
+        "sha256": "3d18804ddcfb1a49fcbeb73c2c9f50bf61e2985e59809af1e2d4656e53e06dc2"
+      },
+      {
+        "file": "model-00003-of-00030.safetensors",
+        "size": 647005032,
+        "sha256": "028350cd0d60ca1aded89a008123998ca4af4dc0e77a774f75583c5881bbbb70"
+      },
+      {
+        "file": "model-00004-of-00030.safetensors",
+        "size": 647005032,
+        "sha256": "e6d57795f6ad969683d1920bbcb1e42cea760967bbf9203c52c9e8647efc48cb"
+      },
+      {
+        "file": "model-00005-of-00030.safetensors",
+        "size": 623814136,
+        "sha256": "88031f3afe410542edc79a50cf5779ee2371f8801702a11f81c9097903c4b129"
+      },
+      {
+        "file": "model-00006-of-00030.safetensors",
+        "size": 647005032,
+        "sha256": "9e8d7f4b149228105f46fb41388bd7e53596e0a0a82ca1a582b34ea9383c6e29"
+      },
+      {
+        "file": "model-00007-of-00030.safetensors",
+        "size": 647005032,
+        "sha256": "fa7161f8a58fd4a30ef7ad63edcffa719143787a2a7492a792ed2dd3fd34c370"
+      },
+      {
+        "file": "model-00008-of-00030.safetensors",
+        "size": 647005032,
+        "sha256": "55cbb4ad1e5cdbae03bfed256c5d3207277296ff9bb00e97380dbb41bf731db3"
+      },
+      {
+        "file": "model-00009-of-00030.safetensors",
+        "size": 623814136,
+        "sha256": "a0f88fe126825f6cc67551ae616256dfaf713916ab5e9983024d92ef21a506da"
+      },
+      {
+        "file": "model-00010-of-00030.safetensors",
+        "size": 647005032,
+        "sha256": "2b590fabb029f8653604ac81f0ce61f493713de6cdcefabe439014a7f0b63fc4"
+      },
+      {
+        "file": "model-00011-of-00030.safetensors",
+        "size": 647005032,
+        "sha256": "9cb2183e67d5df5325a5ec4620b5a8c02dc8b204c4c32f4b0c17e220655206b1"
+      },
+      {
+        "file": "model-00012-of-00030.safetensors",
+        "size": 647005432,
+        "sha256": "da309bc97964e6a591cdd66512e510013fb229ddb4b4a034e984cef917ef45a6"
+      },
+      {
+        "file": "model-00013-of-00030.safetensors",
+        "size": 623814536,
+        "sha256": "efb95b8a3dee7e647ef85a5f2d2962f6df3f077f00a9e9ca4afe50bda4a5df1a"
+      },
+      {
+        "file": "model-00014-of-00030.safetensors",
+        "size": 647005432,
+        "sha256": "261794f8c9e9eae56f57485393fa0705742c680721e421d770055b5bc1a89410"
+      },
+      {
+        "file": "model-00015-of-00030.safetensors",
+        "size": 647005432,
+        "sha256": "a1dc73be7c176dafa9a4c37f494a655faeb8713ece5522736f61c10151a3a0f0"
+      },
+      {
+        "file": "model-00016-of-00030.safetensors",
+        "size": 647005432,
+        "sha256": "cb87be885c8dbe6e9a7026320702a730cf3878bd0b87dd94db4dcd451d7779d8"
+      },
+      {
+        "file": "model-00017-of-00030.safetensors",
+        "size": 623814536,
+        "sha256": "366509ff79f509a712d096357f9ac6ce4c8ea0a9904b0f2919d0c0ec16ebfbbd"
+      },
+      {
+        "file": "model-00018-of-00030.safetensors",
+        "size": 647005432,
+        "sha256": "09a3d13f4640f4a506466175b5f4313d314c20e3080d9942a521c71697aeaf77"
+      },
+      {
+        "file": "model-00019-of-00030.safetensors",
+        "size": 647005432,
+        "sha256": "a03fd3321d21b2c7c6441c5d16f4a579bddda55e2fb8847f114eaa91b085cc13"
+      },
+      {
+        "file": "model-00020-of-00030.safetensors",
+        "size": 647005432,
+        "sha256": "8f53ace8fdc9e5bf75c208a337e2d1facd2a64a083e2b7c5e50a6fe2fc64edde"
+      },
+      {
+        "file": "model-00021-of-00030.safetensors",
+        "size": 623814536,
+        "sha256": "70b7b05b20976b77733168e0a2a5abb3a605cdf5a9f0599a5548c7281de7d6bd"
+      },
+      {
+        "file": "model-00022-of-00030.safetensors",
+        "size": 647005432,
+        "sha256": "c3c7c71925ae95762bea4313f87d92ace88d9d70579081765206c4a36011f403"
+      },
+      {
+        "file": "model-00023-of-00030.safetensors",
+        "size": 647005432,
+        "sha256": "845929a1b626c78f2ddd73def10c9646846f3c30df4e5a03e53dbf800aa5f2c9"
+      },
+      {
+        "file": "model-00024-of-00030.safetensors",
+        "size": 647005432,
+        "sha256": "938b2370dd0968f5d80b92d7b9f58f6f50ce5cbad4181d509a10d66a443546f8"
+      },
+      {
+        "file": "model-00025-of-00030.safetensors",
+        "size": 623814536,
+        "sha256": "4f87d70dd15509d48876ad2dfbce6cf91b91039ccee5252a92e0391ade1a4f71"
+      },
+      {
+        "file": "model-00026-of-00030.safetensors",
+        "size": 1560859924,
+        "sha256": "aabe4b48977064f3e5f40bf8e1ce44c36c7558facc5439904592e6a3a3bdf0ad"
+      },
+      {
+        "file": "model-00027-of-00030.safetensors",
+        "size": 409081040,
+        "sha256": "fc8672a7066615c307ec3db30543b2e5f38a83ed9bd19997704c1718acec8e17"
+      },
+      {
+        "file": "model-00028-of-00030.safetensors",
+        "size": 204806616,
+        "sha256": "274c04b50247a8a2b8412807aadee984e1fc2066011c977c037f6f808a0e1677"
+      },
+      {
+        "file": "model-00029-of-00030.safetensors",
+        "size": 593096,
+        "sha256": "27be5fc95f910e5515ee134a995109347f7fe97bc586c3b1ec08703d81281217"
+      },
+      {
+        "file": "model-00030-of-00030.safetensors",
+        "size": 6332,
+        "sha256": "2f438e9cb1290272ae03ba0fe96fa645adf865daffd3170ca39596327111820a"
+      },
+      {
+        "file": "model.safetensors.index.json",
+        "size": 983055,
+        "sha256": null
+      },
+      {
+        "file": "modeling_audio_vae.py",
+        "size": 6699,
+        "sha256": null
+      },
+      {
+        "file": "modeling_bailing_moe_v3.py",
+        "size": 96060,
+        "sha256": null
+      },
+      {
+        "file": "modeling_lingv3_tts.py",
+        "size": 27186,
+        "sha256": null
+      },
+      {
+        "file": "modules.py",
+        "size": 8834,
+        "sha256": null
+      },
+      {
+        "file": "prompt_contract.py",
+        "size": 16993,
+        "sha256": null
+      },
+      {
+        "file": "special_tokens_map.json",
+        "size": 722,
+        "sha256": null
+      },
+      {
+        "file": "tokenizer.json",
+        "size": 12210216,
+        "sha256": "7e831c9b79b2cc4af0d3c7c7878a073371a5cbbaf1f4cb33f6fbce20417722f2"
+      },
+      {
+        "file": "tokenizer_config.json",
+        "size": 60134,
+        "sha256": null
+      },
+      {
+        "file": "vae_modules.py",
+        "size": 8912,
+        "sha256": null
+      }
+    ]
+  },
+  "torch": "2.8.0+cu128",
+  "python": "3.12.3",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "task": "seed",
+  "target_language": "Chinese",
+  "raw_text": true,
+  "trim_silence": false,
+  "text_normalization": false,
+  "cfg_scale": 2.0,
+  "flow_steps": 10,
+  "sigma": 0.25,
+  "temperature": 0.0,
+  "max_decode_steps": 1000,
+  "dtype": "bf16",
+  "moe_backend": "auto",
+  "runtime_state_dtype": "auto",
+  "environment_boundary": "Blackwell torch2.8 CUDA12.8; differs from official torch2.7.1 CUDA11.8 reference",
+  "streaming": false,
+  "runner_sha256": "2808ac497af8bef35de9b04a639b19b1665141694c250fec181e60a1b345391c"
+}

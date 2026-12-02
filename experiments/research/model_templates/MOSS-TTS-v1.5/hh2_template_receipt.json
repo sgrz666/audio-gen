@@ -1,0 +1,8 @@
+[
+  {
+    "file": "chat_template.jinja",
+    "sha256": "894e3ace884e212ae34e1f46063686e7ebcc8b2fa0153af4579dfa5685f63184",
+    "pinned_revision": "cdd3b911b1585e3f2dbc7775ef10f9926f58850a",
+    "source": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/resolve/cdd3b911b1585e3f2dbc7775ef10f9926f58850a/chat_template.jinja"
+  }
+]

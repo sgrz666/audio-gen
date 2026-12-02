@@ -1,0 +1,6 @@
+# Versions used for the 2026-11-11 local speaker screening.
+sherpa-onnx==2.0.1
+onnxruntime==1.31.1
+numpy==2.3.5
+scipy==1.17.1
+scikit-learn==1.9.0

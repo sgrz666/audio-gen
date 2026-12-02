@@ -1,0 +1,12 @@
+{
+  "name": "L5Q1_1_B_s17",
+  "text": "社区向居民征集旧物。起初大家以为旧物会被卖掉，后来才知道，每件东西都会配上一段主人的回忆，放进社区的小展厅。",
+  "role": "B",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 13.6,
+  "sha256": "c4e24765c7b5c9d35ba4ddb0051953ea05cf9bbbd69e9fb1fb7ff990e51fbbf0",
+  "status": "generated"
+}

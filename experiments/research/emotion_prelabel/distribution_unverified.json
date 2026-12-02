@@ -1,0 +1,81 @@
+{
+  "records": 7046,
+  "score_sum_min": 0.9999998322755296,
+  "score_sum_max": 1.000000172026466,
+  "strata": [
+    {
+      "predicted_label": "<unk>",
+      "clips": 1,
+      "minutes": 0.071084375,
+      "short_under_2s": 0,
+      "median_max_score": 0.5049243569374084,
+      "human_verified_clips": 0
+    },
+    {
+      "predicted_label": "中立/neutral",
+      "clips": 5732,
+      "minutes": 480.350584375,
+      "short_under_2s": 1493,
+      "median_max_score": 0.9999997615814209,
+      "human_verified_clips": 0
+    },
+    {
+      "predicted_label": "其他/other",
+      "clips": 1,
+      "minutes": 0.037333333333333336,
+      "short_under_2s": 0,
+      "median_max_score": 0.9623879194259644,
+      "human_verified_clips": 0
+    },
+    {
+      "predicted_label": "厌恶/disgusted",
+      "clips": 31,
+      "minutes": 0.5644020833333333,
+      "short_under_2s": 28,
+      "median_max_score": 0.8035842776298523,
+      "human_verified_clips": 0
+    },
+    {
+      "predicted_label": "吃惊/surprised",
+      "clips": 502,
+      "minutes": 30.54168125,
+      "short_under_2s": 74,
+      "median_max_score": 0.9884261786937714,
+      "human_verified_clips": 0
+    },
+    {
+      "predicted_label": "开心/happy",
+      "clips": 556,
+      "minutes": 24.496244791666665,
+      "short_under_2s": 303,
+      "median_max_score": 0.9929681420326233,
+      "human_verified_clips": 0
+    },
+    {
+      "predicted_label": "恐惧/fearful",
+      "clips": 19,
+      "minutes": 0.7168781249999999,
+      "short_under_2s": 11,
+      "median_max_score": 0.7930580377578735,
+      "human_verified_clips": 0
+    },
+    {
+      "predicted_label": "生气/angry",
+      "clips": 81,
+      "minutes": 1.4041166666666667,
+      "short_under_2s": 78,
+      "median_max_score": 0.9867282509803772,
+      "human_verified_clips": 0
+    },
+    {
+      "predicted_label": "难过/sad",
+      "clips": 123,
+      "minutes": 4.465753125,
+      "short_under_2s": 66,
+      "median_max_score": 0.9566851854324341,
+      "human_verified_clips": 0
+    }
+  ],
+  "selected_review_count": 79,
+  "interpretation": "Scores are not calibrated probabilities of label correctness. Purposive extremes plus deterministic samples; not a random overall accuracy estimate. All classes remain unverified."
+}

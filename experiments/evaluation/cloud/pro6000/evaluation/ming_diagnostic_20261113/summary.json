@@ -1,0 +1,67 @@
+{
+  "scope": "Post-feedback developer diagnostic; ASR is unverified. Same-seed raw repeat and three pipeline controls. Human quality evaluation required.",
+  "conditions": {
+    "clone_raw": {
+      "attempts": 33,
+      "generated": 33,
+      "failed": 0,
+      "termination_counts": {
+        "stop_head": 33
+      },
+      "max_pcm_error": 0.0036635398864746094,
+      "asr_counts": {
+        "text_discrepancy": 6,
+        "numeric_reference_review": 0,
+        "punctuation_only_match": 27,
+        "asr_failed": 0
+      },
+      "identical_sha_to_original": 33
+    },
+    "clone_split": {
+      "attempts": 33,
+      "generated": 33,
+      "failed": 0,
+      "termination_counts": {
+        "stop_head": 72
+      },
+      "max_pcm_error": 0.19401514530181885,
+      "asr_counts": {
+        "text_discrepancy": 4,
+        "numeric_reference_review": 0,
+        "punctuation_only_match": 29,
+        "asr_failed": 0
+      }
+    },
+    "clone_no_spk": {
+      "attempts": 33,
+      "generated": 33,
+      "failed": 0,
+      "termination_counts": {
+        "stop_head": 32,
+        "decode_budget_or_max_steps": 1
+      },
+      "max_pcm_error": 3.0517339837388135e-05,
+      "asr_counts": {
+        "text_discrepancy": 4,
+        "numeric_reference_review": 0,
+        "punctuation_only_match": 29,
+        "asr_failed": 0
+      }
+    },
+    "builtin_raw": {
+      "attempts": 33,
+      "generated": 33,
+      "failed": 0,
+      "termination_counts": {
+        "stop_head": 33
+      },
+      "max_pcm_error": 3.0517305276589468e-05,
+      "asr_counts": {
+        "text_discrepancy": 0,
+        "numeric_reference_review": 0,
+        "punctuation_only_match": 33,
+        "asr_failed": 0
+      }
+    }
+  }
+}

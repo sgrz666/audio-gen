@@ -1,0 +1,94 @@
+{
+  "model_source": {
+    "repo": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "revision": "fd4b254389122332181a7c3db7f27e918eec64e3",
+    "download_endpoint": "https://hf-mirror.com",
+    "files": [
+      {
+        "file": "config.json",
+        "size": 4494,
+        "sha256": null
+      },
+      {
+        "file": "generation_config.json",
+        "size": 245,
+        "sha256": null
+      },
+      {
+        "file": "merges.txt",
+        "size": 1671839,
+        "sha256": null
+      },
+      {
+        "file": "model.safetensors",
+        "size": 3857413744,
+        "sha256": "38fc7fc51c5e776e840414b6fd443962e9411b9654888fd7913e4da643cb857c"
+      },
+      {
+        "file": "preprocessor_config.json",
+        "size": 127,
+        "sha256": null
+      },
+      {
+        "file": "speech_tokenizer/config.json",
+        "size": 2336,
+        "sha256": null
+      },
+      {
+        "file": "speech_tokenizer/configuration.json",
+        "size": 76,
+        "sha256": null
+      },
+      {
+        "file": "speech_tokenizer/model.safetensors",
+        "size": 682293092,
+        "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+      },
+      {
+        "file": "speech_tokenizer/preprocessor_config.json",
+        "size": 234,
+        "sha256": null
+      },
+      {
+        "file": "tokenizer_config.json",
+        "size": 7344,
+        "sha256": null
+      },
+      {
+        "file": "vocab.json",
+        "size": 2776833,
+        "sha256": null
+      }
+    ],
+    "selected_patterns": [
+      "*.json",
+      "*.safetensors",
+      "*.py",
+      "*.txt",
+      "*.model"
+    ]
+  },
+  "reference": {
+    "sample_id": "HSK4-4_Q04_U02",
+    "candidate_cluster": "1",
+    "text": "这座城市不但气候很适合人们生活,而且景色也很漂亮。我真希望自己可以永远留在这里",
+    "duration": 13.088,
+    "identity_confirmed": false,
+    "audio": "HSK4-4_Q04_U02.wav",
+    "sha256": "254c009cd6bd2cc40ab5610550884702eb21a530d825a216a6c141d1a63969f5",
+    "usage": "Fixed development reference; identity and transcript not yet independently human-verified; not a final training speaker label"
+  },
+  "condition": "Base voice cloning; fixed development reference, identity and transcript unverified",
+  "attention_backend": "sdpa",
+  "dtype": "bfloat16",
+  "non_streaming_mode": true,
+  "x_vector_only_mode": false,
+  "generation": "pinned model defaults",
+  "language": "Chinese",
+  "torch": "2.8.0+cu128",
+  "python": "3.12.3",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "runner_sha256": "3b0514b0d4e487eaca9f89a6a836f0b0f6ba63001b5c84e9e4eb2a0053120926",
+  "protocol_sha256": "a78c800aaf325d8764068a6cf5e7380ce230254bdf325f5c4f06826d765af355",
+  "seed_method": "random.seed + numpy.random.seed + torch.manual_seed + torch.cuda.manual_seed_all"
+}

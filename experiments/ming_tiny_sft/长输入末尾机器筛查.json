@@ -1,0 +1,23 @@
+[
+  {
+    "target": 0,
+    "seconds": 3.76,
+    "expected_ending": "请把蓝色的杯子放在门边",
+    "asr_last_16_seconds": "请把蓝色的杯子放在门边",
+    "matched_last_8": true
+  },
+  {
+    "target": 253.86,
+    "seconds": 480.0,
+    "expected_ending": "口。第3题。请问，参观时需要带什么？甲，学生证。乙，借书卡。丙，火车票",
+    "asr_last_16_seconds": "",
+    "matched_last_8": false
+  },
+  {
+    "target": 381.0,
+    "seconds": 480.0,
+    "expected_ending": "题。请问，师傅先要做什么？甲，清理阳台。乙，联系物业。丙，到仓库领零件",
+    "asr_last_16_seconds": "",
+    "matched_last_8": false
+  }
+]

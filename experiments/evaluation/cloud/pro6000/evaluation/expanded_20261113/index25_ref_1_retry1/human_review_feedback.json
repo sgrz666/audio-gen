@@ -1,0 +1,19 @@
+{
+  "reviewed_clip_count": 1,
+  "all_clips_reviewed": false,
+  "scope": "Targeted discrepancy review, not random sample; content and audio quality separate.",
+  "feedback": [
+    {
+      "case_id": "D047",
+      "seed": 43,
+      "model": "index",
+      "verdict": "correct",
+      "notes_original": "",
+      "audio_quality_issue_reported": false,
+      "audio_sha256": "cb0fe6d3c281646cbb24cbb4dc7dbd6a118d1589f15aef0578fd48879d6370e5",
+      "source_sha256": "d52db13709ed11859a4ab30effc31b8fe313f14bc048798c7cd011386966e320",
+      "reviewed_at": "2026-11-13T13:26:02.370Z",
+      "description": "用户认为内容读对；"
+    }
+  ]
+}

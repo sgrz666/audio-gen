@@ -1,0 +1,8 @@
+{
+  "torch": "Reuse installed CUDA torch 2.12.0+cu132 through isolated system-site-packages venv",
+  "deviation": "Official torch/torchaudio pins are 2.6.0; local torch 2.12.0+cu132 and torchaudio 2.11.1 imported and generated initial audio. Full compatibility and quality are not established.",
+  "dependencies": "Other declared runtime requirements retained",
+  "status": "full_frozen_batch_generated_quality_unverified",
+  "observed_generated": 36,
+  "updated_at": "2026-11-13T01:02:27.756001+08:00"
+}

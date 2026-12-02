@@ -1,0 +1,15 @@
+{
+  "stage": "all_36_transcribed_unverified",
+  "active_session_id": null,
+  "log": "evaluation/monday/asr_run.log",
+  "model_archive": "models/asr/sensevoice_download.json",
+  "runner": "scripts/transcribe_monday_audio.py",
+  "provider": "cpu",
+  "num_threads": 1,
+  "results_verified": true,
+  "initial_failure_log": "evaluation/monday/asr_initial_dependency_failure.log",
+  "updated_at": "2026-11-13T00:28:46.556345+08:00",
+  "transcribed_unverified_count": 36,
+  "next_action": "Human review of discrepancies, numeric readings and pronunciation",
+  "completion_log": "evaluation/monday/asr_completion_run.log"
+}

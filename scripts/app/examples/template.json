@@ -1,0 +1,15 @@
+{
+  "name": "两遍播放与固定提示示例",
+  "section_order": [
+    "演示"
+  ],
+  "sections": {
+    "演示": {
+      "question_repeats": 2,
+      "turn_gap_ms": 300,
+      "repeat_gap_ms": 2000,
+      "question_gap_ms": 3000,
+      "prompt_gap_ms": 1000
+    }
+  }
+}

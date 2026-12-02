@@ -1,0 +1,27 @@
+{
+  "segments": 32,
+  "roles": {
+    "A": 8,
+    "B": 8,
+    "C": 16
+  },
+  "segment_seconds": 403.04,
+  "inserted_pause_seconds": 40,
+  "asr_exact_after_number_normalization": 23,
+  "pending_review": [
+    "B_06_材料",
+    "C_07_设问选项",
+    "A_09_材料",
+    "C_09_设问选项",
+    "B_10_材料",
+    "C_11_设问选项",
+    "A_13_材料",
+    "C_13_设问选项",
+    "C_14_设问选项"
+  ],
+  "quality_status": "pending_human_review",
+  "gpu_status": "process_exited_memory_21MiB",
+  "device_note": "前11段包含1段GPU与10段CPU；剩余21段为本机GPU。混合设备组卷，不用于设备性能因果比较。",
+  "assembled_seconds": 443.04,
+  "sha256": "2b5afe2ae6a84801dfaef35c7f14fa4384bf8922c562670fb8c765fe0c713214"
+}

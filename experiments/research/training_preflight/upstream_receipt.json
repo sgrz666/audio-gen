@@ -1,0 +1,8 @@
+{
+  "repo": "OpenBMB/VoxCPM",
+  "commit": "300e4260b509066151d623dc9c0aa922cf82232b",
+  "files": {
+    "scripts/train_voxcpm_finetune.py": "e14751108d231afa2b2c59705e1aee2c677cdd816d9af1dd4023142bf82987a4",
+    "conf/voxcpm_v2/voxcpm_finetune_lora.yaml": "59bd1bd358c928524671de8f68017c7b1a3df0d48244c7b64fe5c13ab86c21a4"
+  }
+}

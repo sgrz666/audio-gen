@@ -1,0 +1,506 @@
+{
+  "checked_at": "2026-11-12T23:57:11.881822+08:00",
+  "queries": [
+    {
+      "q": "tts created:2026-11-11..2026-11-12 fork:false",
+      "total_count": 258,
+      "items": [
+        {
+          "name": "Zyphra/zyphra-textnorm",
+          "description": "Text normalization for TTS in nine languages: Rust ports of the NeMo r1.2.0 grammars, no FST runtime (Rust, Python, C)",
+          "created_at": "2026-11-11T00:01:25Z",
+          "url": "https://github.com/Zyphra/zyphra-textnorm"
+        },
+        {
+          "name": "syydaniel/kaikou",
+          "description": "开口 kaikou：让克隆的声音，一开口就说人话。A skill for AI coding assistants: natural-sounding voice-overs from open-source voice cloning, from recording to final mix.",
+          "created_at": "2026-11-11T14:06:38Z",
+          "url": "https://github.com/syydaniel/kaikou"
+        },
+        {
+          "name": "Cloud-Cmr/voicecanvas",
+          "description": "VoiceCanvas - desktop AI voice studio, first adapter for Xiaomi MiMo TTS",
+          "created_at": "2026-11-12T04:30:34Z",
+          "url": "https://github.com/Cloud-Cmr/voicecanvas"
+        },
+        {
+          "name": "duongbirken2510/Live-TrangNguyen",
+          "description": "Ai Là Trạng Nguyên: Game show đố vui TikTok LIVE tích hợp sẵn giọng đọc AI VieNeu-TTS",
+          "created_at": "2026-11-11T08:17:09Z",
+          "url": "https://github.com/duongbirken2510/Live-TrangNguyen"
+        },
+        {
+          "name": "ASLP-lab/VoiceJudge",
+          "description": "Reward models for TTS post-training, evaluating multiple dimensions of speech quality, including naturalness, expressiveness, and other perceptual attributes.",
+          "created_at": "2026-11-12T10:04:16Z",
+          "url": "https://github.com/ASLP-lab/VoiceJudge"
+        },
+        {
+          "name": "kuma2323414/voice-and-text",
+          "description": "文字转语音：打字即说话，声音直接进 QQ / 微信 / Discord / YY / KOOK / 游戏语音（Edge / RVC / Fish Audio 三引擎）",
+          "created_at": "2026-11-11T19:08:45Z",
+          "url": "https://github.com/kuma2323414/voice-and-text"
+        },
+        {
+          "name": "mahamsultana/polycast",
+          "description": "Write a script. Get a low-poly 3D podcast video. Three.js + headless Chrome, voices by Cartesia or free OS TTS. Also a Claude Code skill.",
+          "created_at": "2026-11-11T15:56:19Z",
+          "url": "https://github.com/mahamsultana/polycast"
+        },
+        {
+          "name": "kosuketut/sokutou",
+          "description": "Fast inference engines for Irodori-TTS, Qwen3-TTS and Fish Audio Drama 3",
+          "created_at": "2026-11-12T04:12:15Z",
+          "url": "https://github.com/kosuketut/sokutou"
+        },
+        {
+          "name": "RichTsai1688/tts-lora-learning",
+          "description": "繁體中文語音資料準備與 Qwen3-TTS LoRA 教學",
+          "created_at": "2026-11-11T06:48:08Z",
+          "url": "https://github.com/RichTsai1688/tts-lora-learning"
+        },
+        {
+          "name": "nightguarder/Mlx-Companion",
+          "description": "A simple lightweight (~5mb) Tauri app to act as a Clipboard, TTS, Sensitive Text Redactor and Chat module for Mac. ",
+          "created_at": "2026-11-12T14:00:44Z",
+          "url": "https://github.com/nightguarder/Mlx-Companion"
+        },
+        {
+          "name": "jialiliu224-blip/local-english-reader",
+          "description": "macOS selected English reader with local Qwen3-TTS voice and concise Chinese meanings; agent deployment guide included.",
+          "created_at": "2026-11-12T11:46:08Z",
+          "url": "https://github.com/jialiliu224-blip/local-english-reader"
+        },
+        {
+          "name": "vvsnmurthy3758/akasavani",
+          "description": "Akasavani (आकाशवाणी) - a friendly local text-to-speech web UI built on Coqui TTS, with a 0-3x speed slider.",
+          "created_at": "2026-11-12T08:35:28Z",
+          "url": "https://github.com/vvsnmurthy3758/akasavani"
+        },
+        {
+          "name": "hellonearthis/talktalk",
+          "description": "TTS reader,  select text or have the text in ya clipboard and press ctrl+shift+space to read it",
+          "created_at": "2026-11-12T15:23:05Z",
+          "url": "https://github.com/hellonearthis/talktalk"
+        },
+        {
+          "name": "chaowei08/dsh-live-speak",
+          "description": "Reads assistant replies aloud in DeepSeek Harness while they stream, sentence by sentence, with a sidebar player that follows the speech line by line.",
+          "created_at": "2026-11-11T09:55:37Z",
+          "url": "https://github.com/chaowei08/dsh-live-speak"
+        },
+        {
+          "name": "erenGokturk0/Booklate-1.1.0",
+          "description": "Booklate 1.1.0 — PDF okuyucu, bağlamsal kelime analizi ve cihaz üstü TTS ile dil öğrenme. Kotlin + Jetpack Compose, yerel öncelikli, açık kaynak (Apache 2.0).",
+          "created_at": "2026-11-11T22:45:41Z",
+          "url": "https://github.com/erenGokturk0/Booklate-1.1.0"
+        },
+        {
+          "name": "wang-junjian/voxcpm-studio",
+          "description": "VoxCPM2 本地 TTS 工作台：PyTorch / MLX 8bit / GGUF 三引擎统一 Web 服务，含流式与实测报告",
+          "created_at": "2026-11-11T08:26:49Z",
+          "url": "https://github.com/wang-junjian/voxcpm-studio"
+        },
+        {
+          "name": "DetectiveOwl/orbit-assistant-core",
+          "description": "Local-first personal AI assistant for Windows: Node.js backend, Claude Code routing with quality gate, Obsidian-based memory, voice (STT/TTS) and a minimal web UI.",
+          "created_at": "2026-11-11T22:26:34Z",
+          "url": "https://github.com/DetectiveOwl/orbit-assistant-core"
+        },
+        {
+          "name": "Nefertarigazer/WeChat-Voice-Bridge",
+          "description": "微信语音桥：电脑微信消息朗读与消息提醒工具，让指定联系人的新消息用你熟悉的声音（可克隆音色）自动读出来。聚合 19 种语音服务、统一接入云端与本地 TTS：Fish Audio、OpenAI、ElevenLabs、Azure、微软 Edge 朗读、GPT-SoVITS、Kokoro 等；语音 API 统一融合、音色复用。只读不注入、不代发，无障碍读屏适用。WeChat message read-aloud & voice reminder, multi-provider TTS aggregator, voice cloning.",
+          "created_at": "2026-11-12T03:06:51Z",
+          "url": "https://github.com/Nefertarigazer/WeChat-Voice-Bridge"
+        },
+        {
+          "name": "waseemnasir2k26/free-local-voice-clone",
+          "description": "Free local voice clone: clone your own voice on your own laptop. Offline voice cloning + text to speech with Higgs Audio v3 and audio.cpp. No subscription, no upload. Urdu support. A local ElevenLabs alternative for creator voiceover.",
+          "created_at": "2026-11-11T12:36:12Z",
+          "url": "https://github.com/waseemnasir2k26/free-local-voice-clone"
+        },
+        {
+          "name": "yoonjiho0421-art/tts",
+          "description": null,
+          "created_at": "2026-11-12T13:31:24Z",
+          "url": "https://github.com/yoonjiho0421-art/tts"
+        },
+        {
+          "name": "sasikumarnandigam/TTS",
+          "description": null,
+          "created_at": "2026-11-12T15:47:22Z",
+          "url": "https://github.com/sasikumarnandigam/TTS"
+        },
+        {
+          "name": "TiTc-9F/TTS",
+          "description": null,
+          "created_at": "2026-11-12T06:46:36Z",
+          "url": "https://github.com/TiTc-9F/TTS"
+        },
+        {
+          "name": "bananangs-maker/TTS",
+          "description": null,
+          "created_at": "2026-11-11T11:41:36Z",
+          "url": "https://github.com/bananangs-maker/TTS"
+        },
+        {
+          "name": "akashpt/tts",
+          "description": null,
+          "created_at": "2026-11-12T06:44:54Z",
+          "url": "https://github.com/akashpt/tts"
+        },
+        {
+          "name": "duktrung05/TTS",
+          "description": null,
+          "created_at": "2026-11-11T09:46:42Z",
+          "url": "https://github.com/duktrung05/TTS"
+        },
+        {
+          "name": "udaysonawane260-max/TTS",
+          "description": null,
+          "created_at": "2026-11-11T14:42:53Z",
+          "url": "https://github.com/udaysonawane260-max/TTS"
+        },
+        {
+          "name": "sultanovmukaka-cmd/TTS",
+          "description": null,
+          "created_at": "2026-11-12T11:56:41Z",
+          "url": "https://github.com/sultanovmukaka-cmd/TTS"
+        },
+        {
+          "name": "30f3n/ttst1w",
+          "description": null,
+          "created_at": "2026-11-11T11:03:08Z",
+          "url": "https://github.com/30f3n/ttst1w"
+        },
+        {
+          "name": "dacota213/telugu-doc-tts1",
+          "description": null,
+          "created_at": "2026-11-11T16:31:48Z",
+          "url": "https://github.com/dacota213/telugu-doc-tts1"
+        },
+        {
+          "name": "Alijuelon/image-to-voices-tts2",
+          "description": null,
+          "created_at": "2026-11-12T15:30:03Z",
+          "url": "https://github.com/Alijuelon/image-to-voices-tts2"
+        }
+      ]
+    },
+    {
+      "q": "text-to-speech created:2026-11-11..2026-11-12 fork:false",
+      "total_count": 220,
+      "items": [
+        {
+          "name": "opixdown/loudr",
+          "description": "Free, open-source, fully offline text to speech and voice typing for macOS and Windows. Select text and tap a key to hear it; hold a key and speak to type.",
+          "created_at": "2026-11-11T08:32:51Z",
+          "url": "https://github.com/opixdown/loudr"
+        },
+        {
+          "name": "TripleU613/3Yiddish",
+          "description": "Yiddish speech to text on your own computer. Free, private, works offline. One-line install for Linux, macOS and Windows.",
+          "created_at": "2026-11-11T22:40:54Z",
+          "url": "https://github.com/TripleU613/3Yiddish"
+        },
+        {
+          "name": "Abhinav-murugan1/Aria",
+          "description": "Aria: Claude Code skills that make finished videos with expressive voices from code. Emotion-tagged narration, word-timed captions, GPU-rendered 2D/3D scenes, music in code, export checks, slash commands.",
+          "created_at": "2026-11-11T14:04:55Z",
+          "url": "https://github.com/Abhinav-murugan1/Aria"
+        },
+        {
+          "name": "syydaniel/kaikou",
+          "description": "开口 kaikou：让克隆的声音，一开口就说人话。A skill for AI coding assistants: natural-sounding voice-overs from open-source voice cloning, from recording to final mix.",
+          "created_at": "2026-11-11T14:06:38Z",
+          "url": "https://github.com/syydaniel/kaikou"
+        },
+        {
+          "name": "n-yokomachi/m5-stopwatch-avatar",
+          "description": "Voice chat avatar for the M5Stack StopWatch: animated eyes, push-to-talk, a Mac relay running speech-to-text and a Claude Code session, Wi-Fi or BLE.",
+          "created_at": "2026-11-11T05:16:35Z",
+          "url": "https://github.com/n-yokomachi/m5-stopwatch-avatar"
+        },
+        {
+          "name": "NK12131/Pedagogy-A-Gamified-OCR-Powered-Platform-for-Low-Cost-Online-Student-Assessment",
+          "description": "A PHP web platform that gamifies classroom assessment with quizzes, points and leaderboards. Teachers build tests by scanning questions via OCR or dictating them with speech-to-text, and scoring is automated. Role-based access and OTP email verification keep it secure",
+          "created_at": "2026-11-11T01:58:15Z",
+          "url": "https://github.com/NK12131/Pedagogy-A-Gamified-OCR-Powered-Platform-for-Low-Cost-Online-Student-Assessment"
+        },
+        {
+          "name": "kuma2323414/voice-and-text",
+          "description": "文字转语音：打字即说话，声音直接进 QQ / 微信 / Discord / YY / KOOK / 游戏语音（Edge / RVC / Fish Audio 三引擎）",
+          "created_at": "2026-11-11T19:08:45Z",
+          "url": "https://github.com/kuma2323414/voice-and-text"
+        },
+        {
+          "name": "mbuitragocUNAL/videolectura-studio-unal",
+          "description": "Estudio para grabar las video-lecturas de Modelos Estocásticos (Universidad Nacional de Colombia) cumpliendo los lineamientos: texto sincronizado con la voz, figuras, voces sintéticas y entrega en 1080p. Hecho por estudiantes.",
+          "created_at": "2026-11-11T04:26:44Z",
+          "url": "https://github.com/mbuitragocUNAL/videolectura-studio-unal"
+        },
+        {
+          "name": "mahamsultana/polycast",
+          "description": "Write a script. Get a low-poly 3D podcast video. Three.js + headless Chrome, voices by Cartesia or free OS TTS. Also a Claude Code skill.",
+          "created_at": "2026-11-11T15:56:19Z",
+          "url": "https://github.com/mahamsultana/polycast"
+        },
+        {
+          "name": "Indrico/voicevox-speak-selection",
+          "description": "Chrome extension for Japanese text-to-speech using VOICEVOX",
+          "created_at": "2026-11-11T04:13:55Z",
+          "url": "https://github.com/Indrico/voicevox-speak-selection"
+        },
+        {
+          "name": "sour6x/OCR-Assistive-Glasses",
+          "description": "A wearable ESP32-CAM prototype that uses OCR, translation, and text-to-speech to make printed text more accessible.",
+          "created_at": "2026-11-11T11:02:08Z",
+          "url": "https://github.com/sour6x/OCR-Assistive-Glasses"
+        },
+        {
+          "name": "AkshatRauthan/Scott",
+          "description": "Offline Speech-To-Text tool for Ubuntu Wayland machines build for ultra low memory usage ",
+          "created_at": "2026-11-12T13:29:06Z",
+          "url": "https://github.com/AkshatRauthan/Scott"
+        },
+        {
+          "name": "vvsnmurthy3758/akasavani",
+          "description": "Akasavani (आकाशवाणी) - a friendly local text-to-speech web UI built on Coqui TTS, with a 0-3x speed slider.",
+          "created_at": "2026-11-12T08:35:28Z",
+          "url": "https://github.com/vvsnmurthy3758/akasavani"
+        },
+        {
+          "name": "cocktailpeanut/zonos3-mini",
+          "description": "One-click Pinokio launcher for Zyphra ZONOS3-Mini: local speech generation, voice cloning, and Voice Studio.",
+          "created_at": "2026-11-12T02:29:34Z",
+          "url": "https://github.com/cocktailpeanut/zonos3-mini"
+        },
+        {
+          "name": "waseemnasir2k26/free-local-voice-clone",
+          "description": "Free local voice clone: clone your own voice on your own laptop. Offline voice cloning + text to speech with Higgs Audio v3 and audio.cpp. No subscription, no upload. Urdu support. A local ElevenLabs alternative for creator voiceover.",
+          "created_at": "2026-11-11T12:36:12Z",
+          "url": "https://github.com/waseemnasir2k26/free-local-voice-clone"
+        },
+        {
+          "name": "nipunjtripathi07-tech/My-Ai_Omnexus",
+          "description": "A Python-based AI voice assistant that combines Hugging Face's FLAN-T5 language model, Wikipedia, and DuckDuckGo search to retrieve information, summarize results, and deliver spoken responses using text-to-speech. Omnexus is designed to make information searching faster and more interactive through AI-powered natural language processing.",
+          "created_at": "2026-11-11T09:28:28Z",
+          "url": "https://github.com/nipunjtripathi07-tech/My-Ai_Omnexus"
+        },
+        {
+          "name": "RickQuintero/claude-code-companion",
+          "description": "Fan-made read-aloud voice and pixel avatar for Claude Code (Windows)",
+          "created_at": "2026-11-12T05:10:53Z",
+          "url": "https://github.com/RickQuintero/claude-code-companion"
+        },
+        {
+          "name": "ehak-math/vokhira-studio-releases",
+          "description": "Official releases of Vokhira Studio — an AI-powered Windows desktop app for Chinese-to-Khmer subtitle translation, multi-voice Khmer dubbing, and video editing. Give Every Story a Voice.",
+          "created_at": "2026-11-11T13:11:00Z",
+          "url": "https://github.com/ehak-math/vokhira-studio-releases"
+        },
+        {
+          "name": "lidgen360/dsh-openrouter-explorer-free",
+          "description": "Генерируй контент, не выходя из харнесса: каталог OpenRouter, рейтинги, «Едем на халяву» и генерация картинок/видео/озвучки для DeepSeek Harness. Требует Web-профиль DSH (webServer).",
+          "created_at": "2026-11-11T06:58:26Z",
+          "url": "https://github.com/lidgen360/dsh-openrouter-explorer-free"
+        },
+        {
+          "name": "07ishaan/voice-language-tutor",
+          "description": "Talk to a language tutor with any voice you design. Free Groq AI for replies, local Voicebox for speech, and your microphone for talking. Works with any language.",
+          "created_at": "2026-11-12T08:32:37Z",
+          "url": "https://github.com/07ishaan/voice-language-tutor"
+        },
+        {
+          "name": "gabriel-colares/vozativa",
+          "description": "Sua voz em um toque: app Android de comunicação por cartões com síntese de voz em português. Projeto educacional em React Native e Expo para a SEMINFO 2026.",
+          "created_at": "2026-11-12T15:02:59Z",
+          "url": "https://github.com/gabriel-colares/vozativa"
+        },
+        {
+          "name": "erenGokturk0/Booklate-1.1.0",
+          "description": "Booklate 1.1.0 — PDF okuyucu, bağlamsal kelime analizi ve cihaz üstü TTS ile dil öğrenme. Kotlin + Jetpack Compose, yerel öncelikli, açık kaynak (Apache 2.0).",
+          "created_at": "2026-11-11T22:45:41Z",
+          "url": "https://github.com/erenGokturk0/Booklate-1.1.0"
+        },
+        {
+          "name": "ShadowKingYT444/unglazed",
+          "description": "Turn an ML paper into a narrated, animated explainer that derives every step, and refuses to build if it skips one or teaches it badly.",
+          "created_at": "2026-11-11T20:49:42Z",
+          "url": "https://github.com/ShadowKingYT444/unglazed"
+        },
+        {
+          "name": "ihssmaheel-dev/story-film-studio-public",
+          "description": "AI story-to-video studio for creating narrated films from cinematic still images, with character references, voices, captions and a progress dashboard.",
+          "created_at": "2026-11-12T06:07:47Z",
+          "url": "https://github.com/ihssmaheel-dev/story-film-studio-public"
+        },
+        {
+          "name": "wiroai/Wiro-ComfyUI",
+          "description": "Wiro AI nodes for ComfyUI: run 1,000+ image, video, audio and LLM models from your graphs, with native IMAGE, VIDEO and AUDIO outputs.",
+          "created_at": "2026-11-11T07:53:35Z",
+          "url": "https://github.com/wiroai/Wiro-ComfyUI"
+        },
+        {
+          "name": "Nefertarigazer/WeChat-Voice-Bridge",
+          "description": "微信语音桥：电脑微信消息朗读与消息提醒工具，让指定联系人的新消息用你熟悉的声音（可克隆音色）自动读出来。聚合 19 种语音服务、统一接入云端与本地 TTS：Fish Audio、OpenAI、ElevenLabs、Azure、微软 Edge 朗读、GPT-SoVITS、Kokoro 等；语音 API 统一融合、音色复用。只读不注入、不代发，无障碍读屏适用。WeChat message read-aloud & voice reminder, multi-provider TTS aggregator, voice cloning.",
+          "created_at": "2026-11-12T03:06:51Z",
+          "url": "https://github.com/Nefertarigazer/WeChat-Voice-Bridge"
+        },
+        {
+          "name": "PALAKJAIN26/SpeechToTextAccessibility",
+          "description": "A speech-to-text accessibility application built with React Native and Expo.",
+          "created_at": "2026-11-11T17:31:17Z",
+          "url": "https://github.com/PALAKJAIN26/SpeechToTextAccessibility"
+        },
+        {
+          "name": "lakshmikv21006-design/speech_to_text",
+          "description": null,
+          "created_at": "2026-11-12T05:55:33Z",
+          "url": "https://github.com/lakshmikv21006-design/speech_to_text"
+        },
+        {
+          "name": "nikidaf-tech/text-to-speech",
+          "description": null,
+          "created_at": "2026-11-11T11:15:51Z",
+          "url": "https://github.com/nikidaf-tech/text-to-speech"
+        },
+        {
+          "name": "af6414449-hub/Text-to-Speech",
+          "description": "Chrome extension that reads text aloud — hover with Ctrl to highlight, Ctrl+Click to speak.",
+          "created_at": "2026-11-12T11:44:09Z",
+          "url": "https://github.com/af6414449-hub/Text-to-Speech"
+        }
+      ]
+    }
+  ],
+  "commits": {
+    "Zyphra/ZONOS3-Mini": [
+      {
+        "sha": "3a294675a06dd496242e8dbdf2232116a874f67a",
+        "date": "2026-11-12T07:14:44Z",
+        "message": "ggml CI: the Windows fake ffmpeg expects audio_decode_file's -t argument\n\nWith the Windows build passing (3e4e678), the job reached its ffmpeg\nprocess-launch test for the first time: \"fake-ffmpeg: expected 12 arguments,\ngot 14\". audio_decode_file has passed -t <max_seconds> (default 60) since the\nmonorepo import; tests/fake-ffmpeg.cpp's expected command line now has it.\nlinux-cpu, linux-vulkan, linux-app and macos-metal pass on 3e4e678.",
+        "url": "https://github.com/Zyphra/ZONOS3-Mini/commit/3a294675a06dd496242e8dbdf2232116a874f67a"
+      },
+      {
+        "sha": "3e4e678e354c0040eba50d6f293cc0edcf57f5a4",
+        "date": "2026-11-12T07:02:17Z",
+        "message": "ggml CI: prefix-stream builds with MSVC; health waits cover the macOS warmup\n\nWhat 43bac93 uncovered on the next run (linux-cpu, linux-vulkan and\nlinux-app now pass):\n\n- windows-vulkan: tests/prefix-stream.cpp named its codebook count NCB, a\n  typedef of <windows.h> (nb30.h, reached through httplib.h): C2377. It is\n  N_CB now. A MinGW-w64 -fsyntax-only pass over every src/ and tests/ file\n  against the Windows headers finds nothing else.\n- macos-metal: readme-commands.sh gave the server 20 s to answer /v2/health.\n  On the 3-vCPU macos-15 runner its warmup (backbone ladder, plus the ZAC\n  warmup of 2 decoders x 4 lanes since e7077ca loads zac.gguf too) took\n  longer; the log shows each lane's warmup decode at ~10 s. Both health\n  waits (readme-commands.sh, launcher-smoke.sh) allow 120 s; a crashed\n  server still fails at once through the kill -0 check.",
+        "url": "https://github.com/Zyphra/ZONOS3-Mini/commit/3e4e678e354c0040eba50d6f293cc0edcf57f5a4"
+      },
+      {
+        "sha": "43bac93046ac9e310f8883f6871839399ff89090",
+        "date": "2026-11-12T06:20:10Z",
+        "message": "ggml CI: green on every job (MSVC member name, portable x86 builds, CPU smoke)\n\nEvery ggml job on main had failed since the monorepo import, so pull requests\n(#2) inherited red checks they did not cause:\n\n- windows-vulkan: zonos3_align_probe::head has a member named head, which\n  MSVC rejects (C2461). The nested type is now probe_head.\n- linux-cpu, linux-vulkan: Configure used ggml's default -march=native, so the\n  ccache and build-tree caches carried code for whichever runner filled them;\n  on runners without its extensions the smoke and README tests died of\n  SIGILL (exit 132, \"q8 backbone loading\"). The release archives had the same\n  problem on users' machines. Every Configure passes -DGGML_NATIVE=OFF\n  (AVX2), and the build-tree cache keys get -v2- because a restored\n  CMakeCache.txt keeps its cached GGML_NATIVE/GGML_AVX* options.\n- macos-metal: the dummy-model smoke run used the Apple Silicon default,\n  Metal, which aborts on the runner (exit 134); it now passes --cpu like\n  tests/readme-commands.sh and the step's own comment.\n\nThe smoke runs capture the exit code with `|| rc=$?`: under bash -e the old\n`out=$(...); rc=$?` exited before printing the failure.",
+        "url": "https://github.com/Zyphra/ZONOS3-Mini/commit/43bac93046ac9e310f8883f6871839399ff89090"
+      },
+      {
+        "sha": "4c66ceac5a5004dafd852f42674a6c38f657c7cd",
+        "date": "2026-11-12T00:15:00Z",
+        "message": "GGUF backbones are backbone-*.gguf: the Hub card showed the speaker encoder\n\nThe Zyphra/ZONOS3-Mini card read \"GGUF · 11.3M params · mect_spk\": the Hub\nindexes one GGUF per repo (the shallowest path, then case-insensitive name\norder), and in gguf/ spk-encoder.gguf sorted before zonos3-ptq.gguf. The Hub\nrepo renamed the backbones to gguf/backbone-ptq.gguf and\ngguf/backbone-ptq-edit.gguf (commit 7146a68, same LFS blobs); the card now\nreads 0.9B params, zonos3.\n\nEvery zonos3-<quant>.gguf name follows (backbone-ptq, -ptq-edit, -qat, -f16,\n-q8_0, ...): the launchers (start-zonos3.sh/.ps1 look for\nbackbone-<quant>.gguf), ggml missing-model hints and the app's placeholder, the\nMLX serve.sh default, the web export/check/golden scripts, the web worker's\n/v1/models root (and the committed studio/dist worker, that literal only), the\nparity tests' defaults and every doc. docs/release_checkpoints.md records the\nnaming rule; servers/ggml/README.md tells holders of older downloads to rename\nthem.\n\nChecked: launcher-smoke.sh and readme-commands.sh pass; the launcher serves\nthe real release backbone as models/backbone-ptq.gguf (/v1/models root\nbackbone-ptq.gguf, /v2/generate -> WAV).",
+        "url": "https://github.com/Zyphra/ZONOS3-Mini/commit/4c66ceac5a5004dafd852f42674a6c38f657c7cd"
+      },
+      {
+        "sha": "f7d432f0025dc5177eb1c8d0d3e58bb2fbf9452a",
+        "date": "2026-11-11T23:26:14Z",
+        "message": "LACI: text done needs the reading at EOS; boost the stop token after it\n\nTwo changes to where a LACI take ends, in the Python, C++ and TS sessions and\nevery sampler (sgl, mlx, ggml, web, reference):\n\n- The text counts as done only once the reading has reached the last text\n  token, not just once the last bin got its pace-prior share. With two bins\n  that share could fill a second before the end was spoken, and the 1 s tail\n  then clipped the last word of slow sentences.\n- Six rows after the text is done (LaciConfig.stop_boost_delay), the sampler\n  adds 3 (stop_boost) to the stop token's logit in every codebook before the\n  sampling filters (LaciSession.stop_boost). Takes that run on past the text\n  with a few extra words, mostly with speaker embeddings whose stop\n  probability there is ~0.02 instead of ~1, now end at their next likely stop.\n\nParity: a slow_two_bins replay trace; the replay drivers record the first\nboosted step (boost_step) and the expected fixtures add it.\n\nLive A/B on the local MLX server, 1800 LACI takes per rule (30 voices,\nembedding + reference, 10 texts, 3 seeds), Qwen3-ASR: exact takes 1472 ->\n1518 (48 better, 3 worse); embedding takes with extra words 177 -> 141;\nreference-clip sentences with a clipped or garbled end 9 -> 4.",
+        "url": "https://github.com/Zyphra/ZONOS3-Mini/commit/f7d432f0025dc5177eb1c8d0d3e58bb2fbf9452a"
+      },
+      {
+        "sha": "f9863b31d0af6f4390bba183a0c9231601b70d61",
+        "date": "2026-11-11T07:16:51Z",
+        "message": "Space: a LACI take's GPU-time estimate is a plain take's again",
+        "url": "https://github.com/Zyphra/ZONOS3-Mini/commit/f9863b31d0af6f4390bba183a0c9231601b70d61"
+      },
+      {
+        "sha": "31d09b9bd45e4c0e332b40b8f96a44097bd980e4",
+        "date": "2026-11-11T07:10:04Z",
+        "message": "Space: LACI on the alignment heads, streamed or whole\n\nThe Space loaded no LACI heads, so /v2/capabilities.laci_languages was empty\nand the studio and lite page hid their LACI select. deploy.py now ships\nassets/laci_heads/ as laci_heads/, and app.py loads them for every language\n(discover_laci_heads, as LACI_ALL=1 does), which also lets painted spans\nfollow the reading. A LACI take's GPU-time estimate doubles like a guided one.\n\nThe reference synth decoded every LACI take whole at the end. It now follows\nthe request's resolved decode like the servers: a progressive request streams\nthe rows its LaciSession commits through the prefix decoder, a whole one\ndecodes once when final.",
+        "url": "https://github.com/Zyphra/ZONOS3-Mini/commit/31d09b9bd45e4c0e332b40b8f96a44097bd980e4"
+      },
+      {
+        "sha": "87d1bacf5be9d45b1766b14bff0ce5cea5941428",
+        "date": "2026-11-11T06:37:29Z",
+        "message": "Text normalizer: the Python servers install zyphra-textnorm from PyPI\n\nOnly the ggml server builds the third_party/zyphra-textnorm submodule (its C\nlibrary, with cargo). The uv workspace, the MLX and sgl servers and the Space\ninstall the zyphra-textnorm==0.1.0 wheel from PyPI (abi3 wheels for Linux,\nmacOS and Windows), so uv sync needs neither cargo nor the submodule.\n\n- model/pyproject.toml pins zyphra-textnorm==0.1.0; the root pyproject drops\n  its path source; uv.lock takes the registry entry.\n- The submodule moves to the v0.1.0 tag (342e8f9; only the repo's docs and CI\n  changed since 2c47f74), the release the PyPI wheel was built from.\n- servers/space: requirements.txt installs the PyPI wheel; deploy.py no longer\n  builds one in Docker.\n- README, NOTICE, docs/structures.md and the MLX README: Rust and the\n  submodule are prerequisites of the ggml server only.",
+        "url": "https://github.com/Zyphra/ZONOS3-Mini/commit/87d1bacf5be9d45b1766b14bff0ce5cea5941428"
+      },
+      {
+        "sha": "1a487241568d3be5725d77b79d0d838fb3e7d4bf",
+        "date": "2026-11-11T01:41:50Z",
+        "message": "LACI: the decode picks the commit rule; Studio and lite LACI select\n\nA progressive (prefix) decode streams LACI rows once no rollback can change\nthem, as before. A whole decode (stream: false, stream_decode whole, offline\ngenerate, plugin takes) now holds every row until the result is final\n(LaciSession.hold), so no rollback is ever clamped. Same rule in the Python,\nC++ and TS sessions; every server and the reference derive it from the\nresolved decode; new stall_held parity trace.\n\nStudio: per-project LACI setting (Off / On, streamed / On, whole take) in\nProject settings when the server has alignment heads; it wins over tag\nguidance, marks takes \"LACI changed\", shows on the Direct rail and in the MCP\nstatus. Lite: the same select under Advanced.",
+        "url": "https://github.com/Zyphra/ZONOS3-Mini/commit/1a487241568d3be5725d77b79d0d838fb3e7d4bf"
+      },
+      {
+        "sha": "fd889f007da77af87e9a891350bcb1281f492530",
+        "date": "2026-11-11T00:59:39Z",
+        "message": "Studio: a library voice speaks its own language\n\nA default voice whose label names a server language (Liesel de F 1: de, Gaspard fr M 1: fr_fr,\nMeilin zh energetic F 1: cmn; the registry's spoken[].tts, lib/voices.ts voiceServerLanguage)\nrenders in that language. Every other voice (uploads, designed voices, the three top-level voices,\nHindi / Telugu ones) renders in the project's, and English voices keep a UK English project.\n\n- Direct: each line renders in its voice's language (lineLanguage); the line's voice tooltip names\n  it, and a take reads stale when its voice's language changes.\n- Cast: the preview, its A/B twin and the variations use the bench voice's language.\n- Edit: a Direct take opens in its request's language and a library voice's clip in its voice\n  language, unless the clip already has a chosen one.\n- Lite: picking a voice sets the Language select to its language; a manual pick holds until the\n  next voice.\n- MCP: zonos_speak, the zonos_design_voice preview and zonos_edit_speech (on a take) do the same.\n\ndist/ rebuilt. lib/voices.test.ts covers the precedence: own language, the project's variant of\nthe same language, and the project's for unnamed, user and unspoken-language voices.",
+        "url": "https://github.com/Zyphra/ZONOS3-Mini/commit/fd889f007da77af87e9a891350bcb1281f492530"
+      }
+    ],
+    "ASLP-lab/M5-TTS": [
+      {
+        "sha": "4e7cc91545ad5ecd368d7726129cefb41fc6e1d7",
+        "date": "2026-11-12T14:01:59Z",
+        "message": "Extend text normalization to Japanese Korean German and French",
+        "url": "https://github.com/ASLP-lab/M5-TTS/commit/4e7cc91545ad5ecd368d7726129cefb41fc6e1d7"
+      },
+      {
+        "sha": "ab62390ea4b0e0578d78ca107dfb1944d28da5fa",
+        "date": "2026-11-11T16:29:17Z",
+        "message": "Add automatic target text normalization for inference",
+        "url": "https://github.com/ASLP-lab/M5-TTS/commit/ab62390ea4b0e0578d78ca107dfb1944d28da5fa"
+      },
+      {
+        "sha": "3021d7fa46530fc6c18ce28eb4fbbd6894e6e21a",
+        "date": "2026-11-11T14:17:18Z",
+        "message": "Center contributor logos in both READMEs",
+        "url": "https://github.com/ASLP-lab/M5-TTS/commit/3021d7fa46530fc6c18ce28eb4fbbd6894e6e21a"
+      },
+      {
+        "sha": "e17dd05cb8b423a6f8df3ea16030e74f7bf364ee",
+        "date": "2026-11-11T14:10:27Z",
+        "message": "Add WeChat contact QR alongside discussion group",
+        "url": "https://github.com/ASLP-lab/M5-TTS/commit/e17dd05cb8b423a6f8df3ea16030e74f7bf364ee"
+      },
+      {
+        "sha": "c1385c3bf225a880933edf801b617e273a5c93de",
+        "date": "2026-11-11T14:02:39Z",
+        "message": "Update contributor logos and add WeChat contact QR code",
+        "url": "https://github.com/ASLP-lab/M5-TTS/commit/c1385c3bf225a880933edf801b617e273a5c93de"
+      },
+      {
+        "sha": "ae2544b77702e390b532da0b50c7d5fa6ae1af0f",
+        "date": "2026-11-11T13:21:22Z",
+        "message": "Update README_zh.md",
+        "url": "https://github.com/ASLP-lab/M5-TTS/commit/ae2544b77702e390b532da0b50c7d5fa6ae1af0f"
+      },
+      {
+        "sha": "61b7686d7e80e999c5cc3569727f11b4bbea1cbf",
+        "date": "2026-11-11T13:20:15Z",
+        "message": "Update README.md",
+        "url": "https://github.com/ASLP-lab/M5-TTS/commit/61b7686d7e80e999c5cc3569727f11b4bbea1cbf"
+      },
+      {
+        "sha": "add4395dd5866ba2757acc0076e2c723a72a29dd",
+        "date": "2026-11-11T12:04:59Z",
+        "message": "Update README_zh.md with M5-TTS overview and link\n\nAdded a link to the model repository and provided an overview of the M5-TTS system, including its features and performance metrics.",
+        "url": "https://github.com/ASLP-lab/M5-TTS/commit/add4395dd5866ba2757acc0076e2c723a72a29dd"
+      },
+      {
+        "sha": "b3eea8e49e939e0d44ef964c24341424a13d2104",
+        "date": "2026-11-11T12:04:25Z",
+        "message": "Update README.md",
+        "url": "https://github.com/ASLP-lab/M5-TTS/commit/b3eea8e49e939e0d44ef964c24341424a13d2104"
+      },
+      {
+        "sha": "f320aa227a72ace815424968c5c118fa80e0c12d",
+        "date": "2026-11-11T12:01:07Z",
+        "message": "Update README.md",
+        "url": "https://github.com/ASLP-lab/M5-TTS/commit/f320aa227a72ace815424968c5c118fa80e0c12d"
+      }
+    ],
+    "index-tts/index-tts": [],
+    "fishaudio/fish-speech": [],
+    "OpenMOSS/MOSS-TTS": []
+  }
+}

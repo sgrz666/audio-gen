@@ -1,0 +1,24 @@
+{
+  "questions": 16,
+  "original_directly_usable": 12,
+  "original_needs_revision": 4,
+  "corrected_directly_usable": 11,
+  "corrected_needs_revision": 5,
+  "confirmed_content_issue_questions": [
+    9,
+    12,
+    13,
+    14
+  ],
+  "noise_revision_feedback_question": 7,
+  "noise_timestamp_seconds": 207,
+  "noise_timestamp_mapped_question": 8,
+  "noise_timestamp_mapped_segment": "B_08_材料",
+  "timestamp_discrepancy_unresolved": true,
+  "mild_noise_accepted_question": 1,
+  "all_16_natural": true,
+  "all_16_roles_clear": true,
+  "all_16_volume_transitions_smooth": true,
+  "acceptance": "三音色与衔接获人工认可；整卷尚未通过，需局部修复和复听",
+  "scope": "单名听审者对本轮16题的评价，不能外推全部六等级或长期稳定性"
+}

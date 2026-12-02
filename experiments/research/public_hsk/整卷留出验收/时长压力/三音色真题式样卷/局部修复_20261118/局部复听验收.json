@@ -1,0 +1,47 @@
+[
+  {
+    "case": "A_09_材料",
+    "selected": "A_09_材料_s17",
+    "machine_exact": true,
+    "selection_rule": "先用原种子顺序筛选；若均不匹配则取CFG1首个匹配候选，待听审",
+    "human_status": "需修改",
+    "human_note": "没有关于题号十字的内容。",
+    "audio_sha256": "39cf721ead35ae01b4b3ae96fa200118cf6f112c887457cfd8650251751d775e"
+  },
+  {
+    "case": "B_08_材料",
+    "selected": "B_08_材料_s29",
+    "machine_exact": true,
+    "selection_rule": "先用原种子顺序筛选；若均不匹配则取CFG1首个匹配候选，待听审",
+    "human_status": "需修改",
+    "human_note": "有所好转，还有一点。",
+    "audio_sha256": "8db644c32429045ecaba1a2a12dc01e812fa4177e44c2cf3aac341f4c060a83f"
+  },
+  {
+    "case": "C_12_设问选项",
+    "selected": "C_12_设问选项_s29",
+    "machine_exact": true,
+    "selection_rule": "先用原种子顺序筛选；若均不匹配则取CFG1首个匹配候选，待听审",
+    "human_status": "可直接使用",
+    "human_note": "",
+    "audio_sha256": "4e018a787f625225715bd931659bccb7a9657d6e91ee5670e98b355dfa1d4576"
+  },
+  {
+    "case": "C_13_设问选项",
+    "selected": "C_13_设问选项_s17",
+    "machine_exact": true,
+    "selection_rule": "先用原种子顺序筛选；若均不匹配则取CFG1首个匹配候选，待听审",
+    "human_status": "可直接使用",
+    "human_note": "",
+    "audio_sha256": "c7372b926b257b3780f551dad16cd278d9c6435c6a5e69012cb19505d637bae3"
+  },
+  {
+    "case": "C_14_设问选项",
+    "selected": "共因诊断/C_14_设问选项_adapt_cfg1_s17",
+    "machine_exact": true,
+    "selection_rule": "先用原种子顺序筛选；若均不匹配则取CFG1首个匹配候选，待听审",
+    "human_status": "可直接使用",
+    "human_note": "",
+    "audio_sha256": "77e428a43bc7e64cb03923521c186f8daec2fe753728738461b008f83a09201b"
+  }
+]

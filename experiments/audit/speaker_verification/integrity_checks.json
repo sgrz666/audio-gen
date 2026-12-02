@@ -1,0 +1,9 @@
+{
+  "manifest_rows": 7046,
+  "output_rows": 7046,
+  "unique_ids": 7046,
+  "input_output_ids_match": true,
+  "counts_reconcile": true,
+  "training_ready_unchanged_false": true,
+  "identity_accuracy_measured": false
+}

@@ -1,0 +1,12 @@
+{
+  "name": "步_s29",
+  "text": "第一次上课步要求自带相机，老师先讲光线和构图。",
+  "role": "A",
+  "seed": 29,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 7.28,
+  "sha256": "a9ca5279e5cea68bd01c36c425d6ef2e875e314357a941a25f61323776c038c7",
+  "status": "generated"
+}

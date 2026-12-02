@@ -1,0 +1,12 @@
+{
+  "name": "不强求_s29",
+  "text": "第一次上课不强求自带相机，老师先讲光线和构图。",
+  "role": "A",
+  "seed": 29,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 6.88,
+  "sha256": "f90721e69139aee1f582472d1583dd3de5bd1fdb77e1aca1ae31d15cfaa0cb82",
+  "status": "generated"
+}

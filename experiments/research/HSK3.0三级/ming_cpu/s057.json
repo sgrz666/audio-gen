@@ -1,0 +1,1 @@
+{"role": "A", "text": "太小了咱们这次请了不少客人", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 586, "used": 54}, "budget_reached": false, "sha256": "61192c486faf347b2b86caab0c13a9281cc6a22674572aa57973d73ed37ce2b0"}

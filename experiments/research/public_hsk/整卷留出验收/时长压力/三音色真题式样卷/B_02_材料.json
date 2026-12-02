@@ -1,0 +1,12 @@
+{
+  "device": "cpu",
+  "name": "B_02_材料",
+  "text": "车站问路。东门正在修路，从南门出来，过了邮局再往前走，在第二个路口右转。书店的招牌是蓝色的，门口放着两盆花。",
+  "role": "B",
+  "seed": 17,
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 14.08,
+  "sha256": "77873a08dcdf7b38b9e3f909bb6b3eac20de3f9bf1f628dafb74c7f7a927a39f",
+  "status": "generated"
+}

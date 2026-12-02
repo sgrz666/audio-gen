@@ -1,0 +1,12 @@
+{
+  "device": "cpu",
+  "name": "A_13_材料",
+  "text": "借阅延期。小周借的书明天到期。他正在外地参加培训，管理员告诉他可以在网上申请延期，等回到学校再把书送还。",
+  "role": "A",
+  "seed": 17,
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 14.88,
+  "sha256": "e0c31c50de7331620fe1802cf588df06cbaaa70ac1f958a58b2d02d794101f1f",
+  "status": "generated"
+}

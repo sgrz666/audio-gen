@@ -1,0 +1,37 @@
+[
+  {
+    "case": "A_09_材料",
+    "selected": "A_09_材料_s17",
+    "machine_exact": true,
+    "selection_rule": "先用原种子顺序筛选；若均不匹配则取CFG1首个匹配候选，待听审",
+    "human_status": "pending"
+  },
+  {
+    "case": "B_08_材料",
+    "selected": "B_08_材料_s29",
+    "machine_exact": true,
+    "selection_rule": "先用原种子顺序筛选；若均不匹配则取CFG1首个匹配候选，待听审",
+    "human_status": "pending"
+  },
+  {
+    "case": "C_12_设问选项",
+    "selected": "C_12_设问选项_s29",
+    "machine_exact": true,
+    "selection_rule": "先用原种子顺序筛选；若均不匹配则取CFG1首个匹配候选，待听审",
+    "human_status": "pending"
+  },
+  {
+    "case": "C_13_设问选项",
+    "selected": "C_13_设问选项_s17",
+    "machine_exact": true,
+    "selection_rule": "先用原种子顺序筛选；若均不匹配则取CFG1首个匹配候选，待听审",
+    "human_status": "pending"
+  },
+  {
+    "case": "C_14_设问选项",
+    "selected": "共因诊断/C_14_设问选项_adapt_cfg1_s17",
+    "machine_exact": true,
+    "selection_rule": "先用原种子顺序筛选；若均不匹配则取CFG1首个匹配候选，待听审",
+    "human_status": "pending"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "L4Q2_2_B_s17",
+  "text": "可以先填表，面试那天再带照片过来。",
+  "role": "B",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 4.8,
+  "sha256": "4cadf578e93f71cb3996f12f4a65c0a1509172a1aba75110e79a94a5d8e71307",
+  "status": "generated"
+}

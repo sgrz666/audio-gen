@@ -1,0 +1,13 @@
+{
+  "role": "B",
+  "text": "我坐高铁上周刚买好车票",
+  "seed": 17,
+  "reference": "HSK5-3_Q13_U02",
+  "cache_limit": 768,
+  "steps": {
+    "available": 590,
+    "used": 44
+  },
+  "budget_reached": false,
+  "sha256": "28376a1f4a10b637c52a00b46e510453dcd426e494e5ef76eb04fc3d24af2ca9"
+}

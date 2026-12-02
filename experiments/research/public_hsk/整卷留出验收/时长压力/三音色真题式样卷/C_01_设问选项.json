@@ -1,0 +1,11 @@
+{
+  "name": "C_01_设问选项",
+  "text": "第1题。请问，活动哪天举行？甲，周三下午。乙，周五上午。丙，周六晚上。",
+  "role": "C",
+  "seed": 17,
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 8.64,
+  "sha256": "56a91fff49dfa3c3a65988fe1ba7cac2a56437afe4aaa82db7212b80399ff8d8",
+  "status": "generated"
+}

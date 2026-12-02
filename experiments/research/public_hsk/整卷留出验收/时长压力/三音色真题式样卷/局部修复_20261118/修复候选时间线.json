@@ -1,0 +1,258 @@
+[
+  {
+    "question": 1,
+    "role": "A",
+    "start": 0.0,
+    "seconds": 17.6,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\A_01_材料.wav",
+    "replaced": false
+  },
+  {
+    "question": 1,
+    "role": "C",
+    "start": 18.1,
+    "seconds": 8.64,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\C_01_设问选项.wav",
+    "replaced": false
+  },
+  {
+    "question": 2,
+    "role": "B",
+    "start": 28.740000000000002,
+    "seconds": 14.08,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\B_02_材料.wav",
+    "replaced": false
+  },
+  {
+    "question": 2,
+    "role": "C",
+    "start": 43.32,
+    "seconds": 8.64,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\C_02_设问选项.wav",
+    "replaced": false
+  },
+  {
+    "question": 3,
+    "role": "A",
+    "start": 53.96,
+    "seconds": 15.84,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\A_03_材料.wav",
+    "replaced": false
+  },
+  {
+    "question": 3,
+    "role": "C",
+    "start": 70.3,
+    "seconds": 8.56,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\C_03_设问选项.wav",
+    "replaced": false
+  },
+  {
+    "question": 4,
+    "role": "B",
+    "start": 80.86,
+    "seconds": 15.52,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\B_04_材料.wav",
+    "replaced": false
+  },
+  {
+    "question": 4,
+    "role": "C",
+    "start": 96.88,
+    "seconds": 10.64,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\C_04_设问选项.wav",
+    "replaced": false
+  },
+  {
+    "question": 5,
+    "role": "A",
+    "start": 109.52,
+    "seconds": 16.4,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\A_05_材料.wav",
+    "replaced": false
+  },
+  {
+    "question": 5,
+    "role": "C",
+    "start": 126.41999999999999,
+    "seconds": 9.84,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\C_05_设问选项.wav",
+    "replaced": false
+  },
+  {
+    "question": 6,
+    "role": "B",
+    "start": 138.26,
+    "seconds": 13.76,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\B_06_材料.wav",
+    "replaced": false
+  },
+  {
+    "question": 6,
+    "role": "C",
+    "start": 152.51999999999998,
+    "seconds": 9.36,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\C_06_设问选项.wav",
+    "replaced": false
+  },
+  {
+    "question": 7,
+    "role": "A",
+    "start": 163.88,
+    "seconds": 16.0,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\A_07_材料.wav",
+    "replaced": false
+  },
+  {
+    "question": 7,
+    "role": "C",
+    "start": 180.38,
+    "seconds": 10.24,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\C_07_设问选项.wav",
+    "replaced": false
+  },
+  {
+    "question": 8,
+    "role": "B",
+    "start": 192.62,
+    "seconds": 16.32,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\局部修复_20261118\\B_08_材料_s29.wav",
+    "replaced": true
+  },
+  {
+    "question": 8,
+    "role": "C",
+    "start": 209.44,
+    "seconds": 7.44,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\C_08_设问选项.wav",
+    "replaced": false
+  },
+  {
+    "question": 9,
+    "role": "A",
+    "start": 218.88,
+    "seconds": 17.2,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\局部修复_20261118\\A_09_材料_s17.wav",
+    "replaced": true
+  },
+  {
+    "question": 9,
+    "role": "C",
+    "start": 236.57999999999998,
+    "seconds": 9.68,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\C_09_设问选项.wav",
+    "replaced": false
+  },
+  {
+    "question": 10,
+    "role": "B",
+    "start": 248.26,
+    "seconds": 15.6,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\B_10_材料.wav",
+    "replaced": false
+  },
+  {
+    "question": 10,
+    "role": "C",
+    "start": 264.36,
+    "seconds": 9.76,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\C_10_设问选项.wav",
+    "replaced": false
+  },
+  {
+    "question": 11,
+    "role": "A",
+    "start": 276.12,
+    "seconds": 16.24,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\A_11_材料.wav",
+    "replaced": false
+  },
+  {
+    "question": 11,
+    "role": "C",
+    "start": 292.86,
+    "seconds": 11.04,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\C_11_设问选项.wav",
+    "replaced": false
+  },
+  {
+    "question": 12,
+    "role": "B",
+    "start": 305.90000000000003,
+    "seconds": 14.0,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\B_12_材料.wav",
+    "replaced": false
+  },
+  {
+    "question": 12,
+    "role": "C",
+    "start": 320.40000000000003,
+    "seconds": 8.64,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\局部修复_20261118\\C_12_设问选项_s29.wav",
+    "replaced": true
+  },
+  {
+    "question": 13,
+    "role": "A",
+    "start": 331.04,
+    "seconds": 14.88,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\A_13_材料.wav",
+    "replaced": false
+  },
+  {
+    "question": 13,
+    "role": "C",
+    "start": 346.42,
+    "seconds": 10.88,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\局部修复_20261118\\C_13_设问选项_s17.wav",
+    "replaced": true
+  },
+  {
+    "question": 14,
+    "role": "B",
+    "start": 359.3,
+    "seconds": 15.04,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\B_14_材料.wav",
+    "replaced": false
+  },
+  {
+    "question": 14,
+    "role": "C",
+    "start": 374.84000000000003,
+    "seconds": 9.92,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\局部修复_20261118\\共因诊断\\C_14_设问选项_adapt_cfg1_s17.wav",
+    "replaced": true
+  },
+  {
+    "question": 15,
+    "role": "A",
+    "start": 386.76000000000005,
+    "seconds": 15.52,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\A_15_材料.wav",
+    "replaced": false
+  },
+  {
+    "question": 15,
+    "role": "C",
+    "start": 402.78000000000003,
+    "seconds": 10.0,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\C_15_设问选项.wav",
+    "replaced": false
+  },
+  {
+    "question": 16,
+    "role": "B",
+    "start": 414.78000000000003,
+    "seconds": 14.24,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\B_16_材料.wav",
+    "replaced": false
+  },
+  {
+    "question": 16,
+    "role": "C",
+    "start": 429.52000000000004,
+    "seconds": 11.84,
+    "source": "research\\public_hsk\\整卷留出验收\\时长压力\\三音色真题式样卷\\C_16_设问选项.wav",
+    "replaced": false
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "role": "A",
+  "text": "是小林星期四来取吗？是小林星期五来取。",
+  "seed": 17,
+  "reference": "HSK4-1_Q01_U03",
+  "cache_limit": 768,
+  "steps": {
+    "available": 577,
+    "used": 72
+  },
+  "budget_reached": false,
+  "sha256": "858134e9ebca1f1efb2d96d3e5bb165d507363c58daf2e58c1b8fd40d3f6eac8"
+}

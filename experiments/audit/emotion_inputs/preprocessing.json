@@ -1,0 +1,9 @@
+{
+  "input_manifest_sha256": "40ca18064ad4b0f5698ef5fbde30999ba431892c552e3a9150779eea930f1d17",
+  "samples": 7046,
+  "sample_rate": 16000,
+  "channels": 1,
+  "pcm_bits": 16,
+  "resampler": "scipy.signal.resample_poly",
+  "boundary": "Full source clip, no denoise/trim; emotion labels are candidates only"
+}

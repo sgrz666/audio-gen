@@ -1,0 +1,57 @@
+{
+  "checked_at": "2026-11-13T01:39:50.355237+08:00",
+  "models": {
+    "voxcpm2": {
+      "attempts": 36,
+      "asr_transcripts": 36,
+      "review_rows": 36,
+      "keys_equal": true,
+      "transcript_audio_hashes_match": true
+    },
+    "ming05": {
+      "attempts": 36,
+      "asr_transcripts": 36,
+      "review_rows": 36,
+      "keys_equal": true,
+      "transcript_audio_hashes_match": true
+    }
+  },
+  "html_link_checks": [
+    {
+      "path": "research/导师汇报.html",
+      "local_links": 6,
+      "all_exist": true
+    },
+    {
+      "path": "evaluation/monday/comparison.html",
+      "local_links": 72,
+      "all_exist": true
+    },
+    {
+      "path": "evaluation/monday/voxcpm2/listen.html",
+      "local_links": 36,
+      "all_exist": true
+    },
+    {
+      "path": "evaluation/monday/voxcpm2/asr_screening.html",
+      "local_links": 36,
+      "all_exist": true
+    },
+    {
+      "path": "evaluation/monday/ming05/listen.html",
+      "local_links": 36,
+      "all_exist": true
+    },
+    {
+      "path": "evaluation/monday/ming05/asr_screening.html",
+      "local_links": 36,
+      "all_exist": true
+    }
+  ],
+  "asr_configs_identical": true,
+  "human_review_completed": 72,
+  "human_review_scope": "User listened to all 72 clips: VoxCPM2 two known errors; Ming all content correct. Single non-blind reviewer; no formal MOS.",
+  "rendered_visual_review": "not performed",
+  "subjective_quality": "Qualitative user observations recorded; no formal MOS",
+  "comparison_page_playback": "User reports listening to all clips on comparison page; slide rendering still unverified"
+}

@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "D:\keti\hh_2\demand\scripts\run_monday_voxcpm.py", line 22, in <module>
+    model=VoxCPM.from_pretrained(str(R/'models/VoxCPM2'),load_denoiser=False,local_files_only=True,optimize=False,device='cuda')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\keti\hh_2\demand\.venv-tts\Lib\site-packages\voxcpm\core.py", line 163, in from_pretrained
+    return cls(
+           ^^^^
+  File "D:\keti\hh_2\demand\.venv-tts\Lib\site-packages\voxcpm\core.py", line 64, in __init__
+    self.tts_model = VoxCPM2Model.from_local(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\keti\hh_2\demand\.venv-tts\Lib\site-packages\voxcpm\model\voxcpm2.py", line 1162, in from_local
+    model_state_dict = load_file(safetensors_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python312\Lib\site-packages\safetensors\torch.py", line 359, in load_file
+    with safe_open(filename, framework="pt", device=device, backend=backend) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: 页面文件太小，无法完成操作。 (os error 1455)

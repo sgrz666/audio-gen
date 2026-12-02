@@ -1,0 +1,13 @@
+{
+  "role": "B",
+  "text": "归档有时间限制吗？这批材料还得逐项核对，核对完才能还给原单位。",
+  "seed": 17,
+  "reference": "HSK5-3_Q13_U02",
+  "cache_limit": 768,
+  "steps": {
+    "available": 575,
+    "used": 102
+  },
+  "budget_reached": false,
+  "sha256": "b6eedca72e7f16d3dabff211448c7e54acba11be37b26ad3c5cafdd69423b01c"
+}

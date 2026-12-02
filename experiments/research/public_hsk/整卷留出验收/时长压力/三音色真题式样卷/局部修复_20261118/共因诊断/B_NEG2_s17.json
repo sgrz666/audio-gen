@@ -1,0 +1,27 @@
+{
+  "id": "B_NEG2_s17",
+  "case": "NEG2",
+  "role": "B",
+  "text": "工作人员提醒大家，不要把行李放在门口。",
+  "adapter": true,
+  "cfg": 2.0,
+  "seed": 17,
+  "group": "new_context",
+  "device": "cuda:0",
+  "reference": "HSK5-3_Q13_U02",
+  "prompt_text": "这个演员把小说里的人物演活了简直跟我心目中的女主角一模一样。",
+  "cache": 1024,
+  "sigma": 0.25,
+  "temperature": 0.0,
+  "raw_text": true,
+  "trim_silence": false,
+  "max_decode_steps": 1000,
+  "status": "generated",
+  "seconds": 4.48,
+  "sha256": "f6e3fa56cfebe36998390a8c9ef7f459b62bc49723880b01dfc18bbbcd43bb59",
+  "elapsed_seconds": 7.5470000000000255,
+  "steps": {
+    "available": 845,
+    "used": 56
+  }
+}

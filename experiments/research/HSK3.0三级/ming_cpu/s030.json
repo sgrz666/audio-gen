@@ -1,0 +1,1 @@
+{"role": "B", "text": "奇怪我的笔记本电脑突然不能开机了", "device": "cuda", "seed": 17, "reference": "HSK5-3_Q13_U02", "cache_limit": 768, "steps": {"available": 591, "used": 53}, "budget_reached": false, "sha256": "d92208da2093d11bd2b412f4f2f1d60681fd0622393d63293c7602294bca89f7"}

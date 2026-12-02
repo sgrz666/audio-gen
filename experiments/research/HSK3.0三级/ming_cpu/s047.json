@@ -1,0 +1,1 @@
+{"role": "A", "text": "嗯是挺好的但是太贵了", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 586, "used": 42}, "budget_reached": false, "sha256": "0b20aa269da01318942b37340cfbab3441f56c97c04473047f3141e166f16fd3"}

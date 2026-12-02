@@ -1,0 +1,1 @@
+{"role": "A", "text": "没问题，我再叫几个人来帮你。", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 585, "used": 51}, "budget_reached": false, "sha256": "6783d8b6e503ec1cca0c227b8d8985f33c2b5d85dd8e34bb66cc3c96cce6ac0c"}

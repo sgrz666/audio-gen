@@ -1,0 +1,12 @@
+{
+  "name": "C_13_设问选项_s43",
+  "text": "第十三题。请问，小周可以怎样办理延期？甲，让同学重新借书。乙，在网上申请。丙，把书寄给老师。",
+  "role": "C",
+  "seed": 43,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 10.88,
+  "sha256": "23b4e0dc41697163b9f4173313a8ff1abf847ec3d9befdd63943824687471e60",
+  "status": "generated"
+}

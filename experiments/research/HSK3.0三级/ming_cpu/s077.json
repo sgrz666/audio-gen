@@ -1,0 +1,1 @@
+{"role": "B", "text": "过去的一年我去了中国的几十个城市认识了很多可爱的人遇到了很多新鲜的事明年我想去其他国家旅游了解一下不同的文化如果问我为什么爱好旅游我会这样回答世界这么大我想去看看", "device": "cuda", "seed": 17, "reference": "HSK5-3_Q13_U02", "cache_limit": 768, "steps": {"available": 563, "used": 248}, "budget_reached": false, "sha256": "5e5c0b7311a92c760841a47d76a05e19644d12a32f6e6a029de9f1215cc9d997"}

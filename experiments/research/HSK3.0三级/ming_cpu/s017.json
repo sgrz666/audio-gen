@@ -1,0 +1,1 @@
+{"role": "B", "text": "喂请问我的外卖什么时候能到", "device": "cuda", "seed": 17, "reference": "HSK5-3_Q13_U02", "cache_limit": 768, "steps": {"available": 592, "used": 47}, "budget_reached": false, "sha256": "9840a3111398d53de85e4c4f89205fe6226f84ba2a899827f042bff281f28b77"}

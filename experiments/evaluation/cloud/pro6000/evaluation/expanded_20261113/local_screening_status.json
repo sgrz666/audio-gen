@@ -1,0 +1,32 @@
+[
+  {
+    "model": "vox",
+    "exit_code": 0,
+    "log": "D:\\keti\\hh_2\\demand\\evaluation\\cloud\\pro6000\\evaluation\\expanded_20261113\\voxcpm2_optimized_ref_1\\local_asr.log"
+  },
+  {
+    "model": "ming",
+    "exit_code": 0,
+    "log": "D:\\keti\\hh_2\\demand\\evaluation\\cloud\\pro6000\\evaluation\\expanded_20261113\\ming05_ref_1\\local_asr.log"
+  },
+  {
+    "model": "qwen",
+    "exit_code": 0,
+    "log": "D:\\keti\\hh_2\\demand\\evaluation\\cloud\\pro6000\\evaluation\\expanded_20261113\\qwen17_base_ref_1\\local_asr.log"
+  },
+  {
+    "model": "moss4",
+    "exit_code": 0,
+    "log": "D:\\keti\\hh_2\\demand\\evaluation\\cloud\\pro6000\\evaluation\\expanded_20261113\\moss4_ref_1\\local_asr.log"
+  },
+  {
+    "model": "index",
+    "exit_code": 0,
+    "log": "D:\\keti\\hh_2\\demand\\evaluation\\cloud\\pro6000\\evaluation\\expanded_20261113\\index25_ref_1_retry1\\local_asr.log"
+  },
+  {
+    "model": "firered",
+    "exit_code": 0,
+    "log": "D:\\keti\\hh_2\\demand\\evaluation\\cloud\\pro6000\\evaluation\\expanded_20261113\\firered_instruct_sdpa_ref_1_retry2\\local_asr.log"
+  }
+]

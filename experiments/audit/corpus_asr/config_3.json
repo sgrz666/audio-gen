@@ -1,0 +1,12 @@
+{
+  "engine": "sherpa_onnx",
+  "version": "2.0.1",
+  "provider": "cpu",
+  "threads_per_process": 1,
+  "shards": 4,
+  "model_sha256": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51",
+  "tokens_sha256": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc",
+  "use_itn": false,
+  "language": "zh",
+  "scope": "Unverified ASR candidate, never replace source transcript automatically."
+}

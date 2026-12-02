@@ -1,0 +1,12 @@
+{
+  "name": "L4Q2_1_A_s17",
+  "text": "报名时就要交照片吗？",
+  "role": "A",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 3.28,
+  "sha256": "e4c0ba1f80bfe950afb60cd3e5a2f80d6b15d7e952c962e3f1625747a3948761",
+  "status": "generated"
+}

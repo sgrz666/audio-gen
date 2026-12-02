@@ -1,0 +1,90 @@
+{
+  "_id": "67bf20260fd2e346e4c81864",
+  "id": "sarulab-speech/UTMOSv2",
+  "private": false,
+  "tags": [
+    "arxiv:2409.09305",
+    "license:mit",
+    "region:us"
+  ],
+  "downloads": 0,
+  "likes": 8,
+  "modelId": "sarulab-speech/UTMOSv2",
+  "author": "sarulab-speech",
+  "sha": "506474f2b33dc77c234d668cc419be1861899cad",
+  "lastModified": "2025-05-10T18:28:04.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "mit"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "size": 1519
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "9edbc5f3ea10def88cef1ca046bfb5c6b85eea82",
+      "size": 1819
+    },
+    {
+      "rfilename": "fold0_s42_best_model.pth",
+      "blobId": "d432777555ddc04c3af8b8f95e548dabc8b0be62",
+      "size": 818531314,
+      "lfs": {
+        "sha256": "c8149d988e4bbf3f347e6966b5d769de347a5f8c59ffca1dc4bd4bf5b8585e57",
+        "size": 818531314,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "fold1_s42_best_model.pth",
+      "blobId": "be5f8247c7e3cdebaab7b9ecc98157827bc44fc7",
+      "size": 818531314,
+      "lfs": {
+        "sha256": "b25a27b8ce23d722395f76a2fff7c259421950458ffb240066edd01d3f28cd1f",
+        "size": 818531314,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "fold2_s42_best_model.pth",
+      "blobId": "284e29b33f37150c65cd71eb732f2b1817d51fc0",
+      "size": 818531314,
+      "lfs": {
+        "sha256": "c0beedbbed7ceef760adc556b925bf760639f281b20f75103b23fcdbdc5568f2",
+        "size": 818531314,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "fold3_s42_best_model.pth",
+      "blobId": "15d9a0ee98bfd93493056cec9bbe49e731c9b57c",
+      "size": 818531314,
+      "lfs": {
+        "sha256": "ec4b56921617c762428195daef9449855798bfdd651c95933afa9a29212b8567",
+        "size": 818531314,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "fold4_s42_best_model.pth",
+      "blobId": "6ef334b67e05e1924b76e044fd5b7e133616f8c8",
+      "size": 818531314,
+      "lfs": {
+        "sha256": "f5176ac65f92653a14b3aea1878575a44ebe94ff7eaac4e9057029c19f52c720",
+        "size": 818531314,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "spaces": [
+    "sarulab-speech/UTMOSv2"
+  ],
+  "createdAt": "2025-02-26T14:07:34.000Z",
+  "usedStorage": 4092656570
+}

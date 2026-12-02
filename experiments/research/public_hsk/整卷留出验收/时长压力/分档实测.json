@@ -1,0 +1,12 @@
+{
+  "A_合格线": {
+    "items": 11,
+    "spoken_seconds": 279.12,
+    "quality": "待审"
+  },
+  "A_优秀线": {
+    "items": 16,
+    "spoken_seconds": 401.53,
+    "quality": "待审"
+  }
+}

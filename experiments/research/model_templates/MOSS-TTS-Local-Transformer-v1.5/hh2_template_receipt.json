@@ -1,0 +1,8 @@
+[
+  {
+    "file": "chat_template.jinja",
+    "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+    "pinned_revision": "be7766a6735b98bd793f7c79fb720b4d0f5d13b8",
+    "source": "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5/resolve/be7766a6735b98bd793f7c79fb720b4d0f5d13b8/chat_template.jinja"
+  }
+]

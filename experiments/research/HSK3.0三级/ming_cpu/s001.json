@@ -1,0 +1,13 @@
+{
+  "role": "B",
+  "text": "你这次买的西瓜真甜",
+  "seed": 17,
+  "reference": "HSK5-3_Q13_U02",
+  "cache_limit": 768,
+  "steps": {
+    "available": 593,
+    "used": 34
+  },
+  "budget_reached": false,
+  "sha256": "b338abaaf00d10dbeb91d58afd331df5fe418b331abd234e37d5c24a762c8520"
+}

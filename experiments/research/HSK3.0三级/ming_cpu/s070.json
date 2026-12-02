@@ -1,0 +1,1 @@
+{"role": "C", "text": "说话人认为弟弟哪儿做得不对", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 589, "used": 42}, "budget_reached": false, "sha256": "57a3ad9bf5cdd125967d9f7511294befdf530238a546455d2c75719ce14aa1b4"}

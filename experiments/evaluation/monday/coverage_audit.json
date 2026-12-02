@@ -1,0 +1,20 @@
+{
+  "scope": "Coverage of frozen development subset; not an experiment change",
+  "cases": 12,
+  "category_counts": {
+    "多音字": 2,
+    "数字规范化": 2,
+    "声调轻声变调": 2,
+    "语气语境": 2,
+    "情绪表达": 2,
+    "长句停顿稳定性": 2
+  },
+  "emotion_labels": {
+    "平静": 2
+  },
+  "cases_with_numeric_rate_target": 0,
+  "cases_with_pause_targets": 0,
+  "cases_with_target_identity": 0,
+  "expert_review_completed": 0,
+  "conclusion": "This subset supports pipeline diagnostics only. Both emotion-category texts target calm; four-emotion coverage, numerical rate/pause compliance and fixed-identity cloning are not tested."
+}

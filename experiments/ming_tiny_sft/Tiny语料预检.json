@@ -1,0 +1,45 @@
+{
+  "count": 1176,
+  "hash_errors": [],
+  "by_cluster_split": {
+    "0_test": {
+      "clips": 17,
+      "minutes": 1.62
+    },
+    "1_train": {
+      "clips": 669,
+      "minutes": 68.63
+    },
+    "1_validation": {
+      "clips": 20,
+      "minutes": 1.84
+    },
+    "1_test": {
+      "clips": 20,
+      "minutes": 2.04
+    },
+    "2_train": {
+      "clips": 275,
+      "minutes": 19.14
+    },
+    "2_validation": {
+      "clips": 20,
+      "minutes": 1.43
+    },
+    "2_test": {
+      "clips": 20,
+      "minutes": 1.34
+    },
+    "0_train": {
+      "clips": 115,
+      "minutes": 9.97
+    },
+    "0_validation": {
+      "clips": 20,
+      "minutes": 1.65
+    }
+  },
+  "overlapping_exams": {},
+  "human_approved": 0,
+  "hash_field": "original_sha256 (native WAV); input_sha256 identifies earlier preprocessing"
+}

@@ -1,0 +1,1 @@
+{"role": "B", "text": "这个房子很干净附近环境也好门口就是地铁站和商场", "device": "cuda", "seed": 17, "reference": "HSK5-3_Q13_U02", "cache_limit": 768, "steps": {"available": 586, "used": 83}, "budget_reached": false, "sha256": "fa36a334e862875e12c3db85c1ec9d1852daa47800e026908273d08bdb964034"}

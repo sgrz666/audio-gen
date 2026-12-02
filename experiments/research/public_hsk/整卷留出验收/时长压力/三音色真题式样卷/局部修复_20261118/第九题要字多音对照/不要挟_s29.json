@@ -1,0 +1,12 @@
+{
+  "name": "不要挟_s29",
+  "text": "第一次上课不要挟自带相机，老师先讲光线和构图。",
+  "role": "A",
+  "seed": 29,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 7.28,
+  "sha256": "a7d4c4a87f18265d4c858df6949bad18181f76d1ca6a11cf4609479d43130230",
+  "status": "generated"
+}

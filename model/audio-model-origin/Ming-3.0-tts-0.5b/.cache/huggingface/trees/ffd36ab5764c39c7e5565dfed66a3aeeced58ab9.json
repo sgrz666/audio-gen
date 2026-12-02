@@ -1,0 +1,96 @@
+{
+ "format_version": 1,
+ "files": {
+  ".gitattributes": {
+   "size": 1697,
+   "blob_id": "8079f5a13ad02758be28ec9748ff7524e153bcc7"
+  },
+  "LICENSE": {
+   "size": 1067,
+   "blob_id": "fc637dcc53bd81e03b6b896e632eee77b0e4ccae"
+  },
+  "Ming-3.0-tts-0.5B-TDS2026.pdf": {
+   "size": 390569,
+   "blob_id": "daf59ee42339ae9c59c983de85617d4209bb27d9",
+   "lfs_sha256": "f95e017b201e7d2fb53f30a07b1e3241d5a72c223fe15a21c274846390f71f3b",
+   "lfs_size": 390569,
+   "xet_hash": "6e34e99eab867c991b5198ced0d7fabf419372a0a6c003b3b6c67019996663af"
+  },
+  "README.md": {
+   "size": 54759,
+   "blob_id": "152e01e34cf67c3ce5cc820135f0fba92eccbe0a"
+  },
+  "added_tokens.json": {
+   "size": 1785,
+   "blob_id": "6ed12db23265d04f85fef76b45a75fe6e0a2c5d9"
+  },
+  "campplus.onnx": {
+   "size": 28303423,
+   "blob_id": "7b08523b2e28e437cfb1a0312723a5ab0bac287e",
+   "lfs_sha256": "a6ac6a63997761ae2997373e2ee1c47040854b4b759ea41ec48e4e42df0f4d73",
+   "lfs_size": 28303423,
+   "xet_hash": "396d152ef89305d556fb846fa1b6360c84361d8bd86528b129d1a4320648fb89"
+  },
+  "config.json": {
+   "size": 4754,
+   "blob_id": "3b33bfbb7b316f212e3baa4c36b9469666305aa5"
+  },
+  "configuration.json": {
+   "size": 51,
+   "blob_id": "b120f7ddae024b7ce9634614656c5120a241fa20"
+  },
+  "figures/ant-bailing.png": {
+   "size": 58712,
+   "blob_id": "603e33d25fb0b2668c094dbc5fbc777fafc70fba"
+  },
+  "figures/icons/github-color.svg": {
+   "size": 837,
+   "blob_id": "81920ca332522d9e2bdb4110f95c9bc1b0d3fc16"
+  },
+  "figures/icons/modelscope-color.svg": {
+   "size": 423,
+   "blob_id": "d309f3c004fb149664a3e0c872e2f8be981f039c"
+  },
+  "figures/icons/technical-report.svg": {
+   "size": 414,
+   "blob_id": "5647a2c8f04f12fa5967acdd5f7b068d00406ae0"
+  },
+  "figures/ming_3.0_tts.png": {
+   "size": 629806,
+   "blob_id": "7e2b8c8adf1df3e33524c22860e1c68f5ed82bc5",
+   "lfs_sha256": "8ccb87480ca0d3b5a852cd69c0e4974c9330733685afc87e155fa37dd8b2d55a",
+   "lfs_size": 629806,
+   "xet_hash": "77f63fd702eb5928f2e29ea85fefe7c916aa82060305e7393498adb06b456a47"
+  },
+  "merges.txt": {
+   "size": 1671853,
+   "blob_id": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7"
+  },
+  "model.safetensors": {
+   "size": 2959055504,
+   "blob_id": "78187496c704a1ae3eb5b2921c92b8fed057b1ba",
+   "lfs_sha256": "45c4d78d8ad6b1d942e3da86ba035fece02de569f7b2ca7e9d121dfaf18d674c",
+   "lfs_size": 2959055504,
+   "xet_hash": "e83235dc1a10e1038d1a1486e904e710451e71b9dfa3d7560254a66da882c185"
+  },
+  "special_tokens_map.json": {
+   "size": 2726,
+   "blob_id": "cfdd7ee20831ec9f4dc5db451063915b94381ce3"
+  },
+  "tokenizer.json": {
+   "size": 11431389,
+   "blob_id": "65071f41a72077479b78866d5f5f33d87e7d719e",
+   "lfs_sha256": "87d54ca3b44ea2f822ba39a0a45cb1b61644bd6606d9d3536dea75367bffb06d",
+   "lfs_size": 11431389,
+   "xet_hash": "8bcb0feb5f42efbcae36853e813e89e2a34527dfa1547663135dcf0db00a6522"
+  },
+  "tokenizer_config.json": {
+   "size": 16260,
+   "blob_id": "d26ca5cf2e50334e29ff075de13e7b3bed3c383b"
+  },
+  "vocab.json": {
+   "size": 2776833,
+   "blob_id": "4783fe10ac3adce15ac8f358ef5462739852c569"
+  }
+ }
+}

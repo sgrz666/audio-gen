@@ -1,0 +1,76 @@
+{
+  "model_source": {
+    "repo": "openbmb/VoxCPM2",
+    "revision": "7936080b41163874f38610f46f438e2c0757f9fd",
+    "download_endpoint": "https://hf-mirror.com",
+    "files": [
+      {
+        "file": ".gitattributes",
+        "size": 1519,
+        "sha256": null
+      },
+      {
+        "file": "README.md",
+        "size": 7903,
+        "sha256": null
+      },
+      {
+        "file": "audiovae.pth",
+        "size": 376951122,
+        "sha256": "94b5d51e107e0507d4acc976cfdadb64edd6fd06d1f751dadbf2fd1594274bf1"
+      },
+      {
+        "file": "config.json",
+        "size": 4336,
+        "sha256": null
+      },
+      {
+        "file": "model.safetensors",
+        "size": 4580080592,
+        "sha256": "f7f964cfa9da23653baec6e6f7750719977ad944ed9f95fe52fe3a620506891d"
+      },
+      {
+        "file": "special_tokens_map.json",
+        "size": 1632,
+        "sha256": null
+      },
+      {
+        "file": "tokenization_voxcpm2.py",
+        "size": 2895,
+        "sha256": null
+      },
+      {
+        "file": "tokenizer.json",
+        "size": 3676772,
+        "sha256": null
+      },
+      {
+        "file": "tokenizer_config.json",
+        "size": 5059,
+        "sha256": null
+      }
+    ]
+  },
+  "mode": "reference_only_voice_cloning",
+  "reference": {
+    "sample_id": "HSK4-4_Q04_U02",
+    "candidate_cluster": "1",
+    "text": "这座城市不但气候很适合人们生活,而且景色也很漂亮。我真希望自己可以永远留在这里",
+    "duration": 13.088,
+    "identity_confirmed": false,
+    "audio": "HSK4-4_Q04_U02.wav",
+    "sha256": "254c009cd6bd2cc40ab5610550884702eb21a530d825a216a6c141d1a63969f5",
+    "usage": "Fixed development reference; identity and transcript not yet independently human-verified; not a final training speaker label"
+  },
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "load_denoiser": false,
+  "optimize": true,
+  "device": "cuda",
+  "torch": "2.8.0+cu128",
+  "voxcpm": "2.0.3",
+  "python": "3.12.3",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "protocol_sha256": "a78c800aaf325d8764068a6cf5e7380ce230254bdf325f5c4f06826d765af355",
+  "seed_method": "random.seed + numpy.random.seed + torch.manual_seed + torch.cuda.manual_seed_all"
+}

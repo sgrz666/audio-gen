@@ -1,0 +1,12 @@
+{
+  "name": "L3Q3_1_B_s17",
+  "text": "给你打电话的时候，我正在银行门口等人。",
+  "role": "B",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 4.4,
+  "sha256": "28f32cca5fba69d8a504c484ee2bcd512a5ad710a9f014a2d092e70e07dd934d",
+  "status": "generated"
+}

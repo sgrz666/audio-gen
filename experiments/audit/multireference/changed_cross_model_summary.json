@@ -1,0 +1,8 @@
+{
+  "changed_samples": 270,
+  "multi_reference_agreements": 201,
+  "multi_reference_disagreements": 69,
+  "eres_also_changes": 44,
+  "model_sha256": "1a331345f04805badbb495c775a6ddffcdd1a732567d5ec8b3d5749e3c7a5e4b",
+  "accuracy_measured": false
+}

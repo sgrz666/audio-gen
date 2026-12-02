@@ -1,0 +1,13 @@
+{
+  "role": "A",
+  "text": "你今年过年怎么回家",
+  "seed": 17,
+  "reference": "HSK4-1_Q01_U03",
+  "cache_limit": 768,
+  "steps": {
+    "available": 589,
+    "used": 34
+  },
+  "budget_reached": false,
+  "sha256": "70236f2b62a0b43a7d4a5abd82c6a49f0c501a085620b9f6093b6658c67a205b"
+}

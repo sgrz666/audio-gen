@@ -1,0 +1,1 @@
+{"role": "C", "text": "请大家注意", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 594, "used": 20}, "budget_reached": false, "sha256": "b46dc416061948bf235321a7e7c1eff09d53a7c782bf5609e92c7d59674042ef"}

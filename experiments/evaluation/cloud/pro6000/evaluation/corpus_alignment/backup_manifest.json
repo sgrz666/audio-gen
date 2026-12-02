@@ -1,0 +1,37 @@
+[
+  {
+    "path": "evaluation/corpus_alignment/config.json",
+    "bytes": 1234,
+    "sha256": "452cd6a920c2ddab063ae29677a08a0defaa3a829f311ac2bd2bfed1ddb93636"
+  },
+  {
+    "path": "evaluation/corpus_alignment/status.json",
+    "bytes": 131,
+    "sha256": "40ce9f873490ff32a05648fd8375d554b168b9046dcee6998768f77679b14d71"
+  },
+  {
+    "path": "evaluation/corpus_alignment/completed.json",
+    "bytes": 69,
+    "sha256": "ef502a3084c803f25d020b2357f96e2c6b5ebd7aa6109d0a68ddac7a484a6561"
+  },
+  {
+    "path": "evaluation/corpus_alignment/integrity_summary.json",
+    "bytes": 113,
+    "sha256": "72719087baddff3ecf7429469ff057b3924ff78611e93c5256ec0c27b4e358a8"
+  },
+  {
+    "path": "evaluation/corpus_alignment/alignments.jsonl",
+    "bytes": 5024515,
+    "sha256": "055debbe47ac3af221a0470c56dec8278cce0469209b61f25ada1646694121aa"
+  },
+  {
+    "path": "scripts/run_corpus_alignment.py",
+    "bytes": 3540,
+    "sha256": "977355b7f3441c2da26097e9a607b73d1e3d5fe5f6b5f5abeb659d5ac6bc261b"
+  },
+  {
+    "path": "logs/corpus_alignment.log",
+    "bytes": 10462,
+    "sha256": "e107ae358676846de7ed8b51800340dd8fdad4cad59b67433d35a03e7a675ffb"
+  }
+]

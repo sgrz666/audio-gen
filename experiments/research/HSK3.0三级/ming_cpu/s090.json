@@ -1,0 +1,1 @@
+{"role": "C", "text": "听力考试现在开始", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 592, "used": 30}, "budget_reached": false, "sha256": "659f1e59c570f5ef2349b6678d3849cbd2f33f46db96a70d4a10c36e26f85bee"}

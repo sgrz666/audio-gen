@@ -1,0 +1,17 @@
+{
+  "model": "voxcpm2",
+  "cluster": "0",
+  "state": "adapted",
+  "reference": {
+    "sample_id": "HSK5-3_Q13_U02",
+    "text": "这个演员把小说里的人物演活了简直跟我心目中的女主角一模一样",
+    "input_sha256": "b9b21ba37da304625f9a891f9dbc35e197b3e0531f484e70736b783f10186271",
+    "source": "training split only; provisional identity"
+  },
+  "evaluation_protocol_sha256": "0f3549d0140b93aa03a3bbbbf5d44cf33023968fb31b0ccaa87e98cebc664bc2",
+  "runtime_scope": "shared GPU; not isolated latency",
+  "seed_method": "python numpy torch cuda",
+  "postprocessing": "none",
+  "selected_checkpoint": "/root/autodl-fs/hh2/results/experimental_adaptation/voxcpm2/cluster_0/checkpoints/step_0000071",
+  "adapter_tensors_verified": 384
+}

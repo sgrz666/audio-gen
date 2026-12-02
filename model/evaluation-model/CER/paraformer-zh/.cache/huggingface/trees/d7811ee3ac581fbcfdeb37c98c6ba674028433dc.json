@@ -1,0 +1,51 @@
+{
+ "format_version": 1,
+ "files": {
+  ".gitattributes": {
+   "size": 1579,
+   "blob_id": "684ad6fd2c6e1825ace7def3199262793a149622"
+  },
+  "README.md": {
+   "size": 3537,
+   "blob_id": "09724db9b2a03c1db73149e85e4bd03a6a1f279e"
+  },
+  "am.mvn": {
+   "size": 11203,
+   "blob_id": "681910cd1ab6458b61474cdbf0d1ac5e810f7b0d"
+  },
+  "config.yaml": {
+   "size": 2509,
+   "blob_id": "c0a9f403c8e62017afcd765e13006617f3e43471"
+  },
+  "configuration.json": {
+   "size": 472,
+   "blob_id": "6f77310bef84268f6c82ca0adf36a43d695a50ea"
+  },
+  "example/asr_example.wav": {
+   "size": 417742,
+   "blob_id": "e4e7978644d039cd7db5b83796e5467377c187ab",
+   "lfs_sha256": "732f28a4445eb2b656675b946695e59752b7df824d475c4bc531c441f43b30f9",
+   "lfs_size": 417742,
+   "xet_hash": "7640545a5f0c1fbe4a0f476c236dfe8cd6b309ea482355db28610af2d445ce0f"
+  },
+  "fig/struct.png": {
+   "size": 49870,
+   "blob_id": "4c3d7855faae8b59f20ac14eb5416d5e99f998cd"
+  },
+  "model.pt": {
+   "size": 880502012,
+   "blob_id": "0bcfb7bd4a61ef09515db1e67d32b4a4b374161c",
+   "lfs_sha256": "5bba782a5e9196166233b9ab12ba04cadff9ef9212b4ff6153ed9290ff679025",
+   "lfs_size": 880502012,
+   "xet_hash": "3178dba71b725550be734bb8ae32d7ea28696a6c344173f49e857da016defd19"
+  },
+  "seg_dict": {
+   "size": 8287834,
+   "blob_id": "fb19e07f2870b09b08226a42d7d5d6d26a3f3a16"
+  },
+  "tokens.json": {
+   "size": 93676,
+   "blob_id": "f8bc9c31ab1ba458aee5423fa24164958153f923"
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"role": "C", "text": "十七", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 595, "used": 13}, "budget_reached": false, "sha256": "0a338816a7a26cea8a1b17ef70af6ddbc50fe77a872735f9ddcbc4e26ec4c827"}

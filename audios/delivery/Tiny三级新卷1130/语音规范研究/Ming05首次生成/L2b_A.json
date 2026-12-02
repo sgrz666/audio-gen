@@ -1,0 +1,13 @@
+{
+  "role": "A",
+  "text": "椅子怎么了？那把椅子倒了。",
+  "seed": 17,
+  "reference": "HSK4-1_Q01_U03",
+  "cache_limit": 768,
+  "steps": {
+    "available": 584,
+    "used": 42
+  },
+  "budget_reached": false,
+  "sha256": "1a1ab721e9a23bda205640e5d850f47f0ce82301dc229ea20b80c186e90836da"
+}

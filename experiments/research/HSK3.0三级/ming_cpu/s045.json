@@ -1,0 +1,1 @@
+{"role": "C", "text": "男的决定什么时候去办卡", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 589, "used": 33}, "budget_reached": false, "sha256": "c50472a71de7f267e7090ed9e4ff315ea5a6a16623ba56906aa1687b56ee7e54"}

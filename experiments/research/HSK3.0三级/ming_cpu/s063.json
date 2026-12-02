@@ -1,0 +1,1 @@
+{"role": "A", "text": "我在草地上发现了一只瘦瘦的小猫它看上去很饿我就给它拿了一些吃的", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 574, "used": 116}, "budget_reached": false, "sha256": "fd988da88370ad45e4a23900e97d5946bef45adf7ea218838ba7b2650d6fc880"}

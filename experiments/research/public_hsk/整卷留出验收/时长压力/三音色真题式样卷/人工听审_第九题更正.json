@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-18",
+  "source": "用户对话更正",
+  "question": 9,
+  "target": "不要求",
+  "heard_approximation": "伯要求",
+  "classification": "人工确认误读",
+  "original_asr": "我要求",
+  "note": "人工听感不是机器识别文本；其他反馈保持原样。可用性改为需修改后使用是本次整理结论，不是原表单选项。"
+}

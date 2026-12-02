@@ -1,0 +1,80 @@
+{
+  "verified_at": "2026-11-14T00:12:30.872861+08:00",
+  "archive_sha256": "8b84ea52d26d369f117239a214b0c867e07d69f742173c0cabdd666c931c0beb",
+  "manifest": {
+    "model": "voxcpm2",
+    "cluster": "1",
+    "files": [
+      {
+        "path": "checkpoints/step_0000312/lora_config.json",
+        "bytes": 549,
+        "sha256": "38291c78febcaf82d6258ffc841d58c9ceff8b7baa55130c15da268ff0d8fd9f"
+      },
+      {
+        "path": "checkpoints/step_0000312/lora_weights.safetensors",
+        "bytes": 72397184,
+        "sha256": "91e4f7145c011c2a195cdf7bd2e86b4484458d58f82049f3dbba790153499c3d"
+      },
+      {
+        "path": "checkpoints/step_0000312/optimizer.pth",
+        "bytes": 145027235,
+        "sha256": "97416a30eebe8386a155e90213534610820599ad7c6813934cdf2da3890d63e6"
+      },
+      {
+        "path": "checkpoints/step_0000312/scheduler.pth",
+        "bytes": 1465,
+        "sha256": "7982f54f8a44368b049f304aad3a1e485bf557ad52813dd4d54e52a73996d5bc"
+      },
+      {
+        "path": "checkpoints/step_0000312/training_state.json",
+        "bytes": 13,
+        "sha256": "300335136410531de907d4be4853555f35e4af0357fe996efaa8d9925a88f682"
+      },
+      {
+        "path": "checkpoints/step_0000419/lora_config.json",
+        "bytes": 549,
+        "sha256": "38291c78febcaf82d6258ffc841d58c9ceff8b7baa55130c15da268ff0d8fd9f"
+      },
+      {
+        "path": "checkpoints/step_0000419/lora_weights.safetensors",
+        "bytes": 72397184,
+        "sha256": "2a72790ab8a564ed22bf9f43412c80919118a7caf5eac60ae5e7ec5ad807a911"
+      },
+      {
+        "path": "checkpoints/step_0000419/optimizer.pth",
+        "bytes": 145027235,
+        "sha256": "756846452b40328da6e2f3f1f546fe35a8ef6dbc8de07e0f818ac852aba3cbe5"
+      },
+      {
+        "path": "checkpoints/step_0000419/scheduler.pth",
+        "bytes": 1465,
+        "sha256": "10943efdc0a069cfd5a4dc7dd11f68af398f6163e5957cb392c133b2f4fe84ec"
+      },
+      {
+        "path": "checkpoints/step_0000419/training_state.json",
+        "bytes": 13,
+        "sha256": "8ca5a4de77ed6d07db47ca731d9a352e60de32680c6f66cfbc4c51e17b1bd112"
+      },
+      {
+        "path": "config.json",
+        "bytes": 932,
+        "sha256": "9fc49272c5936477e9562709dd417afe98bfa03d2abb471af7c6273069341bb1"
+      },
+      {
+        "path": "report.json",
+        "bytes": 10512,
+        "sha256": "2abad562d5ce3d87308484aa7e81dd9a48b827c47e175bb3edaf01a403aec54c"
+      },
+      {
+        "path": "scope.json",
+        "bytes": 1999,
+        "sha256": "fff9f26f4a2542ae2d64cc65792e63eae21860cba339cac5fe0463c0dfd1fe81"
+      },
+      {
+        "path": "validation.jsonl",
+        "bytes": 965,
+        "sha256": "a991d36518e06dfec5266d23520bf2c99c4cbd9c48e82cb46090864748ca13c5"
+      }
+    ]
+  }
+}

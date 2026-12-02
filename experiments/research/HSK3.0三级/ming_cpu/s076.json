@@ -1,0 +1,1 @@
+{"role": "C", "text": "说话人被谁影响了", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 590, "used": 28}, "budget_reached": false, "sha256": "3c8b0fa496c44b67a5e4bd8dbe075b305eb3b30dddd9b2cec0251a816f1214a8"}

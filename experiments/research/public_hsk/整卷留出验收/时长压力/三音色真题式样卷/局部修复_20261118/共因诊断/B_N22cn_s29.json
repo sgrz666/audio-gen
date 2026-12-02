@@ -1,0 +1,27 @@
+{
+  "id": "B_N22cn_s29",
+  "case": "N22cn",
+  "role": "B",
+  "text": "第二十二题。请问，会议安排在哪一天？",
+  "adapter": true,
+  "cfg": 2.0,
+  "seed": 29,
+  "group": "new_context",
+  "device": "cuda:0",
+  "reference": "HSK5-3_Q13_U02",
+  "prompt_text": "这个演员把小说里的人物演活了简直跟我心目中的女主角一模一样。",
+  "cache": 1024,
+  "sigma": 0.25,
+  "temperature": 0.0,
+  "raw_text": true,
+  "trim_silence": false,
+  "max_decode_steps": 1000,
+  "status": "generated",
+  "seconds": 4.8,
+  "sha256": "8c0d08e55a4a282aa2457c381daa341dc093f8a79673b2278be76e596694c12f",
+  "elapsed_seconds": 6.844000000000051,
+  "steps": {
+    "available": 844,
+    "used": 60
+  }
+}

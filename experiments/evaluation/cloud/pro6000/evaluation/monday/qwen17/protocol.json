@@ -1,0 +1,44 @@
+{
+  "frozen_at": "2026-11-13T08:43:24.997846+08:00",
+  "case_sha256": "967aaf2f862a7eea71507f18d6a50695a57593985d444f138f89c020b29d1971",
+  "case_ids": [
+    "D001",
+    "D002",
+    "D011",
+    "D012",
+    "D021",
+    "D022",
+    "D031",
+    "D032",
+    "D041",
+    "D042",
+    "D051",
+    "D052"
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "attempts": 36,
+  "speaker": "Vivian",
+  "language": "Chinese",
+  "instruct": "",
+  "generation": {
+    "do_sample": true,
+    "repetition_penalty": 1.05,
+    "temperature": 0.9,
+    "top_p": 1.0,
+    "top_k": 50,
+    "subtalker_dosample": true,
+    "subtalker_temperature": 0.9,
+    "subtalker_top_p": 1.0,
+    "subtalker_top_k": 50,
+    "max_new_tokens": 8192
+  },
+  "attention": "sdpa",
+  "dtype": "bfloat16",
+  "device": "cuda:0",
+  "non_streaming_mode": true,
+  "comparison_boundary": "Native fixed built-in voice diagnostic; not matched-speaker cloning. Entire waveform API cannot measure TTFA or prove streaming. No result-driven reselection. First call includes warm-up; no application-level retries."
+}

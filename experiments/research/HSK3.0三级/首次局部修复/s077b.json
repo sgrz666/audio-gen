@@ -1,0 +1,13 @@
+{
+  "role": "B",
+  "text": "明年，我想去其他国家旅游，了解一下不同的文化。如果问我为什么爱好旅游，我会这样回答：世界这么大，我想去看看。",
+  "seed": 29,
+  "reference": "HSK5-3_Q13_U02",
+  "cache_limit": 768,
+  "steps": {
+    "available": 572,
+    "used": 154
+  },
+  "budget_reached": false,
+  "sha256": "a9d3ddd1d43e9780ed286036f753ef11a682fbe728efbb6d5b20378c75324f55"
+}

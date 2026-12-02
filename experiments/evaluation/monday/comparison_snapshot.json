@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-11-13T08:17:07.303956+08:00",
+  "models": {
+    "voxcpm2": {
+      "attempted": 36,
+      "planned": 36,
+      "generated": 36,
+      "transcribed": 36,
+      "user_confirmed_issues": 2
+    },
+    "ming05": {
+      "attempted": 36,
+      "planned": 36,
+      "generated": 36,
+      "transcribed": 36,
+      "user_confirmed_issues": 0
+    }
+  }
+}

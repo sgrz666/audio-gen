@@ -1,0 +1,13 @@
+﻿voice,item,label,state
+B,D052_seed43,甲,base
+B,D052_seed43,乙,adapted
+B,D056_seed29,甲,adapted
+B,D056_seed29,乙,base
+B,D022_seed17,甲,base
+B,D022_seed17,乙,adapted
+C,D052_seed43,甲,adapted
+C,D052_seed43,乙,base
+C,D056_seed29,甲,base
+C,D056_seed29,乙,adapted
+C,D022_seed17,甲,adapted
+C,D022_seed17,乙,base

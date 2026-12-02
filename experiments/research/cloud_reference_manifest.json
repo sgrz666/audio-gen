@@ -1,0 +1,32 @@
+[
+  {
+    "sample_id": "HSK4-4_Q04_U02",
+    "candidate_cluster": "1",
+    "text": "这座城市不但气候很适合人们生活,而且景色也很漂亮。我真希望自己可以永远留在这里",
+    "duration": 13.088,
+    "identity_confirmed": false,
+    "audio": "HSK4-4_Q04_U02.wav",
+    "sha256": "254c009cd6bd2cc40ab5610550884702eb21a530d825a216a6c141d1a63969f5",
+    "usage": "Fixed development reference; identity and transcript not yet independently human-verified; not a final training speaker label"
+  },
+  {
+    "sample_id": "HSK3-1_Q40_U09",
+    "candidate_cluster": "0",
+    "text": "我不小心把护照忘在出租车上了,那位司机给我送了回来。",
+    "duration": 6.64,
+    "identity_confirmed": false,
+    "audio": "HSK3-1_Q40_U09.wav",
+    "sha256": "17ceb7c22a0a7624df5b9d1106b29bb9e634176dc366ef680dedfedcfa5d1421",
+    "usage": "Fixed development reference; identity and transcript not yet independently human-verified; not a final training speaker label"
+  },
+  {
+    "sample_id": "HSK6-3_Q16_U01",
+    "candidate_cluster": "2",
+    "text": "第二部分第十六到三十题请选出正确答案现在开始第十六到二十题",
+    "duration": 8.04,
+    "identity_confirmed": false,
+    "audio": "HSK6-3_Q16_U01.wav",
+    "sha256": "fb3594c62d1f9d087533bce050f0b7d7328e48cdf7eaac8624295d952e21d924",
+    "usage": "Fixed development reference; identity and transcript not yet independently human-verified; not a final training speaker label"
+  }
+]

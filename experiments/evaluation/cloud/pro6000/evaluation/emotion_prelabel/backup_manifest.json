@@ -1,0 +1,47 @@
+[
+  {
+    "path": "evaluation/emotion_prelabel/config.json",
+    "bytes": 1162,
+    "sha256": "491b04f4f49521e26ce3aad2a7c01d24819a3e8930e9d994c1b2fd4f25a90308"
+  },
+  {
+    "path": "evaluation/emotion_prelabel/candidates.jsonl",
+    "bytes": 7047395,
+    "sha256": "14ddf767f29d1c71f3156a3db4c9bbd5c8a840d6d0eba0fb51e6cdb49550202d"
+  },
+  {
+    "path": "evaluation/emotion_prelabel/status.json",
+    "bytes": 227,
+    "sha256": "eaeb31e3bafd0eaf57d71989722f2fee38826278749451f8f65e001fb063c16a"
+  },
+  {
+    "path": "evaluation/emotion_prelabel/completed.json",
+    "bytes": 79,
+    "sha256": "8a1fe29dca3000cf84a6e1840baeda453506df88873b225a2b66da3e2957f738"
+  },
+  {
+    "path": "evaluation/emotion_prelabel/integrity_summary.json",
+    "bytes": 122,
+    "sha256": "6399a1c4a8c7cd9b223bcf1e8c24939f53789473a28302dac1fead33c2224e75"
+  },
+  {
+    "path": "evaluation/emotion_prelabel/environment_freeze.txt",
+    "bytes": 5858,
+    "sha256": "f828ac5bd911a9c85ffe986dd2f95b45f67e3228e9346553e45db2d3cbcc3a31"
+  },
+  {
+    "path": "scripts/run_emotion_prelabel.py",
+    "bytes": 3890,
+    "sha256": "6d34f58bd1b3209e5d97f5e37abb1c8f62818873b4af49e1b2f9ee32004114f7"
+  },
+  {
+    "path": "scripts/launch_emotion_when_uploaded.py",
+    "bytes": 997,
+    "sha256": "9c8dedb5e4a98ffc2732f4acb35249b7c6671fd698ac0116993a1f892357881b"
+  },
+  {
+    "path": "logs/emotion_prelabel.log",
+    "bytes": 45172,
+    "sha256": "8381d757d2c76ff9500ff7ce79c3a56b73694ec21d4b022902c0a3ba7693082a"
+  }
+]

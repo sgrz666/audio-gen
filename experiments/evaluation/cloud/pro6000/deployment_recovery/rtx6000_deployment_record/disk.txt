@@ -1,0 +1,5 @@
+Filesystem                  Size  Used Avail Use% Mounted on
+/dev/md0                     50G   38G   13G  75% /root/autodl-tmp
+AutoFS:fswestbfourth848434  200G  172G   29G  86% /autodl-fs/data
+
+STDERR

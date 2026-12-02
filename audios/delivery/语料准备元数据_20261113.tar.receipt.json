@@ -1,0 +1,9 @@
+{
+  "archive": "D:\\keti\\hh_2\\demand\\delivery\\语料准备元数据_20261113.tar.gz",
+  "bytes": 11720333,
+  "sha256": "f17045d65e506afa31f09793aa09a880b3fc34a76bee975e14ed8d4fc2a90a8b",
+  "files": 74,
+  "full_source_audio": "Original ZIPs in data/考试数据; 16k inputs in audit/emotion_inputs.tar.gz (separate archive, not duplicated here)",
+  "all_records": 7046,
+  "verified": true
+}

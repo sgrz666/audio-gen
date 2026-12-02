@@ -1,0 +1,11 @@
+{
+  "records": 7046,
+  "flags": {
+    "spoken_number_or_english_normalization_unverified": 1415,
+    "token_timestamp_count_mismatch": 1406,
+    "empty_timestamps": 64
+  },
+  "candidate_cpm_available": 5551,
+  "vad_records": 7046,
+  "scope": "Timing and speech activity candidates only. Alignment gaps are not proven silence; VAD segments do not resolve every internal pause; no 5% speed accuracy claim."
+}

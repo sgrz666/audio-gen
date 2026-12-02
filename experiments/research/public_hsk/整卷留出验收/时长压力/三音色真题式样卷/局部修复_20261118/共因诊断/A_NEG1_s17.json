@@ -1,0 +1,27 @@
+{
+  "id": "A_NEG1_s17",
+  "case": "NEG1",
+  "role": "A",
+  "text": "这次活动不要求提前报名，到场后登记就可以。",
+  "adapter": true,
+  "cfg": 2.0,
+  "seed": 17,
+  "group": "new_context",
+  "device": "cuda:0",
+  "reference": "HSK4-1_Q01_U03",
+  "prompt_text": "不好意思,房间有点乱,我昨天刚搬过来,还没来得及收拾。",
+  "cache": 1024,
+  "sigma": 0.25,
+  "temperature": 0.0,
+  "raw_text": true,
+  "trim_silence": false,
+  "max_decode_steps": 1000,
+  "status": "generated",
+  "seconds": 6.08,
+  "sha256": "b860de5f40f85c36d4f4471daad7e230cb732b7889e41596f31cbbac9507c243",
+  "elapsed_seconds": 9.235000000000127,
+  "steps": {
+    "available": 838,
+    "used": 76
+  }
+}

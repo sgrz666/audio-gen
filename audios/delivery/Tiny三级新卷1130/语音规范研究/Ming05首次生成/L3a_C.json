@@ -1,0 +1,13 @@
+{
+  "role": "C",
+  "text": "借来的雨衣怎么办？还得明天还。",
+  "seed": 17,
+  "reference": "HSK6-3_Q16_U01",
+  "cache_limit": 768,
+  "steps": {
+    "available": 586,
+    "used": 44
+  },
+  "budget_reached": false,
+  "sha256": "4244bcf0cfffe7e820615b7c0b4e6ead6f6bf20c73a84c2ffa44e8ae2274aabe"
+}

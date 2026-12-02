@@ -1,0 +1,302 @@
+[
+  {
+    "name": "L1Q1_1_A_s17",
+    "text": "桌子上有三个杯子，红的是我的。",
+    "asr": "桌子上有三个杯子红的是我的",
+    "exact": true,
+    "seconds": 4.16,
+    "peak": 0.623779296875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L1Q2_1_B_s17",
+    "text": "妹妹不喝茶，她喝水。",
+    "asr": "妹妹不喝茶她喝水",
+    "exact": true,
+    "seconds": 2.96,
+    "peak": 0.45977783203125,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L1Q3_1_A_s17",
+    "text": "爸爸在哪儿？",
+    "asr": "爸爸在哪儿",
+    "exact": true,
+    "seconds": 1.76,
+    "peak": 0.561614990234375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L1Q3_2_B_s17",
+    "text": "他在学校。",
+    "asr": "他在学校",
+    "exact": true,
+    "seconds": 1.36,
+    "peak": 0.421661376953125,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L1Q4_1_A_s17",
+    "text": "今天我坐车去商店买苹果。",
+    "asr": "今天我坐车去商店买苹果",
+    "exact": true,
+    "seconds": 3.76,
+    "peak": 0.476593017578125,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L2Q1_1_B_s17",
+    "text": "小李平时七点起床，今天八点才起床。",
+    "asr": "小李平时七点起床今天八点才起床",
+    "exact": true,
+    "seconds": 4.72,
+    "peak": 0.614166259765625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L2Q2_1_A_s17",
+    "text": "你的电影票多少钱？",
+    "asr": "你的电影票多少钱",
+    "exact": true,
+    "seconds": 2.48,
+    "peak": 0.539886474609375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L2Q2_2_B_s17",
+    "text": "三十块，两张一共六十块。",
+    "asr": "三十块两张一共六十块",
+    "exact": true,
+    "seconds": 3.28,
+    "peak": 0.572845458984375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L2Q3_1_A_s17",
+    "text": "我想坐公共汽车去，可是车还没来。",
+    "asr": "我想坐公共汽车去可是车还没来",
+    "exact": true,
+    "seconds": 5.28,
+    "peak": 0.55023193359375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L2Q4_1_B_s17",
+    "text": "昨天哥哥没去游泳，他在家看书。",
+    "asr": "昨天哥哥没去游泳他在家看书",
+    "exact": true,
+    "seconds": 3.84,
+    "peak": 0.5606689453125,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L3Q1_1_A_s17",
+    "text": "这件衣服有些大，有小一点儿的吗？",
+    "asr": "这件衣服有些大有小一点的吗",
+    "exact": false,
+    "seconds": 4.4,
+    "peak": 0.526458740234375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L3Q1_2_B_s17",
+    "text": "请等一下，我去里面找找。",
+    "asr": "请等一下我去里面找找",
+    "exact": true,
+    "seconds": 2.96,
+    "peak": 0.534332275390625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L3Q2_1_A_s17",
+    "text": "通知上写的是星期五下午，班长刚才说改到星期六上午了。",
+    "asr": "通知上写的是星期五下午班长刚才说改到星期六上午了",
+    "exact": true,
+    "seconds": 7.36,
+    "peak": 0.71734619140625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L3Q3_1_B_s17",
+    "text": "给你打电话的时候，我正在银行门口等人。",
+    "asr": "给你打电话的时候我正在银行门口等人",
+    "exact": true,
+    "seconds": 4.4,
+    "peak": 0.4744873046875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L3Q4_1_A_s17",
+    "text": "你带雨伞了吗？",
+    "asr": "你带雨伞了吗",
+    "exact": true,
+    "seconds": 1.92,
+    "peak": 0.542755126953125,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L3Q4_2_B_s17",
+    "text": "没有，不过我家离这里很近，可以跑回去。",
+    "asr": "没有不过我家离这里很近可以跑回去",
+    "exact": true,
+    "seconds": 4.64,
+    "peak": 0.511627197265625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L4Q1_1_A_s17",
+    "text": "我本来要去还书，走到楼下才想起来，书还在办公室的抽屉里。",
+    "asr": "我本来要去还书走到楼下才想起来书还在办公室的抽屉里",
+    "exact": true,
+    "seconds": 7.76,
+    "peak": 0.57244873046875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L4Q2_1_A_s17",
+    "text": "报名时就要交照片吗？",
+    "asr": "报名时就要交照片吗",
+    "exact": true,
+    "seconds": 3.28,
+    "peak": 0.522918701171875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L4Q2_2_B_s17",
+    "text": "可以先填表，面试那天再带照片过来。",
+    "asr": "可以先填表面试那天再带照片过来",
+    "exact": true,
+    "seconds": 4.8,
+    "peak": 0.56121826171875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L4Q3_1_C_s17",
+    "text": "展览期间，持学生证可以买半价票。周一上午展厅进行检查，下午才开放。",
+    "asr": "展览期间持学生证可以买半价票周一上午展厅进行检查下午才开放",
+    "exact": true,
+    "seconds": 7.68,
+    "peak": 0.459564208984375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L4Q4_1_A_s17",
+    "text": "她原先每天下班都坐地铁，搬家以后，公司就在马路对面，走两分钟就到了。",
+    "asr": "他原先每天下班都坐地铁搬家以后公司就在马路对面走两分钟就到了",
+    "exact": false,
+    "seconds": 9.2,
+    "peak": 0.700103759765625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L5Q1_1_B_s17",
+    "text": "社区向居民征集旧物。起初大家以为旧物会被卖掉，后来才知道，每件东西都会配上一段主人的回忆，放进社区的小展厅。",
+    "asr": "社区向居民征集旧物起初大家以为旧物会被卖掉后来才知道每件东西都会配上一段主人的回忆放进社区的小展厅",
+    "exact": true,
+    "seconds": 13.6,
+    "peak": 0.683135986328125,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L5Q2_1_A_s17",
+    "text": "你们这次还要求每个人提交纸质材料吗？",
+    "asr": "你们这次还要求每个人提交纸质材料吗",
+    "exact": true,
+    "seconds": 5.36,
+    "peak": 0.561309814453125,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L5Q2_2_B_s17",
+    "text": "只要系统显示提交成功，就不用再跑一趟了。",
+    "asr": "只要系统显示提交成功就不用再跑一趟了",
+    "exact": true,
+    "seconds": 5.12,
+    "peak": 0.68829345703125,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L5Q3_1_A_s17",
+    "text": "图书馆试行延长开放时间，一个月后发现，晚上来的读者大多集中在考试周。于是馆方决定只在考试周延时开放。",
+    "asr": "图书馆试行延长开放时间一个月后发现晚上来的读者大多集中在考试周于是管方决定只在考试周延时开放",
+    "exact": false,
+    "seconds": 15.2,
+    "peak": 0.529998779296875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L5Q4_1_B_s17",
+    "text": "我们把出发时间提前了半小时，倒不是担心堵车，而是司机第一次走这条路线，想留出找入口的时间。",
+    "asr": "我们把出发时间提前了半小时倒不是担心堵车而是司机第一次走这条路线想留出找入口的时间",
+    "exact": true,
+    "seconds": 10.56,
+    "peak": 0.484130859375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L6Q1_1_C_s17",
+    "text": "研究人员比较了两种包装的销售情况。新包装上市时销量确实上升，但同一周商店也开始打折。仅凭这组数据，还无法断定顾客是被包装吸引来的。",
+    "asr": "研究人员比较了两种包装的销售情况新包装上市时销量确实上升但同一周商店也开始打折仅凭这组数据还无法断定顾客是被包装吸引来的",
+    "exact": true,
+    "seconds": 14.08,
+    "peak": 0.530548095703125,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L6Q2_1_A_s17",
+    "text": "有人建议把村里的老水井填平，理由是早就没人从井里取水。村民却希望留下它，因为每年返乡时，他们习惯在那里碰面，再一起去看望长辈。",
+    "asr": "有人建议把村里的老水井填平理由是早就没人从井里取水村民却希望留下它因为每年返乡时他们习惯在那里碰面在一起去看望长辈",
+    "exact": false,
+    "seconds": 17.52,
+    "peak": 0.583343505859375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L6Q3_1_B_s17",
+    "text": "采访者问，是不是观众越多展览就越成功。策展人回答，如果参观者只在门口拍张照就离开，那么再漂亮的统计数字，也很难说明展品真正引起了思考。",
+    "asr": "采访者问是不是观众越多展览就越成功策展人回答如果参观者只在门口拍张照就离开那么再漂亮的统计数字也很难说明展品真正引起了思考",
+    "exact": true,
+    "seconds": 17.28,
+    "peak": 0.601287841796875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "L6Q4_1_C_s17",
+    "text": "旧街改造原计划统一换掉所有招牌。商户担心街道因此失去辨识度，设计团队便保留各家的字体，只统一支架的高度。最终，游客仍能认出熟悉的小店。",
+    "asr": "就街改造原计划统一换掉所有招牌商户担心街道因此失去辨识度设计团队便保留各家的字体指统一支架的高度最终游客仍能认出熟悉的小店",
+    "exact": false,
+    "seconds": 14.56,
+    "peak": 0.583038330078125,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  }
+]

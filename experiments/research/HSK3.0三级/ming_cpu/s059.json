@@ -1,0 +1,1 @@
+{"role": "A", "text": "可以就买它吧", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 589, "used": 27}, "budget_reached": false, "sha256": "73c71c78e6dbff01eb98f02fa72edd1d2af4ecd0b9535f1701fcf506d1a2ff85"}

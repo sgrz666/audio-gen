@@ -1,0 +1,13 @@
+{
+  "case_sha256": "511d0c38ec31a9b3632425ebcd44b76356de0fcb0e1c1ea3bfa5b7ebfb7a019c",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "purpose": "Expanded development diagnostic, not independent test; no expressive control applied",
+  "reference_index": 1,
+  "quality_review": "pending",
+  "cases": 60,
+  "original_pilot_preserved": true
+}

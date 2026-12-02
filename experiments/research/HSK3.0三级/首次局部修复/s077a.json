@@ -1,0 +1,13 @@
+{
+  "role": "B",
+  "text": "过去的一年，我去了中国的几十个城市，认识了很多可爱的人，遇到了很多新鲜的事。",
+  "seed": 29,
+  "reference": "HSK5-3_Q13_U02",
+  "cache_limit": 768,
+  "steps": {
+    "available": 579,
+    "used": 105
+  },
+  "budget_reached": false,
+  "sha256": "26b1f620455eed0bd5aaec2b791684b4cef5015fa7d4da9160ff40343642102b"
+}

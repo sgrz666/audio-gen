@@ -1,0 +1,12 @@
+{
+  "name": "L3Q1_2_B_s17",
+  "text": "请等一下，我去里面找找。",
+  "role": "B",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 2.96,
+  "sha256": "ddacce1f9b721388730f88e3a865059896f9f70b90f89af77f965ed03ce6b358",
+  "status": "generated"
+}

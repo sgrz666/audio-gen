@@ -1,0 +1,1 @@
+{"role": "A", "text": "是不是没电了", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 590, "used": 25}, "budget_reached": false, "sha256": "590a640710463d09c92f50f63115d7bbf256a0bc0b9fb1aabe5de33933d618c8"}

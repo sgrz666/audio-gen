@@ -1,0 +1,12 @@
+{
+  "name": "C_14_设问选项_s43",
+  "text": "第十四题。请问，师傅先要做什么？甲，清理阳台。乙，联系物业。丙，到仓库领零件。",
+  "role": "C",
+  "seed": 43,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 9.12,
+  "sha256": "7d4d5810051218fec69598596e869f9f9b6b366ab9a6f400602bf3bdbbf7cb0d",
+  "status": "generated"
+}

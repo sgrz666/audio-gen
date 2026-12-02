@@ -1,0 +1,12 @@
+{
+  "device": "cpu",
+  "name": "A_07_材料",
+  "text": "山路改道。昨天夜里的降雨冲坏了一段山路。步行小组将从西侧小桥绕行，沿途休息两次，大家请自带饮用水，穿防滑的鞋。",
+  "role": "A",
+  "seed": 17,
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 16.0,
+  "sha256": "335ef22d7a650d0a9bd6cebe4ee229c51374d038020f87bc4237d1b3df3bcb4d",
+  "status": "generated"
+}

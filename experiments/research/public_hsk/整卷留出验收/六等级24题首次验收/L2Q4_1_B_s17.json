@@ -1,0 +1,12 @@
+{
+  "name": "L2Q4_1_B_s17",
+  "text": "昨天哥哥没去游泳，他在家看书。",
+  "role": "B",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 3.84,
+  "sha256": "22b0356b5ef413f70a06ba0834c792a164e50b9d624787832d8bb4e5516a14d3",
+  "status": "generated"
+}

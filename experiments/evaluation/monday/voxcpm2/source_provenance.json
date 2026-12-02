@@ -1,0 +1,42 @@
+{
+  "snapshot_at": "2026-11-13T00:19:57.884642+08:00",
+  "scope": "Files on disk captured during active batch; not a pre-launch signature. Runner was fixed before current launch; no generation configuration changed during batch.",
+  "files": {
+    "scripts/run_monday_voxcpm.py": {
+      "bytes": 3454,
+      "sha256": "ed9a9d72ee1e1ebaa85cc50d371b11bb7fd3701259d049eb39d41ab9268c888b"
+    },
+    "scripts/run_monday_voxcpm_pread.py": {
+      "bytes": 655,
+      "sha256": "33f3730fa86074928befed2245257a4fdc67c24f268424861220087e928d0025"
+    },
+    ".venv-tts/Lib/site-packages/voxcpm/core.py": {
+      "bytes": 15544,
+      "sha256": "aa8965af33ebbbc611b2bad18c67b99cfffac7b7b87900f49efa8d454f2755d2"
+    },
+    ".venv-tts/Lib/site-packages/voxcpm/model/voxcpm2.py": {
+      "bytes": 53800,
+      "sha256": "9c4f1e08495e727ce339e5da93347237b81f386398a783b79c66eb206c3397f6"
+    },
+    "evaluation/monday/protocol.json": {
+      "bytes": 634,
+      "sha256": "5b2a002d35fd4da630a609389755d32e04db2a657d75ab8d1ccfa7e0a5b232e4"
+    },
+    "evaluation/monday/cases.jsonl": {
+      "bytes": 4942,
+      "sha256": "967aaf2f862a7eea71507f18d6a50695a57593985d444f138f89c020b29d1971"
+    },
+    "evaluation/monday/model_source.json": {
+      "bytes": 336,
+      "sha256": "7b70aee8b96beebc138f99f16232b2e7321b93f292fefba83f4c0661ed3c7895"
+    },
+    "evaluation/monday/voxcpm2/config.json": {
+      "bytes": 863,
+      "sha256": "aaac0cdd29d85c224044026d544b073cda97a62883275fd31ed3fedc21a45dc2"
+    },
+    "evaluation/monday/voxcpm2/installed_generation_defaults.json": {
+      "bytes": 616,
+      "sha256": "315610bd975d49efd9cceaf1545164be69bae6c01cad7bcd72a8bb11897b139d"
+    }
+  }
+}

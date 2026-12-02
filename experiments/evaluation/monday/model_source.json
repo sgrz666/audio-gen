@@ -1,0 +1,15 @@
+{
+  "repo": "openbmb/VoxCPM2",
+  "revision": "7936080b41163874f38610f46f438e2c0757f9fd",
+  "files": [
+    ".gitattributes",
+    "README.md",
+    "audiovae.pth",
+    "config.json",
+    "model.safetensors",
+    "special_tokens_map.json",
+    "tokenization_voxcpm2.py",
+    "tokenizer.json",
+    "tokenizer_config.json"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "C_11_设问选项_s29",
+  "text": "第十一题。请问，值班员为什么拍照？甲，记录包装破损。乙，登记物品价格。丙，介绍新的相机。",
+  "role": "C",
+  "seed": 29,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 10.4,
+  "sha256": "a05bf2581ddccaf73a55e024ec86e7be8bd329a1b3e7ba89c50985793888635f",
+  "status": "generated"
+}

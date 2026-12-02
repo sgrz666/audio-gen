@@ -1,0 +1,1 @@
+{"role": "B", "text": "我需要搬一些椅子到楼上办公室，你能来帮忙吗？", "device": "cuda", "seed": 17, "reference": "HSK5-3_Q13_U02", "cache_limit": 768, "steps": {"available": 585, "used": 69}, "budget_reached": false, "sha256": "f42bbe259c03b656c64f9d7bef7d0374379497a3743b8b8b49e5d0ca68b04a81"}

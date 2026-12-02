@@ -1,0 +1,1 @@
+{"role": "C", "text": "第一到十题听对话选择最匹配的图片每题听两次", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 581, "used": 71}, "budget_reached": false, "sha256": "7fc3e42c3d594f8902fb2b4c2f21eae319e153130910902e431299466ef70983"}

@@ -1,0 +1,12 @@
+{
+  "name": "L4Q1_1_A_s17",
+  "text": "我本来要去还书，走到楼下才想起来，书还在办公室的抽屉里。",
+  "role": "A",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 7.76,
+  "sha256": "c2324f3da618d484a0d165199c05d7444e6895a3e0c9bba027b19a069d40419b",
+  "status": "generated"
+}

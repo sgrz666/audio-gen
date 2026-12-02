@@ -1,0 +1,11 @@
+{
+  "name": "A_分段08",
+  "text": "食堂供餐。厨房本周更换设备，晚餐提前半小时供应。早餐时间照旧，午餐期间只有东边的窗口开放。设备调试完成后会张贴新的通知。请问，哪一餐提前供应？甲，早餐。乙，午餐。丙，晚餐。",
+  "role": "A",
+  "seed": 17,
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 24.4,
+  "sha256": "a0e5f7e7ef0dda56bb5f810abc5edd43845cb79afaebb94c71db56ac8d32a1cd",
+  "status": "generated"
+}

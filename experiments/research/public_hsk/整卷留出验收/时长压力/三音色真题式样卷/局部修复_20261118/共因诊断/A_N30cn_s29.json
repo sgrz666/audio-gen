@@ -1,0 +1,27 @@
+{
+  "id": "A_N30cn_s29",
+  "case": "N30cn",
+  "role": "A",
+  "text": "第三十题。请问，乘客应在哪里下车？",
+  "adapter": true,
+  "cfg": 2.0,
+  "seed": 29,
+  "group": "new_context",
+  "device": "cuda:0",
+  "reference": "HSK4-1_Q01_U03",
+  "prompt_text": "不好意思,房间有点乱,我昨天刚搬过来,还没来得及收拾。",
+  "cache": 1024,
+  "sigma": 0.25,
+  "temperature": 0.0,
+  "raw_text": true,
+  "trim_silence": false,
+  "max_decode_steps": 1000,
+  "status": "generated",
+  "seconds": 5.68,
+  "sha256": "36275d6af32a00def3bce471c130e7eea8324644b977d68de8605b456b06e2d3",
+  "elapsed_seconds": 8.936999999999898,
+  "steps": {
+    "available": 839,
+    "used": 71
+  }
+}

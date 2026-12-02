@@ -1,0 +1,13 @@
+{
+  "role": "A",
+  "text": "姐姐这是你的新耳机吗",
+  "seed": 17,
+  "reference": "HSK4-1_Q01_U03",
+  "cache_limit": 768,
+  "steps": {
+    "available": 588,
+    "used": 41
+  },
+  "budget_reached": false,
+  "sha256": "19609a4c5249b24dd519539457f44b87d18d4c1951b794d57aba1dde8214d998"
+}

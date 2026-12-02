@@ -1,0 +1,238 @@
+{
+  "utc": "2026-11-13T08:33:37.421860+00:00",
+  "gpu": "99, 7689, 45",
+  "free_GB": {
+    "/": 31.2,
+    "/root/autodl-tmp/hh2": 10.2,
+    "/root/autodl-fs/hh2": 63.0
+  },
+  "runs": {
+    "qwen17": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "ming05": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "m5_custom": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "moss_realtime": {
+      "attempted": 36,
+      "generated": 0,
+      "failed": 36
+    },
+    "moss_realtime_retry1": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "voxcpm2": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "ming_tiny": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "fish_drama3": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "voxcpm2_ref_1": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "voxcpm2_ref_2": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "voxcpm2_ref_3": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "ming05_ref_1": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "ming05_ref_2": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "ming05_ref_3": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "ming_tiny_ref_1": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "moss_realtime_ref1": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "ming_tiny_ref_2": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "moss_realtime_ref2": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "ming_tiny_ref_3": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "moss_realtime_ref3": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "fish_drama3_ref_1": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "fish_drama3_ref_2": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "fish_drama3_ref_3": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "voxcpm2_optimized_ref_1": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "voxcpm2_optimized_ref_2": {
+      "attempted": 36,
+      "generated": 36,
+      "failed": 0
+    },
+    "voxcpm2_optimized_ref_3": {
+      "attempted": 7,
+      "generated": 7,
+      "failed": 0
+    }
+  },
+  "models": {
+    "OpenMOSS-Team/MOSS-TTS-Realtime": {
+      "expected_GB": 4.68,
+      "present_GB": 4.68,
+      "verified": true
+    },
+    "OpenMOSS-Team/MOSS-Audio-Tokenizer": {
+      "expected_GB": 7.1,
+      "present_GB": 7.1,
+      "verified": true
+    },
+    "ASLP-lab/M5-TTS-50M-CustomVoice": {
+      "expected_GB": 0.62,
+      "present_GB": 0.62,
+      "verified": true
+    },
+    "ASLP-lab/M5-TTS-Audio-Tokenizer": {
+      "expected_GB": 0.68,
+      "present_GB": 0.68,
+      "verified": true
+    },
+    "IndexTeam/IndexTTS-2.5": {
+      "expected_GB": 5.49,
+      "present_GB": 5.49,
+      "verified": true
+    },
+    "openbmb/VoxCPM2": {
+      "expected_GB": 4.96,
+      "present_GB": 4.96,
+      "verified": true
+    },
+    "fishaudio/drama-3": {
+      "expected_GB": 41.5,
+      "present_GB": 41.5,
+      "verified": true
+    },
+    "inclusionAI/Ming-3.0-tts-tiny": {
+      "expected_GB": 18.01,
+      "present_GB": 18.62,
+      "verified": true
+    },
+    "Edge0/Audio8-TTS-Realistic-Air": {
+      "expected_GB": 2.57,
+      "present_GB": 2.57,
+      "verified": true
+    },
+    "Zyphra/ZONOS3-Mini": {
+      "expected_GB": 15.09,
+      "present_GB": 11.24,
+      "verified": false
+    },
+    "FireRedTeam/FireRedTTS3": {
+      "expected_GB": 20.78,
+      "present_GB": 12.89,
+      "verified": false
+    },
+    "funasr/campplus": {
+      "expected_GB": 0.03,
+      "present_GB": 0.03,
+      "verified": true
+    },
+    "facebook/w2v-bert-2.0": {
+      "expected_GB": 2.32,
+      "present_GB": 2.32,
+      "verified": true
+    },
+    "nvidia/bigvgan_v2_22khz_80band_256x": {
+      "expected_GB": 0.45,
+      "present_GB": 0.45,
+      "verified": true
+    },
+    "amphion/MaskGCT": {
+      "expected_GB": 0.18,
+      "present_GB": 0.18,
+      "verified": true
+    },
+    "OpenMOSS-Team/MOSS-TTS-v1.5": {
+      "expected_GB": 17.0,
+      "present_GB": 14.47,
+      "verified": false
+    },
+    "Qwen/Qwen3-TTS-12Hz-1.7B-Base": {
+      "expected_GB": 4.54,
+      "present_GB": 3.74,
+      "verified": false
+    },
+    "OpenMOSS-Team/MOSS-Audio-Tokenizer-v2": {
+      "expected_GB": 8.5,
+      "present_GB": 7.66,
+      "verified": false
+    },
+    "OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5": {
+      "expected_GB": 9.12,
+      "present_GB": 4.31,
+      "verified": false
+    }
+  }
+}

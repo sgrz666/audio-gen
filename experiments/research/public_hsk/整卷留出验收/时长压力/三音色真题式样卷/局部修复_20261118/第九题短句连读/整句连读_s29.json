@@ -1,0 +1,12 @@
+{
+  "name": "整句连读_s29",
+  "text": "第一次上课不要求自带相机，老师先讲光线和构图。",
+  "role": "A",
+  "seed": 29,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 7.28,
+  "sha256": "5c686afbca986b39e4c77a887251493a9b43623f4174e7651b79f40630d8836e",
+  "status": "generated"
+}

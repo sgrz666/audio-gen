@@ -1,0 +1,24 @@
+{
+  "case_sha256": "967aaf2f862a7eea71507f18d6a50695a57593985d444f138f89c020b29d1971",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "attempts": 36,
+  "attention": "sdpa",
+  "device": "cuda:0",
+  "dtype": "bfloat16",
+  "streaming": false,
+  "compile": false,
+  "code_revision": "4e7cc91545ad5ecd368d7726129cefb41fc6e1d7",
+  "condition": "fixed built-in speaker 1",
+  "generation": {
+    "speaker_id": 1,
+    "lang": "Chinese",
+    "temperature": 0.9,
+    "topk": 10,
+    "max_audio_length_ms": 40000
+  },
+  "boundary": "Native diagnostic only; not matched identity or streaming performance; SDPA alternative is separately labelled."
+}

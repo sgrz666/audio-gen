@@ -1,0 +1,12 @@
+{
+  "name": "L3Q2_1_A_s17",
+  "text": "通知上写的是星期五下午，班长刚才说改到星期六上午了。",
+  "role": "A",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 7.36,
+  "sha256": "55686942c2150bf20ed26b6ecff24494a75b9224e0d71dc36d781c0946e2e7d3",
+  "status": "generated"
+}

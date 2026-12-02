@@ -1,0 +1,282 @@
+{
+  "plan_sha256": "455a5cc402bc006e86403c95367061c90f6791ec611bac2f2c2dc07a8f2bd742",
+  "output": "D:\\keti\\hh_2\\demand\\app\\examples\\ming_abc\\改后卷.wav",
+  "sha256": "1eef111a837d4d5be0a1af75b99b369249038a267888c60ab7286b5196c18fe7",
+  "frames": 5919360,
+  "sample_rate": 48000,
+  "duration_seconds": 123.32,
+  "timeline": [
+    {
+      "type": "audio",
+      "key": "52570cc9d8fe1db88e8c61fdff8146fed1bf7743d633c7522b8d15a04f246578",
+      "location": "听力/prompt",
+      "play": 1,
+      "kind": "prompt",
+      "start_frame": 0,
+      "frames": 360960
+    },
+    {
+      "type": "silence",
+      "milliseconds": 1000,
+      "reason": "prompt_gap",
+      "start_frame": 360960,
+      "frames": 48000
+    },
+    {
+      "type": "audio",
+      "key": "1f98f5e3a54e9ae5e240321f4ff4714fbfffd57342a291922e71266729649aa6",
+      "location": "听力/1/1",
+      "play": 1,
+      "kind": "question",
+      "start_frame": 408960,
+      "frames": 430080
+    },
+    {
+      "type": "silence",
+      "milliseconds": 400,
+      "reason": "turn_gap",
+      "start_frame": 839040,
+      "frames": 19200
+    },
+    {
+      "type": "audio",
+      "key": "42e20dc4283d05bf333f963ec3e056da79750e07f834cfc63e3ee19740f3c7d8",
+      "location": "听力/1/2",
+      "play": 1,
+      "kind": "question",
+      "start_frame": 858240,
+      "frames": 687360
+    },
+    {
+      "type": "silence",
+      "milliseconds": 400,
+      "reason": "turn_gap",
+      "start_frame": 1545600,
+      "frames": 19200
+    },
+    {
+      "type": "audio",
+      "key": "0c508f31cd6ae940dfc69f289373358ce963083fe94739aacf321b9595dda951",
+      "location": "听力/1/3",
+      "play": 1,
+      "kind": "question",
+      "start_frame": 1564800,
+      "frames": 372480
+    },
+    {
+      "type": "silence",
+      "milliseconds": 2000,
+      "reason": "repeat_gap",
+      "start_frame": 1937280,
+      "frames": 96000
+    },
+    {
+      "type": "audio",
+      "key": "1f98f5e3a54e9ae5e240321f4ff4714fbfffd57342a291922e71266729649aa6",
+      "location": "听力/1/1",
+      "play": 2,
+      "kind": "question",
+      "start_frame": 2033280,
+      "frames": 430080
+    },
+    {
+      "type": "silence",
+      "milliseconds": 400,
+      "reason": "turn_gap",
+      "start_frame": 2463360,
+      "frames": 19200
+    },
+    {
+      "type": "audio",
+      "key": "42e20dc4283d05bf333f963ec3e056da79750e07f834cfc63e3ee19740f3c7d8",
+      "location": "听力/1/2",
+      "play": 2,
+      "kind": "question",
+      "start_frame": 2482560,
+      "frames": 687360
+    },
+    {
+      "type": "silence",
+      "milliseconds": 400,
+      "reason": "turn_gap",
+      "start_frame": 3169920,
+      "frames": 19200
+    },
+    {
+      "type": "audio",
+      "key": "0c508f31cd6ae940dfc69f289373358ce963083fe94739aacf321b9595dda951",
+      "location": "听力/1/3",
+      "play": 2,
+      "kind": "question",
+      "start_frame": 3189120,
+      "frames": 372480
+    },
+    {
+      "type": "silence",
+      "milliseconds": 3000,
+      "reason": "question_gap",
+      "start_frame": 3561600,
+      "frames": 144000
+    },
+    {
+      "type": "audio",
+      "key": "7812720e28d32edbced5eb5dc2f9f665ee64cbf41e01e9b6afda727a1bfa21c6",
+      "location": "听力/2/1",
+      "play": 1,
+      "kind": "question",
+      "start_frame": 3705600,
+      "frames": 986880
+    },
+    {
+      "type": "silence",
+      "milliseconds": 2000,
+      "reason": "repeat_gap",
+      "start_frame": 4692480,
+      "frames": 96000
+    },
+    {
+      "type": "audio",
+      "key": "7812720e28d32edbced5eb5dc2f9f665ee64cbf41e01e9b6afda727a1bfa21c6",
+      "location": "听力/2/1",
+      "play": 2,
+      "kind": "question",
+      "start_frame": 4788480,
+      "frames": 986880
+    },
+    {
+      "type": "silence",
+      "milliseconds": 3000,
+      "reason": "question_gap",
+      "start_frame": 5775360,
+      "frames": 144000
+    }
+  ],
+  "audio_sources": {
+    "52570cc9d8fe1db88e8c61fdff8146fed1bf7743d633c7522b8d15a04f246578": {
+      "path": "D:\\keti\\hh_2\\demand\\app\\examples\\ming_abc\\48k\\a3701a6148df628fd7b696aebcd6ee4c597a2029332c9df4e26d78f4b8cd5a28.wav",
+      "sha256": "ccb2b611f5de7307428e28285ac0ed116f6d7a47bde07c0f28b3711ac3d56634",
+      "source_sha256": "a3701a6148df628fd7b696aebcd6ee4c597a2029332c9df4e26d78f4b8cd5a28",
+      "source": "app\\examples\\ming_abc\\提示.wav",
+      "request": {
+        "text": "请听下面的对话和通知。每道题播放两遍，请留意人物的安排和集合的时间。",
+        "voice": "C",
+        "model": {
+          "name": "Ming-3.0-tts-0.5b",
+          "revision": "project-local-ABC",
+          "adapter_sha256": {
+            "A": "9be91bfd14278372dfd78457c0d13a96f096fd1bd17cbbdc06bf0f1cf1012a4b",
+            "B": "d8ae04dc2df63ce889d0a1eac0c4eb30c4802314f1a07ffb006079b868470a96",
+            "C": "15ddb47654b58e5e34b16781a750fb8eee54b1e4f5f21933d012482e4890fd5e"
+          }
+        },
+        "controls": {
+          "seed": 17,
+          "MAX_CACHE_LEN": 768,
+          "prompt_terminal_punctuation": true
+        }
+      },
+      "frames": 360960
+    },
+    "1f98f5e3a54e9ae5e240321f4ff4714fbfffd57342a291922e71266729649aa6": {
+      "path": "D:\\keti\\hh_2\\demand\\app\\examples\\ming_abc\\48k\\d81179c7d421a9b67c79ca3391ae31715f61c0dbea9fb93528c36ea628959ed6.wav",
+      "sha256": "0578f0b5eb1ff5f1af55eb44991126dbca60ae6db93286cf5e84e9be1baab682",
+      "source_sha256": "d81179c7d421a9b67c79ca3391ae31715f61c0dbea9fb93528c36ea628959ed6",
+      "source": "research\\public_hsk\\整段留出验证\\对话1.wav",
+      "request": {
+        "text": "喂，我刚到车站。你上次说的那家书店，是从东门出去以后向左转吗？",
+        "voice": "A",
+        "model": {
+          "name": "Ming-3.0-tts-0.5b",
+          "revision": "project-local-ABC",
+          "adapter_sha256": {
+            "A": "9be91bfd14278372dfd78457c0d13a96f096fd1bd17cbbdc06bf0f1cf1012a4b",
+            "B": "d8ae04dc2df63ce889d0a1eac0c4eb30c4802314f1a07ffb006079b868470a96",
+            "C": "15ddb47654b58e5e34b16781a750fb8eee54b1e4f5f21933d012482e4890fd5e"
+          }
+        },
+        "controls": {
+          "seed": 17,
+          "MAX_CACHE_LEN": 512,
+          "prompt_terminal_punctuation": true
+        }
+      },
+      "frames": 430080
+    },
+    "42e20dc4283d05bf333f963ec3e056da79750e07f834cfc63e3ee19740f3c7d8": {
+      "path": "D:\\keti\\hh_2\\demand\\app\\examples\\ming_abc\\48k\\7fb1c4fda8594d01fcfa254220eeef6565de500e562f4148b7bebf00277f210f.wav",
+      "sha256": "1379fa0d11942d898ca8242b19a94838090cf4b0431750194bbee1ed359da451",
+      "source_sha256": "7fb1c4fda8594d01fcfa254220eeef6565de500e562f4148b7bebf00277f210f",
+      "source": "research\\public_hsk\\整段留出验证\\对话2.wav",
+      "request": {
+        "text": "以前是这样走，可这几天东门正在修路。你从南门出来，过了邮局再往前走，在第二个路口右转，就能看到书店的蓝色招牌。",
+        "voice": "B",
+        "model": {
+          "name": "Ming-3.0-tts-0.5b",
+          "revision": "project-local-ABC",
+          "adapter_sha256": {
+            "A": "9be91bfd14278372dfd78457c0d13a96f096fd1bd17cbbdc06bf0f1cf1012a4b",
+            "B": "d8ae04dc2df63ce889d0a1eac0c4eb30c4802314f1a07ffb006079b868470a96",
+            "C": "15ddb47654b58e5e34b16781a750fb8eee54b1e4f5f21933d012482e4890fd5e"
+          }
+        },
+        "controls": {
+          "seed": 17,
+          "MAX_CACHE_LEN": 512,
+          "prompt_terminal_punctuation": true
+        }
+      },
+      "frames": 687360
+    },
+    "0c508f31cd6ae940dfc69f289373358ce963083fe94739aacf321b9595dda951": {
+      "path": "D:\\keti\\hh_2\\demand\\app\\examples\\ming_abc\\48k\\af53c50fc8804708d27a25bb61d3c99dabd33080b626fb78a58efcdaa88bd00a.wav",
+      "sha256": "8b7c6bde35c1e491db3d46c52ef851afa642ab3ed1723c12ba5b75c6b652e5a7",
+      "source_sha256": "af53c50fc8804708d27a25bb61d3c99dabd33080b626fb78a58efcdaa88bd00a",
+      "source": "app\\examples\\ming_abc\\改句.wav",
+      "request": {
+        "text": "好，我取完书就过去。你先到的话，请在收银台旁边等我。",
+        "voice": "A",
+        "model": {
+          "name": "Ming-3.0-tts-0.5b",
+          "revision": "project-local-ABC",
+          "adapter_sha256": {
+            "A": "9be91bfd14278372dfd78457c0d13a96f096fd1bd17cbbdc06bf0f1cf1012a4b",
+            "B": "d8ae04dc2df63ce889d0a1eac0c4eb30c4802314f1a07ffb006079b868470a96",
+            "C": "15ddb47654b58e5e34b16781a750fb8eee54b1e4f5f21933d012482e4890fd5e"
+          }
+        },
+        "controls": {
+          "seed": 17,
+          "MAX_CACHE_LEN": 768,
+          "prompt_terminal_punctuation": true
+        }
+      },
+      "frames": 372480
+    },
+    "7812720e28d32edbced5eb5dc2f9f665ee64cbf41e01e9b6afda727a1bfa21c6": {
+      "path": "D:\\keti\\hh_2\\demand\\app\\examples\\ming_abc\\48k\\b91f2a4e52f3c07da377c82b26461ec914f8ebe3433620611e77c1a58a4c351d.wav",
+      "sha256": "5ef14e8758f3ca0f5562f3e25bdf32e0c0ad4a77364dda0a8bcf0b8abc2a520c",
+      "source_sha256": "b91f2a4e52f3c07da377c82b26461ec914f8ebe3433620611e77c1a58a4c351d",
+      "source": "app\\examples\\ming_abc\\C长段.wav",
+      "request": {
+        "text": "各位同学，原定星期五下午举行的校园参观活动改在星期六上午。请大家九点以前到学校南门集合，记得带上学生证。如果当天遇到大雨，老师会在早上七点以前发消息通知大家。没有收到消息的同学，请按原定地点集合。",
+        "voice": "C",
+        "model": {
+          "name": "Ming-3.0-tts-0.5b",
+          "revision": "project-local-ABC",
+          "adapter_sha256": {
+            "A": "9be91bfd14278372dfd78457c0d13a96f096fd1bd17cbbdc06bf0f1cf1012a4b",
+            "B": "d8ae04dc2df63ce889d0a1eac0c4eb30c4802314f1a07ffb006079b868470a96",
+            "C": "15ddb47654b58e5e34b16781a750fb8eee54b1e4f5f21933d012482e4890fd5e"
+          }
+        },
+        "controls": {
+          "seed": 17,
+          "MAX_CACHE_LEN": 768,
+          "prompt_terminal_punctuation": true
+        }
+      },
+      "frames": 986880
+    }
+  },
+  "quality_approval": "pending"
+}

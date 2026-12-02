@@ -1,0 +1,1 @@
+{"role": "B", "text": "谢谢爸爸我早就想换一辆新自行车了", "device": "cuda", "seed": 17, "reference": "HSK5-3_Q13_U02", "cache_limit": 768, "steps": {"available": 589, "used": 53}, "budget_reached": false, "sha256": "5bac88d3b5da339bcdd9ebdf1de980843de7d1f3c255c94a0d391ae631513bb6"}

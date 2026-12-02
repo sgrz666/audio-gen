@@ -1,0 +1,6 @@
+{
+  "time": "2026-11-29T15:44:07.192839+08:00",
+  "port": 51616,
+  "consecutive_refusals": 3,
+  "scope": "SSH endpoint; console billing not queried"
+}

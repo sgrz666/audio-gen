@@ -1,0 +1,1 @@
+{"role": "A", "text": "上下五千年是介绍中国历史的很有意思", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 584, "used": 68}, "budget_reached": false, "sha256": "d1089368ca2fd65e17feb416d47c775a6ac6ae8c0715e6cf9fba2ae7639191ac"}

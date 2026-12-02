@@ -1,0 +1,12 @@
+{
+  "name": "A_09_材料_s43",
+  "text": "摄影课程。第一次上课不要求自带相机，老师先讲光线和构图。第二次到公园练习，届时每组三人共用一台相机，最后一起挑选照片。",
+  "role": "A",
+  "seed": 43,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 17.6,
+  "sha256": "cfa50ede5c5565d22fa9e8399b97b39f2d38983c08af99ef5e1b8ecc831fb8f1",
+  "status": "generated"
+}

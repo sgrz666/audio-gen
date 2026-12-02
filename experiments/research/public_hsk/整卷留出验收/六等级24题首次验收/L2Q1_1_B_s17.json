@@ -1,0 +1,12 @@
+{
+  "name": "L2Q1_1_B_s17",
+  "text": "小李平时七点起床，今天八点才起床。",
+  "role": "B",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 4.72,
+  "sha256": "496636b5feda7679c83f9d5cdd263908cff7af0122d8cbbfb6834b71013eebdd",
+  "status": "generated"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "B_NEG1_s17",
+  "case": "NEG1",
+  "role": "B",
+  "text": "这次活动不要求提前报名，到场后登记就可以。",
+  "adapter": true,
+  "cfg": 2.0,
+  "seed": 17,
+  "group": "new_context",
+  "device": "cuda:0",
+  "reference": "HSK5-3_Q13_U02",
+  "prompt_text": "这个演员把小说里的人物演活了简直跟我心目中的女主角一模一样。",
+  "cache": 1024,
+  "sigma": 0.25,
+  "temperature": 0.0,
+  "raw_text": true,
+  "trim_silence": false,
+  "max_decode_steps": 1000,
+  "status": "generated",
+  "seconds": 5.52,
+  "sha256": "d0250d8a3479f22f93408a918051ed3ad305589488e39e0a7c9500fdc796976e",
+  "elapsed_seconds": 8.797000000000025,
+  "steps": {
+    "available": 843,
+    "used": 69
+  }
+}

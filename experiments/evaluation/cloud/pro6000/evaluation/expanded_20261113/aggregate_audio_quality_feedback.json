@@ -1,0 +1,17 @@
+{
+  "scope": "User aggregate listening feedback; exact model/case attribution not supplied, do not distribute labels to all samples.",
+  "user_text": "我不知道这个人本来就是这个声音，还是声音发生了变化，之前本机Ming的那个人读的很好。这个人的声音听起来非常不自然，而且多个模型多个句子有杂音、颤音、变调和截断 。",
+  "dimensions": [
+    "unnatural_voice",
+    "noise",
+    "tremor",
+    "pitch_instability",
+    "abrupt_truncation"
+  ],
+  "status": "aggregate_user_report; root cause unresolved",
+  "reference_audio_sha256": "254c009cd6bd2cc40ab5610550884702eb21a530d825a216a6c141d1a63969f5",
+  "reference_review_status": "user_listened: no audible problem reported",
+  "gpu_restarted": false,
+  "followup_user_text": "这个声音没有问题。Ming模型杂音比较明显。",
+  "interpretation": "Reference audio perceived normal; Ming synthesis noise reported. Does not establish which model component or runtime causes noise."
+}

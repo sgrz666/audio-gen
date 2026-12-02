@@ -1,0 +1,1 @@
+{"role": "B", "text": "我再玩五分钟就睡", "device": "cuda", "seed": 17, "reference": "HSK5-3_Q13_U02", "cache_limit": 768, "steps": {"available": 593, "used": 32}, "budget_reached": false, "sha256": "dfd8b20c5a24293408ce9738b38cdeaadfbc8937459ef81d3ec019dc4055b94c"}

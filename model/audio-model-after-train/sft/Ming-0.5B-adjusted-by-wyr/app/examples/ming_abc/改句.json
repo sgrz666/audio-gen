@@ -1,0 +1,13 @@
+{
+  "role": "A",
+  "text": "好，我取完书就过去。你先到的话，请在收银台旁边等我。",
+  "seed": 17,
+  "reference": "HSK4-1_Q01_U03",
+  "cache_limit": 768,
+  "steps": {
+    "available": 572,
+    "used": 97
+  },
+  "budget_reached": false,
+  "sha256": "af53c50fc8804708d27a25bb61d3c99dabd33080b626fb78a58efcdaa88bd00a"
+}

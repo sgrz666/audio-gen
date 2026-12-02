@@ -1,0 +1,12 @@
+{
+  "name": "邀求_s29",
+  "text": "第一次上课不邀求自带相机，老师先讲光线和构图。",
+  "role": "A",
+  "seed": 29,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 7.28,
+  "sha256": "604817c1dde53d5fb257eff80f6991588151020ac0a8871960bf837c7bc6cf9d",
+  "status": "generated"
+}

@@ -1,0 +1,7 @@
+{
+  "source_sha256": "fd5eaf530fb68c2bb98bcc4c4124ab17bc89f7523da1bbca9747deafeb1a51e0",
+  "original_records": 38,
+  "unique_audio_case_seed": 33,
+  "duplicates_removed": 5,
+  "reason": "Overlapping CPU collectors during handoff; identical audio hash and transcript; raw records preserved"
+}

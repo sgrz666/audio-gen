@@ -1,0 +1,11 @@
+{
+  "name": "C_03_设问选项",
+  "text": "第3题。请问，参观时需要带什么？甲，学生证。乙，借书卡。丙，火车票。",
+  "role": "C",
+  "seed": 17,
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 8.56,
+  "sha256": "ac99a50adcad9c3bdc05eb9208b1a0f77e11ff25ea572103ad3f2b1ac7a3ae13",
+  "status": "generated"
+}

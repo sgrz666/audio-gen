@@ -1,0 +1,1874 @@
+[
+  {
+    "key": "s001",
+    "questions": [
+      1
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 0.0,
+    "role": "B",
+    "text": "西瓜切好了，要不要尝一块？"
+  },
+  {
+    "key": "s002",
+    "questions": [
+      1
+    ],
+    "repeat": 1,
+    "pause": 2.0,
+    "start": 3.5,
+    "role": "A",
+    "text": "给我小一点的吧，剩下的放回冰箱。"
+  },
+  {
+    "key": "s001",
+    "questions": [
+      1
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 10.2,
+    "role": "B",
+    "text": "西瓜切好了，要不要尝一块？"
+  },
+  {
+    "key": "s002",
+    "questions": [
+      1
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 13.7,
+    "role": "A",
+    "text": "给我小一点的吧，剩下的放回冰箱。"
+  },
+  {
+    "key": "s003",
+    "questions": [
+      2
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 23.4,
+    "role": "A",
+    "text": "刚才我叫你，你怎么没听见？"
+  },
+  {
+    "key": "s004",
+    "questions": [
+      2
+    ],
+    "repeat": 1,
+    "pause": 1.9,
+    "start": 27.6,
+    "role": "B",
+    "text": "我戴着耳机听歌呢，才看见你。"
+  },
+  {
+    "key": "s003",
+    "questions": [
+      2
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 32.7,
+    "role": "A",
+    "text": "刚才我叫你，你怎么没听见？"
+  },
+  {
+    "key": "s004",
+    "questions": [
+      2
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 36.9,
+    "role": "B",
+    "text": "我戴着耳机听歌呢，才看见你。"
+  },
+  {
+    "key": "s005",
+    "questions": [
+      3
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 45.1,
+    "role": "B",
+    "text": "蓝衬衫和白衬衫，你喜欢哪件？"
+  },
+  {
+    "key": "s006",
+    "questions": [
+      3
+    ],
+    "repeat": 1,
+    "pause": 1.86,
+    "start": 49.1,
+    "role": "A",
+    "text": "把蓝的拿过来，我先试试大小。"
+  },
+  {
+    "key": "s005",
+    "questions": [
+      3
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 54.66,
+    "role": "B",
+    "text": "蓝衬衫和白衬衫，你喜欢哪件？"
+  },
+  {
+    "key": "s006",
+    "questions": [
+      3
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 58.66,
+    "role": "A",
+    "text": "把蓝的拿过来，我先试试大小。"
+  },
+  {
+    "key": "s007",
+    "questions": [
+      4
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 67.36,
+    "role": "A",
+    "text": "回老家的高铁票买到了吗？"
+  },
+  {
+    "key": "s008",
+    "questions": [
+      4
+    ],
+    "repeat": 1,
+    "pause": 2.0,
+    "start": 71.36,
+    "role": "B",
+    "text": "买到了，周六一早从南站出发。"
+  },
+  {
+    "key": "s007",
+    "questions": [
+      4
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 77.16,
+    "role": "A",
+    "text": "回老家的高铁票买到了吗？"
+  },
+  {
+    "key": "s008",
+    "questions": [
+      4
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 81.16,
+    "role": "B",
+    "text": "买到了，周六一早从南站出发。"
+  },
+  {
+    "key": "s009",
+    "questions": [
+      5
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 89.96,
+    "role": "B",
+    "text": "你脸这么红，量过体温了吗？"
+  },
+  {
+    "key": "s010",
+    "questions": [
+      5
+    ],
+    "repeat": 1,
+    "pause": 1.94,
+    "start": 93.56,
+    "role": "A",
+    "text": "刚量过，有点发烧，我今天想在家休息。"
+  },
+  {
+    "key": "s009",
+    "questions": [
+      5
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 100.8,
+    "role": "B",
+    "text": "你脸这么红，量过体温了吗？"
+  },
+  {
+    "key": "s010",
+    "questions": [
+      5
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 104.4,
+    "role": "A",
+    "text": "刚量过，有点发烧，我今天想在家休息。"
+  },
+  {
+    "key": "s011",
+    "questions": [
+      6
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 114.7,
+    "role": "A",
+    "text": "你看见熊猫了吗？竹子旁边没有啊。"
+  },
+  {
+    "key": "s012",
+    "questions": [
+      6
+    ],
+    "repeat": 1,
+    "pause": 1.94,
+    "start": 119.5,
+    "role": "B",
+    "text": "抬头看，那只大的正在树上呢。"
+  },
+  {
+    "key": "s011",
+    "questions": [
+      6
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 125.14,
+    "role": "A",
+    "text": "你看见熊猫了吗？竹子旁边没有啊。"
+  },
+  {
+    "key": "s012",
+    "questions": [
+      6
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 129.94,
+    "role": "B",
+    "text": "抬头看，那只大的正在树上呢。"
+  },
+  {
+    "key": "s013",
+    "questions": [
+      7
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 138.64,
+    "role": "B",
+    "text": "雨越下越大了，咱们等一会儿再走吧。"
+  },
+  {
+    "key": "s014",
+    "questions": [
+      7
+    ],
+    "repeat": 1,
+    "pause": 1.86,
+    "start": 143.64,
+    "role": "A",
+    "text": "我带了把大伞，两个人一起走也行。"
+  },
+  {
+    "key": "s013",
+    "questions": [
+      7
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 149.9,
+    "role": "B",
+    "text": "雨越下越大了，咱们等一会儿再走吧。"
+  },
+  {
+    "key": "s014",
+    "questions": [
+      7
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 154.9,
+    "role": "A",
+    "text": "我带了把大伞，两个人一起走也行。"
+  },
+  {
+    "key": "s015",
+    "questions": [
+      8
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 164.3,
+    "role": "A",
+    "text": "门口那辆自行车是送给我的吗？"
+  },
+  {
+    "key": "s016",
+    "questions": [
+      8
+    ],
+    "repeat": 1,
+    "pause": 1.9,
+    "start": 168.7,
+    "role": "B",
+    "text": "是呀，祝你生日快乐，快出去试试吧。"
+  },
+  {
+    "key": "s015",
+    "questions": [
+      8
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 174.7,
+    "role": "A",
+    "text": "门口那辆自行车是送给我的吗？"
+  },
+  {
+    "key": "s016",
+    "questions": [
+      8
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 179.1,
+    "role": "B",
+    "text": "是呀，祝你生日快乐，快出去试试吧。"
+  },
+  {
+    "key": "s017",
+    "questions": [
+      9
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 188.2,
+    "role": "B",
+    "text": "我点的晚饭送到哪儿了？"
+  },
+  {
+    "key": "s018",
+    "questions": [
+      9
+    ],
+    "repeat": 1,
+    "pause": 1.86,
+    "start": 191.1,
+    "role": "A",
+    "text": "我就在您家楼下，麻烦您开一下门。"
+  },
+  {
+    "key": "s017",
+    "questions": [
+      9
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 197.66,
+    "role": "B",
+    "text": "我点的晚饭送到哪儿了？"
+  },
+  {
+    "key": "s018",
+    "questions": [
+      9
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 200.56,
+    "role": "A",
+    "text": "我就在您家楼下，麻烦您开一下门。"
+  },
+  {
+    "key": "s019",
+    "questions": [
+      10
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 210.26,
+    "role": "A",
+    "text": "这儿太暗，我看不清书上的字。"
+  },
+  {
+    "key": "s020",
+    "questions": [
+      10
+    ],
+    "repeat": 1,
+    "pause": 1.9,
+    "start": 214.36,
+    "role": "B",
+    "text": "我把沙发旁边那盏灯打开吧。"
+  },
+  {
+    "key": "s019",
+    "questions": [
+      10
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 219.06,
+    "role": "A",
+    "text": "这儿太暗，我看不清书上的字。"
+  },
+  {
+    "key": "s020",
+    "questions": [
+      10
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 223.16,
+    "role": "B",
+    "text": "我把沙发旁边那盏灯打开吧。"
+  },
+  {
+    "key": "s021",
+    "questions": [
+      11
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 230.96,
+    "role": "B",
+    "text": "电影几点开始？我怕下班来不及。"
+  },
+  {
+    "key": "s022",
+    "questions": [
+      11
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 235.36,
+    "role": "A",
+    "text": "原来是六点，现在改到七点半了。"
+  },
+  {
+    "key": "s023",
+    "questions": [
+      11
+    ],
+    "repeat": 1,
+    "pause": 1.96,
+    "start": 240.16,
+    "role": "C",
+    "text": "电影现在几点开始？"
+  },
+  {
+    "key": "s021",
+    "questions": [
+      11
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 244.22,
+    "role": "B",
+    "text": "电影几点开始？我怕下班来不及。"
+  },
+  {
+    "key": "s022",
+    "questions": [
+      11
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 248.62,
+    "role": "A",
+    "text": "原来是六点，现在改到七点半了。"
+  },
+  {
+    "key": "s023",
+    "questions": [
+      11
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 253.42,
+    "role": "C",
+    "text": "电影现在几点开始？"
+  },
+  {
+    "key": "s024",
+    "questions": [
+      12
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 260.52,
+    "role": "A",
+    "text": "我找不到钥匙，你在桌上见过吗？"
+  },
+  {
+    "key": "s025",
+    "questions": [
+      12
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 264.92,
+    "role": "B",
+    "text": "刚才我把它放在门边的小盒子里了。"
+  },
+  {
+    "key": "s026",
+    "questions": [
+      12
+    ],
+    "repeat": 1,
+    "pause": 1.9,
+    "start": 268.92,
+    "role": "C",
+    "text": "钥匙在哪里？"
+  },
+  {
+    "key": "s024",
+    "questions": [
+      12
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 272.22,
+    "role": "A",
+    "text": "我找不到钥匙，你在桌上见过吗？"
+  },
+  {
+    "key": "s025",
+    "questions": [
+      12
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 276.62,
+    "role": "B",
+    "text": "刚才我把它放在门边的小盒子里了。"
+  },
+  {
+    "key": "s026",
+    "questions": [
+      12
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 280.62,
+    "role": "C",
+    "text": "钥匙在哪里？"
+  },
+  {
+    "key": "s027",
+    "questions": [
+      13
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 287.02,
+    "role": "B",
+    "text": "新来的同学也得带照片吗？"
+  },
+  {
+    "key": "s028",
+    "questions": [
+      13
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 290.22,
+    "role": "A",
+    "text": "这次报名不要求照片，带学生证就行。"
+  },
+  {
+    "key": "s029",
+    "questions": [
+      13
+    ],
+    "repeat": 1,
+    "pause": 1.82,
+    "start": 295.62,
+    "role": "C",
+    "text": "报名要带什么？"
+  },
+  {
+    "key": "s027",
+    "questions": [
+      13
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 299.24,
+    "role": "B",
+    "text": "新来的同学也得带照片吗？"
+  },
+  {
+    "key": "s028",
+    "questions": [
+      13
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 302.44,
+    "role": "A",
+    "text": "这次报名不要求照片，带学生证就行。"
+  },
+  {
+    "key": "s029",
+    "questions": [
+      13
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 307.84,
+    "role": "C",
+    "text": "报名要带什么？"
+  },
+  {
+    "key": "s030",
+    "questions": [
+      14
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 314.64,
+    "role": "A",
+    "text": "我想买这双鞋，可是有点小。"
+  },
+  {
+    "key": "s031",
+    "questions": [
+      14
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 319.34,
+    "role": "B",
+    "text": "您试试大一号的，颜色还是一样的。"
+  },
+  {
+    "key": "s032",
+    "questions": [
+      14
+    ],
+    "repeat": 1,
+    "pause": 1.96,
+    "start": 324.14,
+    "role": "C",
+    "text": "顾客想换什么？"
+  },
+  {
+    "key": "s030",
+    "questions": [
+      14
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 327.8,
+    "role": "A",
+    "text": "我想买这双鞋，可是有点小。"
+  },
+  {
+    "key": "s031",
+    "questions": [
+      14
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 332.5,
+    "role": "B",
+    "text": "您试试大一号的，颜色还是一样的。"
+  },
+  {
+    "key": "s032",
+    "questions": [
+      14
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 337.3,
+    "role": "C",
+    "text": "顾客想换什么？"
+  },
+  {
+    "key": "s033",
+    "questions": [
+      15
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 344.0,
+    "role": "B",
+    "text": "你怎么走着来上班了？"
+  },
+  {
+    "key": "s034",
+    "questions": [
+      15
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 346.7,
+    "role": "A",
+    "text": "我的自行车坏了，家又不远，就走过来了。"
+  },
+  {
+    "key": "s035",
+    "questions": [
+      15
+    ],
+    "repeat": 1,
+    "pause": 1.82,
+    "start": 352.3,
+    "role": "C",
+    "text": "他今天为什么走路？"
+  },
+  {
+    "key": "s033",
+    "questions": [
+      15
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 356.42,
+    "role": "B",
+    "text": "你怎么走着来上班了？"
+  },
+  {
+    "key": "s034",
+    "questions": [
+      15
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 359.12,
+    "role": "A",
+    "text": "我的自行车坏了，家又不远，就走过来了。"
+  },
+  {
+    "key": "s035",
+    "questions": [
+      15
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 364.72,
+    "role": "C",
+    "text": "他今天为什么走路？"
+  },
+  {
+    "key": "s036",
+    "questions": [
+      16
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 372.02,
+    "role": "A",
+    "text": "午饭去楼下吃面吧。"
+  },
+  {
+    "key": "s037",
+    "questions": [
+      16
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 375.22,
+    "role": "B",
+    "text": "我早上吃过面了，中午想吃米饭。"
+  },
+  {
+    "key": "s038",
+    "questions": [
+      16
+    ],
+    "repeat": 1,
+    "pause": 1.84,
+    "start": 379.42,
+    "role": "C",
+    "text": "第二个人中午想吃什么？"
+  },
+  {
+    "key": "s036",
+    "questions": [
+      16
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 383.96,
+    "role": "A",
+    "text": "午饭去楼下吃面吧。"
+  },
+  {
+    "key": "s037",
+    "questions": [
+      16
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 387.16,
+    "role": "B",
+    "text": "我早上吃过面了，中午想吃米饭。"
+  },
+  {
+    "key": "s038",
+    "questions": [
+      16
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 391.36,
+    "role": "C",
+    "text": "第二个人中午想吃什么？"
+  },
+  {
+    "key": "s039",
+    "questions": [
+      17
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 399.06,
+    "role": "B",
+    "text": "这本书今天就得还吗？"
+  },
+  {
+    "key": "s040",
+    "questions": [
+      17
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 401.76,
+    "role": "A",
+    "text": "星期五以前还就行，今天才星期二。"
+  },
+  {
+    "key": "s041",
+    "questions": [
+      17
+    ],
+    "repeat": 1,
+    "pause": 1.8,
+    "start": 407.16,
+    "role": "C",
+    "text": "今天星期几？"
+  },
+  {
+    "key": "s039",
+    "questions": [
+      17
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 410.66,
+    "role": "B",
+    "text": "这本书今天就得还吗？"
+  },
+  {
+    "key": "s040",
+    "questions": [
+      17
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 413.36,
+    "role": "A",
+    "text": "星期五以前还就行，今天才星期二。"
+  },
+  {
+    "key": "s041",
+    "questions": [
+      17
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 418.76,
+    "role": "C",
+    "text": "今天星期几？"
+  },
+  {
+    "key": "s042",
+    "questions": [
+      18
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 425.46,
+    "role": "A",
+    "text": "明天我去机场接你，在哪儿等？"
+  },
+  {
+    "key": "s043",
+    "questions": [
+      18
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 429.86,
+    "role": "B",
+    "text": "我不坐飞机了，你到火车站来吧。"
+  },
+  {
+    "key": "s044",
+    "questions": [
+      18
+    ],
+    "repeat": 1,
+    "pause": 1.88,
+    "start": 433.56,
+    "role": "C",
+    "text": "他们约在哪里见面？"
+  },
+  {
+    "key": "s042",
+    "questions": [
+      18
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 437.44,
+    "role": "A",
+    "text": "明天我去机场接你，在哪儿等？"
+  },
+  {
+    "key": "s043",
+    "questions": [
+      18
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 441.84,
+    "role": "B",
+    "text": "我不坐飞机了，你到火车站来吧。"
+  },
+  {
+    "key": "s044",
+    "questions": [
+      18
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 445.54,
+    "role": "C",
+    "text": "他们约在哪里见面？"
+  },
+  {
+    "key": "s045",
+    "questions": [
+      19
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 452.54,
+    "role": "B",
+    "text": "这件衣服洗完可以放在太阳下面吗？"
+  },
+  {
+    "key": "s046",
+    "questions": [
+      19
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 456.64,
+    "role": "A",
+    "text": "最好挂在房间里，窗户打开就好。"
+  },
+  {
+    "key": "s047",
+    "questions": [
+      19
+    ],
+    "repeat": 1,
+    "pause": 1.88,
+    "start": 462.04,
+    "role": "C",
+    "text": "衣服应该挂在哪里？"
+  },
+  {
+    "key": "s045",
+    "questions": [
+      19
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 466.02,
+    "role": "B",
+    "text": "这件衣服洗完可以放在太阳下面吗？"
+  },
+  {
+    "key": "s046",
+    "questions": [
+      19
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 470.12,
+    "role": "A",
+    "text": "最好挂在房间里，窗户打开就好。"
+  },
+  {
+    "key": "s047",
+    "questions": [
+      19
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 475.52,
+    "role": "C",
+    "text": "衣服应该挂在哪里？"
+  },
+  {
+    "key": "s048",
+    "questions": [
+      20
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 482.62,
+    "role": "A",
+    "text": "你姐姐也参加周末的比赛吗？"
+  },
+  {
+    "key": "s049",
+    "questions": [
+      20
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 487.02,
+    "role": "B",
+    "text": "她腿还没好，只去给我们加油。"
+  },
+  {
+    "key": "s050",
+    "questions": [
+      20
+    ],
+    "repeat": 1,
+    "pause": 1.9,
+    "start": 491.02,
+    "role": "C",
+    "text": "姐姐去做什么？"
+  },
+  {
+    "key": "s048",
+    "questions": [
+      20
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 494.62,
+    "role": "A",
+    "text": "你姐姐也参加周末的比赛吗？"
+  },
+  {
+    "key": "s049",
+    "questions": [
+      20
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 499.02,
+    "role": "B",
+    "text": "她腿还没好，只去给我们加油。"
+  },
+  {
+    "key": "s050",
+    "questions": [
+      20
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 503.02,
+    "role": "C",
+    "text": "姐姐去做什么？"
+  },
+  {
+    "key": "s051",
+    "questions": [
+      21
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 509.72,
+    "role": "B",
+    "text": "昨晚我去了新开的书店，本来只想买地图。"
+  },
+  {
+    "key": "s052",
+    "questions": [
+      21
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 514.82,
+    "role": "A",
+    "text": "后来买到了吗？"
+  },
+  {
+    "key": "s053",
+    "questions": [
+      21
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 517.32,
+    "role": "B",
+    "text": "地图卖完了，我买了一本做菜的书。"
+  },
+  {
+    "key": "s054",
+    "questions": [
+      21
+    ],
+    "repeat": 1,
+    "pause": 1.9,
+    "start": 521.52,
+    "role": "C",
+    "text": "最后买了什么？"
+  },
+  {
+    "key": "s051",
+    "questions": [
+      21
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 525.22,
+    "role": "B",
+    "text": "昨晚我去了新开的书店，本来只想买地图。"
+  },
+  {
+    "key": "s052",
+    "questions": [
+      21
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 530.32,
+    "role": "A",
+    "text": "后来买到了吗？"
+  },
+  {
+    "key": "s053",
+    "questions": [
+      21
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 532.82,
+    "role": "B",
+    "text": "地图卖完了，我买了一本做菜的书。"
+  },
+  {
+    "key": "s054",
+    "questions": [
+      21
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 537.02,
+    "role": "C",
+    "text": "最后买了什么？"
+  },
+  {
+    "key": "s055",
+    "questions": [
+      22
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 543.82,
+    "role": "A",
+    "text": "周六上午我们打球，你能来吗？"
+  },
+  {
+    "key": "s056",
+    "questions": [
+      22
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 548.22,
+    "role": "B",
+    "text": "上午要陪妈妈去医院，下午有空。"
+  },
+  {
+    "key": "s057",
+    "questions": [
+      22
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 552.22,
+    "role": "A",
+    "text": "那就吃过午饭再去，我来订场地。"
+  },
+  {
+    "key": "s058",
+    "questions": [
+      22
+    ],
+    "repeat": 1,
+    "pause": 1.84,
+    "start": 557.32,
+    "role": "C",
+    "text": "他们决定什么时候打球？"
+  },
+  {
+    "key": "s055",
+    "questions": [
+      22
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 561.76,
+    "role": "A",
+    "text": "周六上午我们打球，你能来吗？"
+  },
+  {
+    "key": "s056",
+    "questions": [
+      22
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 566.16,
+    "role": "B",
+    "text": "上午要陪妈妈去医院，下午有空。"
+  },
+  {
+    "key": "s057",
+    "questions": [
+      22
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 570.16,
+    "role": "A",
+    "text": "那就吃过午饭再去，我来订场地。"
+  },
+  {
+    "key": "s058",
+    "questions": [
+      22
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 575.26,
+    "role": "C",
+    "text": "他们决定什么时候打球？"
+  },
+  {
+    "key": "s059",
+    "questions": [
+      23
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 582.86,
+    "role": "B",
+    "text": "你拿了这么多杯子，要开会吗？"
+  },
+  {
+    "key": "s060",
+    "questions": [
+      23
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 586.36,
+    "role": "A",
+    "text": "今天是小李最后一天上班，我们准备一起喝茶。"
+  },
+  {
+    "key": "s061",
+    "questions": [
+      23
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 592.96,
+    "role": "B",
+    "text": "那我再去拿些点心，大家一起吃。"
+  },
+  {
+    "key": "s062",
+    "questions": [
+      23
+    ],
+    "repeat": 1,
+    "pause": 1.84,
+    "start": 596.86,
+    "role": "C",
+    "text": "他们准备为谁聚一聚？"
+  },
+  {
+    "key": "s059",
+    "questions": [
+      23
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 601.1,
+    "role": "B",
+    "text": "你拿了这么多杯子，要开会吗？"
+  },
+  {
+    "key": "s060",
+    "questions": [
+      23
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 604.6,
+    "role": "A",
+    "text": "今天是小李最后一天上班，我们准备一起喝茶。"
+  },
+  {
+    "key": "s061",
+    "questions": [
+      23
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 611.2,
+    "role": "B",
+    "text": "那我再去拿些点心，大家一起吃。"
+  },
+  {
+    "key": "s062",
+    "questions": [
+      23
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 615.1,
+    "role": "C",
+    "text": "他们准备为谁聚一聚？"
+  },
+  {
+    "key": "s063",
+    "questions": [
+      24
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 622.5,
+    "role": "A",
+    "text": "奶奶喜欢什么花？我想送她一盆。"
+  },
+  {
+    "key": "s064",
+    "questions": [
+      24
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 627.3,
+    "role": "B",
+    "text": "她家窗边已经放满了花，她最近倒是想学画画。"
+  },
+  {
+    "key": "s065",
+    "questions": [
+      24
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 632.8,
+    "role": "A",
+    "text": "那我去买一盒彩笔，比送花合适。"
+  },
+  {
+    "key": "s066",
+    "questions": [
+      24
+    ],
+    "repeat": 1,
+    "pause": 2.14,
+    "start": 637.5,
+    "role": "C",
+    "text": "最后决定送什么？"
+  },
+  {
+    "key": "s063",
+    "questions": [
+      24
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 641.94,
+    "role": "A",
+    "text": "奶奶喜欢什么花？我想送她一盆。"
+  },
+  {
+    "key": "s064",
+    "questions": [
+      24
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 646.74,
+    "role": "B",
+    "text": "她家窗边已经放满了花，她最近倒是想学画画。"
+  },
+  {
+    "key": "s065",
+    "questions": [
+      24
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 652.24,
+    "role": "A",
+    "text": "那我去买一盒彩笔，比送花合适。"
+  },
+  {
+    "key": "s066",
+    "questions": [
+      24
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 656.94,
+    "role": "C",
+    "text": "最后决定送什么？"
+  },
+  {
+    "key": "s067",
+    "questions": [
+      25
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 664.24,
+    "role": "B",
+    "text": "昨天我坐错了车，在桥边下来了。"
+  },
+  {
+    "key": "s068",
+    "questions": [
+      25
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 668.34,
+    "role": "A",
+    "text": "后来怎么找到学校的？"
+  },
+  {
+    "key": "s069",
+    "questions": [
+      25
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 671.84,
+    "role": "B",
+    "text": "有位爷爷带我走过桥，指给我看校门。"
+  },
+  {
+    "key": "s070",
+    "questions": [
+      25
+    ],
+    "repeat": 1,
+    "pause": 2.02,
+    "start": 676.64,
+    "role": "C",
+    "text": "谁帮忙找到了学校？"
+  },
+  {
+    "key": "s067",
+    "questions": [
+      25
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 680.96,
+    "role": "B",
+    "text": "昨天我坐错了车，在桥边下来了。"
+  },
+  {
+    "key": "s068",
+    "questions": [
+      25
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 685.06,
+    "role": "A",
+    "text": "后来怎么找到学校的？"
+  },
+  {
+    "key": "s069",
+    "questions": [
+      25
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 688.56,
+    "role": "B",
+    "text": "有位爷爷带我走过桥，指给我看校门。"
+  },
+  {
+    "key": "s070",
+    "questions": [
+      25
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 693.36,
+    "role": "C",
+    "text": "谁帮忙找到了学校？"
+  },
+  {
+    "key": "s071",
+    "questions": [
+      26
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 700.66,
+    "role": "A",
+    "text": "这锅汤你放盐了吗？我尝着很淡。"
+  },
+  {
+    "key": "s072",
+    "questions": [
+      26
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 705.76,
+    "role": "B",
+    "text": "还没有，爸爸吃得淡，我先给他盛一碗。"
+  },
+  {
+    "key": "s073",
+    "questions": [
+      26
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 710.36,
+    "role": "A",
+    "text": "盛完了再放吧，我来拿勺子。"
+  },
+  {
+    "key": "s074",
+    "questions": [
+      26
+    ],
+    "repeat": 1,
+    "pause": 1.86,
+    "start": 714.76,
+    "role": "C",
+    "text": "为什么还没放盐？"
+  },
+  {
+    "key": "s071",
+    "questions": [
+      26
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 718.62,
+    "role": "A",
+    "text": "这锅汤你放盐了吗？我尝着很淡。"
+  },
+  {
+    "key": "s072",
+    "questions": [
+      26
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 723.72,
+    "role": "B",
+    "text": "还没有，爸爸吃得淡，我先给他盛一碗。"
+  },
+  {
+    "key": "s073",
+    "questions": [
+      26
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 728.32,
+    "role": "A",
+    "text": "盛完了再放吧，我来拿勺子。"
+  },
+  {
+    "key": "s074",
+    "questions": [
+      26
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 732.72,
+    "role": "C",
+    "text": "为什么还没放盐？"
+  },
+  {
+    "key": "s075",
+    "questions": [
+      27
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 739.72,
+    "role": "B",
+    "text": "明天我们还在老地方练歌吗？"
+  },
+  {
+    "key": "s076",
+    "questions": [
+      27
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 743.02,
+    "role": "A",
+    "text": "那间教室正在修，老师借到了二楼的小厅。"
+  },
+  {
+    "key": "s077",
+    "questions": [
+      27
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 749.62,
+    "role": "B",
+    "text": "我这就告诉同学们，免得有人走错。"
+  },
+  {
+    "key": "s078",
+    "questions": [
+      27
+    ],
+    "repeat": 1,
+    "pause": 1.98,
+    "start": 753.72,
+    "role": "C",
+    "text": "明天在哪里练歌？"
+  },
+  {
+    "key": "s075",
+    "questions": [
+      27
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 757.8,
+    "role": "B",
+    "text": "明天我们还在老地方练歌吗？"
+  },
+  {
+    "key": "s076",
+    "questions": [
+      27
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 761.1,
+    "role": "A",
+    "text": "那间教室正在修，老师借到了二楼的小厅。"
+  },
+  {
+    "key": "s077",
+    "questions": [
+      27
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 767.7,
+    "role": "B",
+    "text": "我这就告诉同学们，免得有人走错。"
+  },
+  {
+    "key": "s078",
+    "questions": [
+      27
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 771.8,
+    "role": "C",
+    "text": "明天在哪里练歌？"
+  },
+  {
+    "key": "s079",
+    "questions": [
+      28
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 778.9,
+    "role": "A",
+    "text": "你怎么又回来拿雨衣了？"
+  },
+  {
+    "key": "s080",
+    "questions": [
+      28
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 782.4,
+    "role": "B",
+    "text": "楼下已经开始下雨，我还得骑车去寄信。"
+  },
+  {
+    "key": "s081",
+    "questions": [
+      28
+    ],
+    "repeat": 1,
+    "pause": 0.4,
+    "start": 787.2,
+    "role": "A",
+    "text": "路上慢一点，信封记得带上。"
+  },
+  {
+    "key": "s082",
+    "questions": [
+      28
+    ],
+    "repeat": 1,
+    "pause": 1.76,
+    "start": 791.6,
+    "role": "C",
+    "text": "他出门要去做什么？"
+  },
+  {
+    "key": "s079",
+    "questions": [
+      28
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 795.66,
+    "role": "A",
+    "text": "你怎么又回来拿雨衣了？"
+  },
+  {
+    "key": "s080",
+    "questions": [
+      28
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 799.16,
+    "role": "B",
+    "text": "楼下已经开始下雨，我还得骑车去寄信。"
+  },
+  {
+    "key": "s081",
+    "questions": [
+      28
+    ],
+    "repeat": 2,
+    "pause": 0.4,
+    "start": 803.96,
+    "role": "A",
+    "text": "路上慢一点，信封记得带上。"
+  },
+  {
+    "key": "s082",
+    "questions": [
+      28
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 808.36,
+    "role": "C",
+    "text": "他出门要去做什么？"
+  },
+  {
+    "key": "s083",
+    "questions": [
+      29,
+      30
+    ],
+    "repeat": 1,
+    "pause": 5,
+    "start": 815.66,
+    "role": "A",
+    "text": "上个星期，我们班到村里看望一位老师。他退休以后，每周三都给村里的孩子讲故事。那天，他请我们把带来的旧书放在窗边的书架上，说孩子们放学后就能来借。"
+  },
+  {
+    "key": "s084",
+    "questions": [
+      29
+    ],
+    "repeat": 1,
+    "pause": 5,
+    "start": 840.86,
+    "role": "C",
+    "text": "老师每周三给孩子们做什么？"
+  },
+  {
+    "key": "s085",
+    "questions": [
+      30
+    ],
+    "repeat": 1,
+    "pause": 5,
+    "start": 848.76,
+    "role": "C",
+    "text": "我们把旧书放在哪里了？"
+  },
+  {
+    "key": "s083",
+    "questions": [
+      29,
+      30
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 856.16,
+    "role": "A",
+    "text": "上个星期，我们班到村里看望一位老师。他退休以后，每周三都给村里的孩子讲故事。那天，他请我们把带来的旧书放在窗边的书架上，说孩子们放学后就能来借。"
+  },
+  {
+    "key": "s084",
+    "questions": [
+      29
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 881.36,
+    "role": "C",
+    "text": "老师每周三给孩子们做什么？"
+  },
+  {
+    "key": "s085",
+    "questions": [
+      30
+    ],
+    "repeat": 2,
+    "pause": 5,
+    "start": 889.26,
+    "role": "C",
+    "text": "我们把旧书放在哪里了？"
+  }
+]

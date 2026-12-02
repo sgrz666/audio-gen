@@ -1,0 +1,12 @@
+{
+  "name": "L2Q2_2_B_s17",
+  "text": "三十块，两张一共六十块。",
+  "role": "B",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 3.28,
+  "sha256": "537e3188a328dac05a5f6c178a67012ebba9c6e32ab5b2e9d3a0644b734af74c",
+  "status": "generated"
+}

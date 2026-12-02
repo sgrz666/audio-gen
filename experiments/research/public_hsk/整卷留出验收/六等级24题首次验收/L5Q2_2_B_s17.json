@@ -1,0 +1,12 @@
+{
+  "name": "L5Q2_2_B_s17",
+  "text": "只要系统显示提交成功，就不用再跑一趟了。",
+  "role": "B",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 5.12,
+  "sha256": "adefc0bfcd6aabb554d1d0181fb40eb67d3fcdb2ef6252364f504229ed73178f",
+  "status": "generated"
+}

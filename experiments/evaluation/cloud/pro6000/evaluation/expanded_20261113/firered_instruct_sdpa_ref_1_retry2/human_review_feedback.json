@@ -1,0 +1,43 @@
+{
+  "reviewed_clip_count": 3,
+  "all_clips_reviewed": false,
+  "scope": "Targeted discrepancy review, not random sample; content and audio quality separate.",
+  "feedback": [
+    {
+      "case_id": "D044",
+      "seed": 29,
+      "model": "firered",
+      "verdict": "incorrect",
+      "notes_original": "录读为误",
+      "audio_quality_issue_reported": false,
+      "audio_sha256": "843e6921157b38f52bf412a19f15c62e273db0f424b9138d68c624355f98f45e",
+      "source_sha256": "d52db13709ed11859a4ab30effc31b8fe313f14bc048798c7cd011386966e320",
+      "reviewed_at": "2026-11-13T13:26:02.370Z",
+      "description": "用户确认内容错误：录读为误"
+    },
+    {
+      "case_id": "D047",
+      "seed": 29,
+      "model": "firered",
+      "verdict": "incorrect",
+      "notes_original": "漏读了一个明",
+      "audio_quality_issue_reported": false,
+      "audio_sha256": "d117d656847b0fbac2a9c87dea00855540470cfd5a64534e53988da8e189691c",
+      "source_sha256": "d52db13709ed11859a4ab30effc31b8fe313f14bc048798c7cd011386966e320",
+      "reviewed_at": "2026-11-13T13:26:02.370Z",
+      "description": "用户确认内容错误：漏读了一个明"
+    },
+    {
+      "case_id": "D058",
+      "seed": 17,
+      "model": "firered",
+      "verdict": "incorrect",
+      "notes_original": "等读为顶",
+      "audio_quality_issue_reported": false,
+      "audio_sha256": "3ff0edb650ebebb4fb7ca4df4781f71aa12f2b856770bda02d82d13fc72758d4",
+      "source_sha256": "d52db13709ed11859a4ab30effc31b8fe313f14bc048798c7cd011386966e320",
+      "reviewed_at": "2026-11-13T13:26:02.370Z",
+      "description": "用户确认内容错误：等读为顶"
+    }
+  ]
+}

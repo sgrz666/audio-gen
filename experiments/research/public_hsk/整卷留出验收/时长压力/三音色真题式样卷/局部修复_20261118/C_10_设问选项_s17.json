@@ -1,0 +1,12 @@
+{
+  "name": "C_10_设问选项_s17",
+  "text": "第十题。请问，观众应凭什么入场？甲，新发的号码牌。乙，原来的门票。丙，演出节目单。",
+  "role": "C",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 10.0,
+  "sha256": "324ab853d1b19ceea5d8592e7bf81b49adfc2c685d5b200cdc7a112bd268445a",
+  "status": "generated"
+}

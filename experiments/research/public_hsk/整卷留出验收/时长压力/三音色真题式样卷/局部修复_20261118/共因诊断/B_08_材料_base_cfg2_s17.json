@@ -1,0 +1,27 @@
+{
+  "id": "B_08_材料_base_cfg2_s17",
+  "case": "B_08_材料",
+  "role": "B",
+  "text": "食堂供餐。厨房本周更换设备，晚餐提前半小时供应。早餐时间照旧，午餐期间只有东边的窗口开放。设备调试完成后会张贴新的通知。",
+  "adapter": false,
+  "cfg": 2.0,
+  "seed": 17,
+  "group": "mechanism",
+  "device": "cuda:0",
+  "reference": "HSK5-3_Q13_U02",
+  "prompt_text": "这个演员把小说里的人物演活了简直跟我心目中的女主角一模一样。",
+  "cache": 1024,
+  "sigma": 0.25,
+  "temperature": 0.0,
+  "raw_text": true,
+  "trim_silence": false,
+  "max_decode_steps": 1000,
+  "status": "generated",
+  "seconds": 15.28,
+  "sha256": "e876cfcd034b42d414c84ab4372e978d766cdd0df4e27789ecf1779924783c14",
+  "elapsed_seconds": 21.375,
+  "steps": {
+    "available": 819,
+    "used": 191
+  }
+}

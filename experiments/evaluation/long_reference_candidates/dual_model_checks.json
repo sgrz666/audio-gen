@@ -1,0 +1,103 @@
+{
+  "candidates": 9,
+  "within_pairs": 9,
+  "between_pairs": 27,
+  "statistics": {
+    "campplus": {
+      "within_min": 0.9178329706192017,
+      "within_max": 0.9951158761978149,
+      "between_min": 0.48544347286224365,
+      "between_max": 0.7501775026321411,
+      "observed_gap": 0.16765546798706055
+    },
+    "eres2net": {
+      "within_min": 0.7759608359502592,
+      "within_max": 0.992037763407015,
+      "between_min": 0.12930127413333564,
+      "between_max": 0.5483253016525363,
+      "observed_gap": 0.22763553429772287
+    }
+  },
+  "anchor_matches": [
+    {
+      "sample_id": "HSK4-4_Q04_U02",
+      "candidate_cluster": "1",
+      "campplus_nearest_anchor": "MALE",
+      "campplus_similarity": 0.8895812034606934,
+      "eres2net_nearest_anchor": "MALE",
+      "eres2net_similarity": 0.7914099499601193
+    },
+    {
+      "sample_id": "HSK5-4_Q07_U04",
+      "candidate_cluster": "1",
+      "campplus_nearest_anchor": "MALE",
+      "campplus_similarity": 0.889029860496521,
+      "eres2net_nearest_anchor": "MALE",
+      "eres2net_similarity": 0.8167278650678422
+    },
+    {
+      "sample_id": "HSK3-3_Q13_U02",
+      "candidate_cluster": "1",
+      "campplus_nearest_anchor": "MALE",
+      "campplus_similarity": 0.8951326608657837,
+      "eres2net_nearest_anchor": "MALE",
+      "eres2net_similarity": 0.8262253203111414
+    },
+    {
+      "sample_id": "HSK5-3_Q31_U04",
+      "candidate_cluster": "0",
+      "campplus_nearest_anchor": "FEMALE",
+      "campplus_similarity": 0.7024791836738586,
+      "eres2net_nearest_anchor": "FEMALE",
+      "eres2net_similarity": 0.6220394718985309
+    },
+    {
+      "sample_id": "HSK5-2_Q44_U04",
+      "candidate_cluster": "0",
+      "campplus_nearest_anchor": "FEMALE",
+      "campplus_similarity": 0.7039066553115845,
+      "eres2net_nearest_anchor": "FEMALE",
+      "eres2net_similarity": 0.6599388833207154
+    },
+    {
+      "sample_id": "HSK4-4_Q40_U04",
+      "candidate_cluster": "0",
+      "campplus_nearest_anchor": "NARRATOR",
+      "campplus_similarity": 0.7026009559631348,
+      "eres2net_nearest_anchor": "FEMALE",
+      "eres2net_similarity": 0.653322448937059
+    },
+    {
+      "sample_id": "HSK6-3_Q16_U01",
+      "candidate_cluster": "2",
+      "campplus_nearest_anchor": "NARRATOR",
+      "campplus_similarity": 0.851955235004425,
+      "eres2net_nearest_anchor": "NARRATOR",
+      "eres2net_similarity": 0.732235005666729
+    },
+    {
+      "sample_id": "HSK6-2_Q16_U01",
+      "candidate_cluster": "2",
+      "campplus_nearest_anchor": "NARRATOR",
+      "campplus_similarity": 0.8486039638519287,
+      "eres2net_nearest_anchor": "NARRATOR",
+      "eres2net_similarity": 0.7246877088939172
+    },
+    {
+      "sample_id": "HSK6-1_Q16_U01",
+      "candidate_cluster": "2",
+      "campplus_nearest_anchor": "NARRATOR",
+      "campplus_similarity": 0.8444460034370422,
+      "eres2net_nearest_anchor": "NARRATOR",
+      "eres2net_similarity": 0.7332007192863116
+    }
+  ],
+  "anchor_assignment_agreements": 8,
+  "eres2net_model_sha256": "1a331345f04805badbb495c775a6ddffcdd1a732567d5ec8b3d5749e3c7a5e4b",
+  "identity_confirmed": false,
+  "limitations": [
+    "Selected for CAM++ similarity: separation is selection-biased.",
+    "Neither model provides identity ground truth.",
+    "Old anchors are short; reference text remains unverified."
+  ]
+}

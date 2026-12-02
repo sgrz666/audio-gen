@@ -1,0 +1,12 @@
+{
+  "name": "L3Q4_1_A_s17",
+  "text": "你带雨伞了吗？",
+  "role": "A",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 1.92,
+  "sha256": "f33b812670fdabf805def84a987333816c8b1622bb228b924185bb1fcbae6442",
+  "status": "generated"
+}

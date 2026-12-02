@@ -1,0 +1,1 @@
+{"role": "C", "text": "关于那本书可以知道什么", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 590, "used": 31}, "budget_reached": false, "sha256": "02f02c72e576c67f912d1110458d82e1453a187124adc1f173042e85d56c6bcc"}

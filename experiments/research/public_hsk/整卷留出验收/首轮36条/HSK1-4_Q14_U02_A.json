@@ -1,0 +1,13 @@
+{
+  "role": "A",
+  "text": "你的猫有名字吗?",
+  "seed": 17,
+  "reference": "HSK4-1_Q01_U03",
+  "cache_limit": 768,
+  "steps": {
+    "available": 588,
+    "used": 27
+  },
+  "budget_reached": false,
+  "sha256": "1e03aef0f9482f30b837b2500e27817b9c4615fd4809bc66b7010340a594b15c"
+}

@@ -1,0 +1,40 @@
+{
+  "frozen_at": "2026-11-13T00:41:03.061380+08:00",
+  "model": "Ming-3.0-tts-0.5b",
+  "case_sha256": "967aaf2f862a7eea71507f18d6a50695a57593985d444f138f89c020b29d1971",
+  "case_ids": [
+    "D001",
+    "D002",
+    "D011",
+    "D012",
+    "D021",
+    "D022",
+    "D031",
+    "D032",
+    "D041",
+    "D042",
+    "D051",
+    "D052"
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "attempts": 36,
+  "task": "IP",
+  "controls": {
+    "ip": "灵楷"
+  },
+  "use_zero_spk_emb": true,
+  "raw_text": true,
+  "text_normalization": false,
+  "trim_silence": false,
+  "cfg": 2.0,
+  "sigma": 0.25,
+  "temperature": 0.0,
+  "max_decode_steps": 1000,
+  "seed_method": "Python NumPy torch CPU/CUDA seeds before each call",
+  "comparison_boundary": "Native output diagnostic; Ming uses a fixed built-in voice while VoxCPM2 used its default unconditioned voice. Not matched-speaker cloning or isolated architecture comparison. Same frozen raw text, no result-driven reselection.",
+  "local_runtime_deviation": "torch 2.12.0+cu132, torchaudio 2.11.1 versus official 2.6 pins; import passed, inference unverified"
+}

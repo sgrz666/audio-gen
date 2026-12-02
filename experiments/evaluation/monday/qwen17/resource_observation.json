@@ -1,0 +1,35 @@
+{
+  "recorded_at": "2026-11-13T08:49:13.633542+08:00",
+  "observations": [
+    {
+      "gpu_util_percent": 100,
+      "used_memory_MiB": 5817,
+      "temperature_C": 81.91,
+      "context": "Qwen weights downloading; Qwen inference not started"
+    },
+    {
+      "gpu_util_percent": 98,
+      "used_memory_MiB": 10969,
+      "power_W": 70,
+      "temperature_C": 81,
+      "context": "Read-only host nvidia-smi snapshot; WDDM process display incomplete for attribution"
+    }
+  ],
+  "interpretation": "Concurrent GPU activity observed, source not established. No retrospective claim that earlier Vox/Ming timings were affected. Other processes were not stopped.",
+  "controller_replacement": {
+    "old_session": 72607,
+    "old_exit_code": 1,
+    "reason": "Interrupted only our waiting controller before inference to add operational GPU guard",
+    "new_session": 75689,
+    "generation_conditions_changed": false
+  },
+  "download_session": 61639,
+  "guard": {
+    "checks": 3,
+    "interval_seconds": 10,
+    "maximum_util_percent": 10,
+    "maximum_memory_MiB": 4000,
+    "max_wait_seconds": 5400
+  },
+  "inference_started": false
+}

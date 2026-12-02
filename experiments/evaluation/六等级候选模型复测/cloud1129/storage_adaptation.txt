@@ -1,0 +1,8 @@
+4.5G	/root/autodl-fs/hh2/results/experimental_adaptation/voxcpm2
+9.3G	/root/autodl-fs/hh2/results/experimental_adaptation/ming05
+3.1G	/root/autodl-fs/hh2/results/experimental_adaptation/ming05_speed
+136M	/root/autodl-fs/hh2/results/experimental_adaptation/moss4
+74M	/root/autodl-fs/hh2/results/experimental_adaptation/mossrt
+176M	/root/autodl-fs/hh2/results/experimental_adaptation/moss8
+3.5G	/root/autodl-fs/hh2/results/experimental_adaptation/m5
+21G	/root/autodl-fs/hh2/results/experimental_adaptation

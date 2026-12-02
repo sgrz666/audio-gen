@@ -1,0 +1,1 @@
+{"role": "B", "text": "雨越下越大了我没带伞怎么办", "device": "cuda", "seed": 17, "reference": "HSK5-3_Q13_U02", "cache_limit": 768, "steps": {"available": 590, "used": 51}, "budget_reached": false, "sha256": "ffc08ae3d6bcab8a7e2fefddd1932b5f02598b1be4bf0d93b8100a21ef9d4ea2"}

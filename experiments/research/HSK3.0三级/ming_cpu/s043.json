@@ -1,0 +1,1 @@
+{"role": "A", "text": "那我星期六上午去你要和我一起吗", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 583, "used": 56}, "budget_reached": false, "sha256": "dcd7f8b26057b3803359f4c8c3192c54c5c4c46c4ed1b70cd312cde71f551c36"}

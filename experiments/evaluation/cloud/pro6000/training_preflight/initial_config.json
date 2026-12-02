@@ -1,0 +1,28 @@
+{
+  "pretrained_path": "/root/autodl-fs/hh2/models/openbmb__VoxCPM2",
+  "train_manifest": "/root/autodl-fs/hh2/results/voxcpm_training_preflight/engineering_only_manifest.jsonl",
+  "val_manifest": "",
+  "sample_rate": 16000,
+  "out_sample_rate": 48000,
+  "batch_size": 1,
+  "grad_accum_steps": 1,
+  "num_workers": 0,
+  "num_iters": 20,
+  "max_steps": 25,
+  "log_interval": 1,
+  "valid_interval": 1000,
+  "save_interval": 20,
+  "learning_rate": 0.0001,
+  "warmup_steps": 2,
+  "max_grad_norm": 1.0,
+  "save_path": "/root/autodl-fs/hh2/results/voxcpm_training_preflight/checkpoints",
+  "tensorboard": "/root/autodl-fs/hh2/results/voxcpm_training_preflight/logs",
+  "lora": {
+    "enable_lm": true,
+    "enable_dit": true,
+    "enable_proj": false,
+    "r": 32,
+    "alpha": 32,
+    "dropout": 0.0
+  }
+}

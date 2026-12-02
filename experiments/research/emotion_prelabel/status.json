@@ -1,0 +1,9 @@
+{
+  "completed_records": 7046,
+  "planned": 7046,
+  "new_records": 7046,
+  "elapsed_seconds": 577.3947979062796,
+  "processed_audio_seconds": 32558.884687500078,
+  "consecutive_failures": 0,
+  "labels_remain_unverified": true
+}

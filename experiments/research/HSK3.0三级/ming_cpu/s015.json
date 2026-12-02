@@ -1,0 +1,1 @@
+{"role": "A", "text": "生日快乐这是我送你的生日礼物", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 587, "used": 54}, "budget_reached": false, "sha256": "f3de4455ce17ef3b05083bd7e50e07ca3308af2dec823d2116ff2e1f6e279fef"}

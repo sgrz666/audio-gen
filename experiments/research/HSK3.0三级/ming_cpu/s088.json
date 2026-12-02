@@ -1,0 +1,1 @@
+{"role": "C", "text": "HSK 三级听力考试分三部分共三十题", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 584, "used": 60}, "budget_reached": false, "sha256": "b2cb5ed1dc3e1e242b020bea6f926572c2f7fec20833af4d99e237708d185ee6"}

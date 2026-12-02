@@ -1,0 +1,52 @@
+{
+  "utc": "2026-11-13T11:01:28.130860+00:00",
+  "job": null,
+  "status": "queue_complete_no_shutdown",
+  "gpu": "0 %, 0 MiB",
+  "completed_jobs": [
+    {
+      "name": "vox",
+      "exit_code": 0,
+      "generated": 180,
+      "failed": 0,
+      "seconds": 369.7836773246527
+    },
+    {
+      "name": "ming",
+      "exit_code": 0,
+      "generated": 180,
+      "failed": 0,
+      "seconds": 672.5122521966696
+    },
+    {
+      "name": "qwen",
+      "exit_code": 0,
+      "generated": 180,
+      "failed": 0,
+      "seconds": 853.6838993877172
+    },
+    {
+      "name": "moss4",
+      "exit_code": 0,
+      "generated": 180,
+      "failed": 0,
+      "seconds": 442.3912573605776
+    },
+    {
+      "name": "index",
+      "exit_code": 0,
+      "generated": 180,
+      "failed": 0,
+      "seconds": 432.3278369307518
+    },
+    {
+      "name": "firered",
+      "exit_code": 0,
+      "generated": 180,
+      "failed": 0,
+      "seconds": 618.5101601481438
+    }
+  ],
+  "hold_shutdown_until_user_resume": true,
+  "automatic_renewal": false
+}

@@ -1,0 +1,9 @@
+{
+  "slides": 8,
+  "local_links_exist": {
+    "../audit/multireference/disagreements.html": true,
+    "../evaluation/long_reference_candidates/index.html": true,
+    "../evaluation/monday/protocol.json": true
+  },
+  "visual_review": "not_completed_browser_file_protocol_blocked"
+}

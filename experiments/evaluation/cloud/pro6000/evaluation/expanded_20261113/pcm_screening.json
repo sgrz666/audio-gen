@@ -1,0 +1,35 @@
+{
+  "scope": "Exploratory PCM full-scale sample screen. Threshold 0.01% is a review heuristic, not proof of audible clipping. No normalization or original audio changes.",
+  "models": {
+    "vox": {
+      "all_zero_audio": [],
+      "full_scale_fraction_max": 0,
+      "full_scale_gt_0_01_percent_review": []
+    },
+    "ming": {
+      "all_zero_audio": [],
+      "full_scale_fraction_max": 2.2858605807914563e-06,
+      "full_scale_gt_0_01_percent_review": []
+    },
+    "qwen": {
+      "all_zero_audio": [],
+      "full_scale_fraction_max": 0,
+      "full_scale_gt_0_01_percent_review": []
+    },
+    "moss4": {
+      "all_zero_audio": [],
+      "full_scale_fraction_max": 1.736111111111111e-05,
+      "full_scale_gt_0_01_percent_review": []
+    },
+    "index": {
+      "all_zero_audio": [],
+      "full_scale_fraction_max": 6.853070175438596e-05,
+      "full_scale_gt_0_01_percent_review": []
+    },
+    "firered": {
+      "all_zero_audio": [],
+      "full_scale_fraction_max": 0,
+      "full_scale_gt_0_01_percent_review": []
+    }
+  }
+}

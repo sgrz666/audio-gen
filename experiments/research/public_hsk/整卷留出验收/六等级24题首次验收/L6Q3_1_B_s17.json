@@ -1,0 +1,12 @@
+{
+  "name": "L6Q3_1_B_s17",
+  "text": "采访者问，是不是观众越多展览就越成功。策展人回答，如果参观者只在门口拍张照就离开，那么再漂亮的统计数字，也很难说明展品真正引起了思考。",
+  "role": "B",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 17.28,
+  "sha256": "1d02dc4cf8180aedac1ee108a8a0191c498e82e8bfbdb784d2864c11bb84c915",
+  "status": "generated"
+}

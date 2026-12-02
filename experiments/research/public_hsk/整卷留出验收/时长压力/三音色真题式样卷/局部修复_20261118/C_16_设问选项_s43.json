@@ -1,0 +1,12 @@
+{
+  "name": "C_16_设问选项_s43",
+  "text": "第十六题。请问，买过早班票的乘客可以怎样处理？甲，免费改签。乙，另买一张全价票。丙，只能等待明天。",
+  "role": "C",
+  "seed": 43,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 11.52,
+  "sha256": "106aeb0ecc8cde8c47b0acb02b54df038b6dc34e914ba9f427574fbc6d3c360b",
+  "status": "generated"
+}

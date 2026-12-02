@@ -1,0 +1,27 @@
+{
+  "id": "A_09_材料_base_cfg2_s17",
+  "case": "A_09_材料",
+  "role": "A",
+  "text": "摄影课程。第一次上课不要求自带相机，老师先讲光线和构图。第二次到公园练习，届时每组三人共用一台相机，最后一起挑选照片。",
+  "adapter": false,
+  "cfg": 2.0,
+  "seed": 17,
+  "group": "mechanism",
+  "device": "cuda:0",
+  "reference": "HSK4-1_Q01_U03",
+  "prompt_text": "不好意思,房间有点乱,我昨天刚搬过来,还没来得及收拾。",
+  "cache": 1024,
+  "sigma": 0.25,
+  "temperature": 0.0,
+  "raw_text": true,
+  "trim_silence": false,
+  "max_decode_steps": 1000,
+  "status": "generated",
+  "seconds": 17.52,
+  "sha256": "56cea95236e629a1c9c3fbe1bf28ee2e62e4ec5db7ea3921187a767c7982b371",
+  "elapsed_seconds": 39.0630000000001,
+  "steps": {
+    "available": 813,
+    "used": 219
+  }
+}

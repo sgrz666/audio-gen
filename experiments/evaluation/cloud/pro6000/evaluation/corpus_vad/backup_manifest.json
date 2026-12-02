@@ -1,0 +1,37 @@
+[
+  {
+    "path": "evaluation/corpus_vad/config.json",
+    "bytes": 1055,
+    "sha256": "c8c4983987d6068be97c405805db0845dbfee690c7a00874085e2835de65cf4a"
+  },
+  {
+    "path": "evaluation/corpus_vad/status.json",
+    "bytes": 131,
+    "sha256": "5c0157b43f43911ac61edcb86b967ba7115e27268dc5e08f08cc93d5582ff283"
+  },
+  {
+    "path": "evaluation/corpus_vad/completed.json",
+    "bytes": 69,
+    "sha256": "5a559f20894061e22293a3d2a2062ec69100ea631118465b268d71862124174f"
+  },
+  {
+    "path": "evaluation/corpus_vad/integrity_summary.json",
+    "bytes": 107,
+    "sha256": "18ee4f1335dce0c28300c9b2068bee61e2e780deae2e6b553cb937be964d6e0c"
+  },
+  {
+    "path": "evaluation/corpus_vad/vad.jsonl",
+    "bytes": 3190226,
+    "sha256": "849398d326f1909ba64bef63c8ae47130c1f9e147135243f6682c1c712d6aeab"
+  },
+  {
+    "path": "scripts/run_corpus_vad.py",
+    "bytes": 3532,
+    "sha256": "bbee3d793ac061938ba890b8dc11d26631eaf3041ad5986bb8470e9a12eb0b72"
+  },
+  {
+    "path": "logs/corpus_vad.log",
+    "bytes": 10228,
+    "sha256": "b9f00caf105f5afa5aa5049a69e4422dc9549bf0ef2ada85319103d112e8a956"
+  }
+]

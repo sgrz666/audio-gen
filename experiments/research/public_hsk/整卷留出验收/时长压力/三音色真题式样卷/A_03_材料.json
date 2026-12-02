@@ -1,0 +1,12 @@
+{
+  "device": "cpu",
+  "name": "A_03_材料",
+  "text": "校园参观。星期六上午九点在南门集合，大家记得带学生证。如果早晨下大雨，老师会在七点以前发消息，告诉大家新的安排。",
+  "role": "A",
+  "seed": 17,
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 15.84,
+  "sha256": "0289fe3dd5c69cdf39da88c847dd633d180a9421225b8103411d92a56c312ecc",
+  "status": "generated"
+}

@@ -1,0 +1,96 @@
+{
+  "total": 7046,
+  "asr_status": {
+    "normalized_match_unverified": 4512,
+    "difference_needs_review": 2534
+  },
+  "emotion_status": {
+    "predicted_unverified": 7046
+  },
+  "emotion_predictions_unverified": {
+    "中立/neutral": 5732,
+    "恐惧/fearful": 19,
+    "生气/angry": 81,
+    "开心/happy": 556,
+    "难过/sad": 123,
+    "吃惊/surprised": 502,
+    "<unk>": 1,
+    "厌恶/disgusted": 31,
+    "其他/other": 1
+  },
+  "draft_split_records": {
+    "train": 4673,
+    "validation": 1164,
+    "test": 1209
+  },
+  "cross_split_excluded_records": 134,
+  "same_split_exact_audio_excluded_records": 5,
+  "cross_split_near_text_pairs": 8,
+  "training_ready": 0,
+  "identity_confirmed_rows": 0,
+  "candidate_inventory": [
+    {
+      "cluster": "0",
+      "split": "train",
+      "clips_before_manual_review": 141,
+      "minutes_before_manual_review": 12.22691723356009,
+      "asr_match_unverified": 115
+    },
+    {
+      "cluster": "0",
+      "split": "validation",
+      "clips_before_manual_review": 26,
+      "minutes_before_manual_review": 2.1657498110355253,
+      "asr_match_unverified": 23
+    },
+    {
+      "cluster": "0",
+      "split": "test",
+      "clips_before_manual_review": 19,
+      "minutes_before_manual_review": 1.7799501133786848,
+      "asr_match_unverified": 17
+    },
+    {
+      "cluster": "1",
+      "split": "train",
+      "clips_before_manual_review": 825,
+      "minutes_before_manual_review": 86.12002154195011,
+      "asr_match_unverified": 669
+    },
+    {
+      "cluster": "1",
+      "split": "validation",
+      "clips_before_manual_review": 238,
+      "minutes_before_manual_review": 24.154133408919122,
+      "asr_match_unverified": 185
+    },
+    {
+      "cluster": "1",
+      "split": "test",
+      "clips_before_manual_review": 223,
+      "minutes_before_manual_review": 21.75768820861678,
+      "asr_match_unverified": 197
+    },
+    {
+      "cluster": "2",
+      "split": "train",
+      "clips_before_manual_review": 370,
+      "minutes_before_manual_review": 26.12674754346183,
+      "asr_match_unverified": 278
+    },
+    {
+      "cluster": "2",
+      "split": "validation",
+      "clips_before_manual_review": 85,
+      "minutes_before_manual_review": 6.172085789871504,
+      "asr_match_unverified": 66
+    },
+    {
+      "cluster": "2",
+      "split": "test",
+      "clips_before_manual_review": 106,
+      "minutes_before_manual_review": 7.746933484504913,
+      "asr_match_unverified": 87
+    }
+  ]
+}

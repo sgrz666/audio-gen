@@ -1,0 +1,12 @@
+{
+  "name": "L3Q4_2_B_s17",
+  "text": "没有，不过我家离这里很近，可以跑回去。",
+  "role": "B",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 4.64,
+  "sha256": "d2eadb41c6246b42293643a2b648ccba879fc53ab9cc85e03447dde26aab6ad5",
+  "status": "generated"
+}

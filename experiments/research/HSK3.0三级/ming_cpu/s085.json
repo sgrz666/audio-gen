@@ -1,0 +1,1 @@
+{"role": "A", "text": "那个年轻人刚来公司不久，很有工作热情，人也很聪明。", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 579, "used": 86}, "budget_reached": false, "sha256": "ed96bc04915186ee5819bdfb479b51b70f2b7f135c7608ec8cd7ece0c3ddf663"}

@@ -1,0 +1,1 @@
+{"role": "A", "text": "我周末想去银行办一张信用卡", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 587, "used": 54}, "budget_reached": false, "sha256": "787d2d4db3fd6470eebc461b9eebf9be60fe88bf0f9907d18d274ca6167b398d"}

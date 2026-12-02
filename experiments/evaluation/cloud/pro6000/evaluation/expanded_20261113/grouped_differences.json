@@ -1,0 +1,680 @@
+{
+  "source_sha256": "c1cc04cd70646a43e4479e694bf65e7306d641a84d379fde45fe76803b27c927",
+  "method": "Post-hoc explicit pairs only, punctuation removed. Original raw ASR preserved. Same-pronunciation spelling is not audible lexical substitution evidence; no group constitutes human validation.",
+  "counts": {
+    "same_pronunciation_spelling": 25,
+    "content_review": 7,
+    "tone_review": 3
+  },
+  "rows": [
+    {
+      "model": "vox",
+      "case_id": "D026",
+      "seed": 17,
+      "audio": "D026_seed17.wav",
+      "audio_sha256": "a86c25ec2495cee9e28d78ec6738d8ce96438322bbffd91e4cb7be5ab9d72420",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.3407920000026934,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "voxcpm2_optimized_ref_1/D026_seed17.wav"
+    },
+    {
+      "model": "vox",
+      "case_id": "D026",
+      "seed": 29,
+      "audio": "D026_seed29.wav",
+      "audio_sha256": "34b7cdd60788bba2c9ab7ed453f6f4898ba2a65912a69859658f91383b07da61",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.2807440999895334,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "voxcpm2_optimized_ref_1/D026_seed29.wav"
+    },
+    {
+      "model": "vox",
+      "case_id": "D026",
+      "seed": 43,
+      "audio": "D026_seed43.wav",
+      "audio_sha256": "23034f7b646ed69557b4399a8378c1aa8ad1f52fa8a7d6fe580de490fc61169b",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.32187790001626126,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "voxcpm2_optimized_ref_1/D026_seed43.wav"
+    },
+    {
+      "model": "vox",
+      "case_id": "D048",
+      "seed": 29,
+      "audio": "D048_seed29.wav",
+      "audio_sha256": "6a8ea24376a2c22ca261535c321d60c6c949c210fa45bbfd71dd47a3e2488227",
+      "text": "请不要再打断别人说话了！",
+      "status": "transcribed_unverified",
+      "asr_text": "您不要再打断别人说话了",
+      "seconds": 0.20176179998088628,
+      "text_changes": [
+        [
+          "请",
+          "您"
+        ]
+      ],
+      "review_group": "content_review",
+      "audio_url": "voxcpm2_optimized_ref_1/D048_seed29.wav"
+    },
+    {
+      "model": "vox",
+      "case_id": "D058",
+      "seed": 17,
+      "audio": "D058_seed17.wav",
+      "audio_sha256": "d7f95e50f503a4995758455a139deb9456a5041c4365054d756b511cff96d405",
+      "text": "请注意，开往机场的公交车今天临时改道，原来在图书馆门口上车的乘客，需要到前方路口的临时站点等候。",
+      "status": "transcribed_unverified",
+      "asr_text": "请注意开往机场的公交车今天临时改到原来在图书馆门口上车的乘客需要到前方路口的临时站点等候",
+      "seconds": 0.7525749000196811,
+      "text_changes": [
+        [
+          "道",
+          "到"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "voxcpm2_optimized_ref_1/D058_seed17.wav"
+    },
+    {
+      "model": "vox",
+      "case_id": "D058",
+      "seed": 43,
+      "audio": "D058_seed43.wav",
+      "audio_sha256": "5c0b776d0662755fabe41f1bdf2121cef8814d0b08b6cb46ed74b4476b8038f3",
+      "text": "请注意，开往机场的公交车今天临时改道，原来在图书馆门口上车的乘客，需要到前方路口的临时站点等候。",
+      "status": "transcribed_unverified",
+      "asr_text": "请注意开往机场的公交车今天临时改到原来在图书馆门口上车的乘客需要到前方路口的临时站点等候",
+      "seconds": 0.8952692000020761,
+      "text_changes": [
+        [
+          "道",
+          "到"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "voxcpm2_optimized_ref_1/D058_seed43.wav"
+    },
+    {
+      "model": "ming",
+      "case_id": "D001",
+      "seed": 17,
+      "audio": "D001_seed17.wav",
+      "audio_sha256": "a3fe30db4e31bdc28b5e4e26b94b79ae4ec66235c1e8f828f16b2c4e0123d0fe",
+      "text": "银行旁边新开了一家书店。",
+      "status": "transcribed_unverified",
+      "asr_text": "银行旁边新开了一家树店",
+      "seconds": 0.3547766999981832,
+      "text_changes": [
+        [
+          "书",
+          "树"
+        ]
+      ],
+      "review_group": "tone_review",
+      "audio_url": "ming05_ref_1/D001_seed17.wav"
+    },
+    {
+      "model": "ming",
+      "case_id": "D026",
+      "seed": 17,
+      "audio": "D026_seed17.wav",
+      "audio_sha256": "36fdebe971e005fa43bdc5120cdec757cbdde371fe833bf10310d0c7a620b1dd",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.31193050000001676,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "ming05_ref_1/D026_seed17.wav"
+    },
+    {
+      "model": "ming",
+      "case_id": "D026",
+      "seed": 29,
+      "audio": "D026_seed29.wav",
+      "audio_sha256": "9db68ca159a19f3d2cdc3dae416971d36384e8a0828cc684e98c646de30e9dc6",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.29680240000016056,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "ming05_ref_1/D026_seed29.wav"
+    },
+    {
+      "model": "ming",
+      "case_id": "D026",
+      "seed": 43,
+      "audio": "D026_seed43.wav",
+      "audio_sha256": "fba20335b0a1e31a568f74aaa8fed1be90ccb0fa1542292a91870e4417fc9c5b",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.2895971000252757,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "ming05_ref_1/D026_seed43.wav"
+    },
+    {
+      "model": "ming",
+      "case_id": "D052",
+      "seed": 43,
+      "audio": "D052_seed43.wav",
+      "audio_sha256": "0eb73ac767a5ef9ed294c75bd1197b2fab1ba9f60e3c50687bafd4cc329f979b",
+      "text": "虽然这家饭店离学校比较远，但是价格合适，饭菜也不错，所以周末常有同学一起去。",
+      "status": "transcribed_unverified",
+      "asr_text": "虽然这家饭店离学校比较远但是价格合适饭菜也不错所以",
+      "seconds": 0.9230105000024196,
+      "text_changes": [
+        [
+          "周末常有同学一起去",
+          ""
+        ]
+      ],
+      "review_group": "content_review",
+      "audio_url": "ming05_ref_1/D052_seed43.wav"
+    },
+    {
+      "model": "ming",
+      "case_id": "D056",
+      "seed": 17,
+      "audio": "D056_seed17.wav",
+      "audio_sha256": "f95db3c3d6503e6dbb9937b5dd4fc0ba80d035a12044b3ab49b49f19c7c9ebeb",
+      "text": "我原来以为学习一门语言最重要的是记住足够多的词，后来才发现，听懂别人怎样使用这些词同样重要。",
+      "status": "transcribed_unverified",
+      "asr_text": "我原来以为学习一门语言最重要的是记住足够多的词后来才发现",
+      "seconds": 0.9105901999864727,
+      "text_changes": [
+        [
+          "听懂别人怎样使用这些词同样重要",
+          ""
+        ]
+      ],
+      "review_group": "content_review",
+      "audio_url": "ming05_ref_1/D056_seed17.wav"
+    },
+    {
+      "model": "ming",
+      "case_id": "D056",
+      "seed": 29,
+      "audio": "D056_seed29.wav",
+      "audio_sha256": "ad556683064ede2a468292776a4721679e6a0d1a92246c03c75e52501b81798c",
+      "text": "我原来以为学习一门语言最重要的是记住足够多的词，后来才发现，听懂别人怎样使用这些词同样重要。",
+      "status": "transcribed_unverified",
+      "asr_text": "我原来以为学习一门语言最重要的是记住足够多的词后来才发现",
+      "seconds": 0.9663799999980256,
+      "text_changes": [
+        [
+          "听懂别人怎样使用这些词同样重要",
+          ""
+        ]
+      ],
+      "review_group": "content_review",
+      "audio_url": "ming05_ref_1/D056_seed29.wav"
+    },
+    {
+      "model": "ming",
+      "case_id": "D058",
+      "seed": 17,
+      "audio": "D058_seed17.wav",
+      "audio_sha256": "d2aafaaec8fca56f7bab1cad9708ad527aabd94e3e2e20cb412c9b44195ea916",
+      "text": "请注意，开往机场的公交车今天临时改道，原来在图书馆门口上车的乘客，需要到前方路口的临时站点等候。",
+      "status": "transcribed_unverified",
+      "asr_text": "请注意开往机场的公交车今天临时改到原来在图书馆门口上车的乘客需要到前方路口的临时站点等候",
+      "seconds": 1.2529594999796245,
+      "text_changes": [
+        [
+          "道",
+          "到"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "ming05_ref_1/D058_seed17.wav"
+    },
+    {
+      "model": "ming",
+      "case_id": "D058",
+      "seed": 43,
+      "audio": "D058_seed43.wav",
+      "audio_sha256": "5f0c95e6ddcfba79b11565eebf3d324524295dc654e794b389f03a2cbf3728d4",
+      "text": "请注意，开往机场的公交车今天临时改道，原来在图书馆门口上车的乘客，需要到前方路口的临时站点等候。",
+      "status": "transcribed_unverified",
+      "asr_text": "请注意开往机场的公交车今天临时改到原来在图书馆门口上车的乘客需要到前方路口的临时站点等候",
+      "seconds": 1.5642595999815967,
+      "text_changes": [
+        [
+          "道",
+          "到"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "ming05_ref_1/D058_seed43.wav"
+    },
+    {
+      "model": "qwen",
+      "case_id": "D026",
+      "seed": 17,
+      "audio": "D026_seed17.wav",
+      "audio_sha256": "c4c6cf7de256c4ae7412fd4fb5ac2998b6e3dd307ce88c6c10b1f3640781a9e3",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.26971839999896474,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "qwen17_base_ref_1/D026_seed17.wav"
+    },
+    {
+      "model": "qwen",
+      "case_id": "D026",
+      "seed": 29,
+      "audio": "D026_seed29.wav",
+      "audio_sha256": "8e8b2142f91f024130f5cac80c8e0cd437502e8d5734160a9d2d677294c918c9",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.25779199998942204,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "qwen17_base_ref_1/D026_seed29.wav"
+    },
+    {
+      "model": "qwen",
+      "case_id": "D026",
+      "seed": 43,
+      "audio": "D026_seed43.wav",
+      "audio_sha256": "31f9bcb982bc9876cf5fa89340e697c357650b31675e2315ffc997ae1668f01c",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.2691919999779202,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "qwen17_base_ref_1/D026_seed43.wav"
+    },
+    {
+      "model": "qwen",
+      "case_id": "D058",
+      "seed": 17,
+      "audio": "D058_seed17.wav",
+      "audio_sha256": "709651c4ccc63b22455ddfa77cddeb19c4d35a2a4e16344a3c063e89b5fae43c",
+      "text": "请注意，开往机场的公交车今天临时改道，原来在图书馆门口上车的乘客，需要到前方路口的临时站点等候。",
+      "status": "transcribed_unverified",
+      "asr_text": "请注意开往机场的公交车今天临时改到原来在图书馆门口上车的乘客需要到前方路口的临时站点等候",
+      "seconds": 1.201447300001746,
+      "text_changes": [
+        [
+          "道",
+          "到"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "qwen17_base_ref_1/D058_seed17.wav"
+    },
+    {
+      "model": "qwen",
+      "case_id": "D058",
+      "seed": 29,
+      "audio": "D058_seed29.wav",
+      "audio_sha256": "057f19b0101516684d6a8a129939e6648f53ad6f4c1f84ba52ceecdcac15ba20",
+      "text": "请注意，开往机场的公交车今天临时改道，原来在图书馆门口上车的乘客，需要到前方路口的临时站点等候。",
+      "status": "transcribed_unverified",
+      "asr_text": "请注意开往机场的公交车今天临时改到原来在图书馆门口上车的乘客需要到前方路口的临时站点等候",
+      "seconds": 1.2689875999931246,
+      "text_changes": [
+        [
+          "道",
+          "到"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "qwen17_base_ref_1/D058_seed29.wav"
+    },
+    {
+      "model": "moss4",
+      "case_id": "D026",
+      "seed": 17,
+      "audio": "D026_seed17.wav",
+      "audio_sha256": "1f2a53a509e8fccc11ed1a6d323de032bbbdf77f3e96b96dfeb993b8a173d664",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.25604290000046603,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "moss4_ref_1/D026_seed17.wav"
+    },
+    {
+      "model": "moss4",
+      "case_id": "D026",
+      "seed": 29,
+      "audio": "D026_seed29.wav",
+      "audio_sha256": "720e7c62aebaafa65beeeaf611f3d5d4aad12dde61a857a1aeb11dac48fb5b43",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.29055580002022907,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "moss4_ref_1/D026_seed29.wav"
+    },
+    {
+      "model": "moss4",
+      "case_id": "D026",
+      "seed": 43,
+      "audio": "D026_seed43.wav",
+      "audio_sha256": "5dcd6783004595fe58d639215bf5f6f27b42e9a87f4fe5469cb4e88c0dd3b676",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.29428070000722073,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "moss4_ref_1/D026_seed43.wav"
+    },
+    {
+      "model": "moss4",
+      "case_id": "D047",
+      "seed": 43,
+      "audio": "D047_seed43.wav",
+      "audio_sha256": "86e429f2536488b320cc24e07bdd7f45447dfb6f260ddd6b9c78bfef45692bf6",
+      "text": "你明明答应过，为什么又不守约定？",
+      "status": "transcribed_unverified",
+      "asr_text": "你明明答应过为什么有不守约定",
+      "seconds": 0.4326131999841891,
+      "text_changes": [
+        [
+          "又",
+          "有"
+        ]
+      ],
+      "review_group": "tone_review",
+      "audio_url": "moss4_ref_1/D047_seed43.wav"
+    },
+    {
+      "model": "index",
+      "case_id": "D026",
+      "seed": 17,
+      "audio": "D026_seed17.wav",
+      "audio_sha256": "08b6f0df55987f8f3e4aaccb18416ff03ac01f03d8442912ef4cba240aba401a",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.4145896999980323,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "index25_ref_1_retry1/D026_seed17.wav"
+    },
+    {
+      "model": "index",
+      "case_id": "D026",
+      "seed": 29,
+      "audio": "D026_seed29.wav",
+      "audio_sha256": "18e96a911b1eb116f86cf334e76af04aedbd909aa3728f28a0ab2588c89e78bc",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.38510679997853003,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "index25_ref_1_retry1/D026_seed29.wav"
+    },
+    {
+      "model": "index",
+      "case_id": "D026",
+      "seed": 43,
+      "audio": "D026_seed43.wav",
+      "audio_sha256": "500d357ba40cd905e8af186066f8f442739992d9813983d6fcf0ae6241ca2dd4",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.42010849999496713,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "index25_ref_1_retry1/D026_seed43.wav"
+    },
+    {
+      "model": "index",
+      "case_id": "D047",
+      "seed": 43,
+      "audio": "D047_seed43.wav",
+      "audio_sha256": "cb0fe6d3c281646cbb24cbb4dc7dbd6a118d1589f15aef0578fd48879d6370e5",
+      "text": "你明明答应过，为什么又不守约定？",
+      "status": "transcribed_unverified",
+      "asr_text": "你明明答应过为什么有不守约定",
+      "seconds": 0.4187537000107113,
+      "text_changes": [
+        [
+          "又",
+          "有"
+        ]
+      ],
+      "review_group": "tone_review",
+      "audio_url": "index25_ref_1_retry1/D047_seed43.wav"
+    },
+    {
+      "model": "firered",
+      "case_id": "D026",
+      "seed": 17,
+      "audio": "D026_seed17.wav",
+      "audio_sha256": "090f9ebd3dff9c1d95cd4af7644dccc2d16f6f6a44a55c1ded1cf184cb5bffa8",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.3084128000191413,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "firered_instruct_sdpa_ref_1_retry2/D026_seed17.wav"
+    },
+    {
+      "model": "firered",
+      "case_id": "D026",
+      "seed": 29,
+      "audio": "D026_seed29.wav",
+      "audio_sha256": "bec06cf3f9e07e731a740e7e27ca96ad4680a6c3cd78001e6cda5860019789fb",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.30309329999727197,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "firered_instruct_sdpa_ref_1_retry2/D026_seed29.wav"
+    },
+    {
+      "model": "firered",
+      "case_id": "D026",
+      "seed": 43,
+      "audio": "D026_seed43.wav",
+      "audio_sha256": "6ac6e4f48884a759da6f05ae7737df94b8991c9e232e4f2114843885aa271782",
+      "text": "她买了一件衣服和一本书。",
+      "status": "transcribed_unverified",
+      "asr_text": "他买了一件衣服和一本书",
+      "seconds": 0.29738339997129515,
+      "text_changes": [
+        [
+          "她",
+          "他"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "firered_instruct_sdpa_ref_1_retry2/D026_seed43.wav"
+    },
+    {
+      "model": "firered",
+      "case_id": "D044",
+      "seed": 29,
+      "audio": "D044_seed29.wav",
+      "audio_sha256": "843e6921157b38f52bf412a19f15c62e273db0f424b9138d68c624355f98f45e",
+      "text": "听到你被录取的消息，我真为你高兴。",
+      "status": "transcribed_unverified",
+      "asr_text": "听到你被误取的消息我真为你高兴",
+      "seconds": 0.4517850000120234,
+      "text_changes": [
+        [
+          "录",
+          "误"
+        ]
+      ],
+      "review_group": "content_review",
+      "audio_url": "firered_instruct_sdpa_ref_1_retry2/D044_seed29.wav"
+    },
+    {
+      "model": "firered",
+      "case_id": "D047",
+      "seed": 29,
+      "audio": "D047_seed29.wav",
+      "audio_sha256": "d117d656847b0fbac2a9c87dea00855540470cfd5a64534e53988da8e189691c",
+      "text": "你明明答应过，为什么又不守约定？",
+      "status": "transcribed_unverified",
+      "asr_text": "你明答应过为什么又不守约定",
+      "seconds": 0.4037096000101883,
+      "text_changes": [
+        [
+          "明",
+          ""
+        ]
+      ],
+      "review_group": "content_review",
+      "audio_url": "firered_instruct_sdpa_ref_1_retry2/D047_seed29.wav"
+    },
+    {
+      "model": "firered",
+      "case_id": "D058",
+      "seed": 17,
+      "audio": "D058_seed17.wav",
+      "audio_sha256": "3ff0edb650ebebb4fb7ca4df4781f71aa12f2b856770bda02d82d13fc72758d4",
+      "text": "请注意，开往机场的公交车今天临时改道，原来在图书馆门口上车的乘客，需要到前方路口的临时站点等候。",
+      "status": "transcribed_unverified",
+      "asr_text": "请注意开往机场的公交车今天临时改到原来在图书馆门口上车的乘客需要到前方路口的临时站点顶候",
+      "seconds": 1.3564865000080317,
+      "text_changes": [
+        [
+          "道",
+          "到"
+        ],
+        [
+          "等",
+          "顶"
+        ]
+      ],
+      "review_group": "content_review",
+      "audio_url": "firered_instruct_sdpa_ref_1_retry2/D058_seed17.wav"
+    },
+    {
+      "model": "firered",
+      "case_id": "D058",
+      "seed": 29,
+      "audio": "D058_seed29.wav",
+      "audio_sha256": "a43f3d0b4028a92fddffaa3ac2c7c7565b4b407886be7409a599e525adc47978",
+      "text": "请注意，开往机场的公交车今天临时改道，原来在图书馆门口上车的乘客，需要到前方路口的临时站点等候。",
+      "status": "transcribed_unverified",
+      "asr_text": "请注意开往机场的公交车今天临时改到原来在图书馆门口上车的乘客需要到前方路口的临时站点等候",
+      "seconds": 0.9895107999909669,
+      "text_changes": [
+        [
+          "道",
+          "到"
+        ]
+      ],
+      "review_group": "same_pronunciation_spelling",
+      "audio_url": "firered_instruct_sdpa_ref_1_retry2/D058_seed29.wav"
+    }
+  ]
+}

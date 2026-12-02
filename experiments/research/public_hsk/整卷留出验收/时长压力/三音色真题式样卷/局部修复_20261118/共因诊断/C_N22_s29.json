@@ -1,0 +1,27 @@
+{
+  "id": "C_N22_s29",
+  "case": "N22",
+  "role": "C",
+  "text": "第22题。请问，会议安排在哪一天？",
+  "adapter": true,
+  "cfg": 2.0,
+  "seed": 29,
+  "group": "new_context",
+  "device": "cuda:0",
+  "reference": "HSK6-3_Q16_U01",
+  "prompt_text": "第二部分第十六到三十题请选出正确答案现在开始第十六到二十题。",
+  "cache": 1024,
+  "sigma": 0.25,
+  "temperature": 0.0,
+  "raw_text": true,
+  "trim_silence": false,
+  "max_decode_steps": 1000,
+  "status": "generated",
+  "seconds": 4.0,
+  "sha256": "b76db66909c06c2b8c0de95d9884e833a2c73956c15c01e8ab9872e4cb3887d1",
+  "elapsed_seconds": 6.75,
+  "steps": {
+    "available": 840,
+    "used": 50
+  }
+}

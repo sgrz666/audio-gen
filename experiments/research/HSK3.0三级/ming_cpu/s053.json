@@ -1,0 +1,1 @@
+{"role": "A", "text": "放心都在行李箱里", "device": "cuda", "seed": 17, "reference": "HSK4-1_Q01_U03", "cache_limit": 768, "steps": {"available": 589, "used": 38}, "budget_reached": false, "sha256": "9c3983ae7d41f4c0021e9b577dba910f3dbbfbf189667e4badc3d4808e52c572"}

@@ -1,0 +1,1864 @@
+{
+  "summary": {
+    "snapshot_at": "2026-11-13T21:28:45.277948+08:00",
+    "transcripts": 180,
+    "counts": {
+      "text_discrepancy": 7,
+      "numeric_reference_review": 30,
+      "punctuation_only_match": 143,
+      "asr_failed": 0
+    },
+    "scope": "Exploratory triage defined after first ASR inspection, not preregistered CER. Only whitespace and Unicode punctuation removed; numeric source text routed to review. Matches do not verify pronunciation or naturalness; discrepancies do not prove TTS error.",
+    "user_confirmed_issue_clips": 3,
+    "user_confirmed_content_error_clips": 3,
+    "human_reviewed_clips": 3,
+    "remaining_clips_not_human_reviewed": 177
+  },
+  "groups": {
+    "text_discrepancy": [
+      {
+        "case_id": "D026",
+        "seed": 17,
+        "audio": "D026_seed17.wav",
+        "audio_sha256": "090f9ebd3dff9c1d95cd4af7644dccc2d16f6f6a44a55c1ded1cf184cb5bffa8",
+        "text": "她买了一件衣服和一本书。",
+        "status": "transcribed_unverified",
+        "asr_text": "他买了一件衣服和一本书",
+        "seconds": 0.3084128000191413
+      },
+      {
+        "case_id": "D026",
+        "seed": 29,
+        "audio": "D026_seed29.wav",
+        "audio_sha256": "bec06cf3f9e07e731a740e7e27ca96ad4680a6c3cd78001e6cda5860019789fb",
+        "text": "她买了一件衣服和一本书。",
+        "status": "transcribed_unverified",
+        "asr_text": "他买了一件衣服和一本书",
+        "seconds": 0.30309329999727197
+      },
+      {
+        "case_id": "D026",
+        "seed": 43,
+        "audio": "D026_seed43.wav",
+        "audio_sha256": "6ac6e4f48884a759da6f05ae7737df94b8991c9e232e4f2114843885aa271782",
+        "text": "她买了一件衣服和一本书。",
+        "status": "transcribed_unverified",
+        "asr_text": "他买了一件衣服和一本书",
+        "seconds": 0.29738339997129515
+      },
+      {
+        "case_id": "D044",
+        "seed": 29,
+        "audio": "D044_seed29.wav",
+        "audio_sha256": "843e6921157b38f52bf412a19f15c62e273db0f424b9138d68c624355f98f45e",
+        "text": "听到你被录取的消息，我真为你高兴。",
+        "status": "transcribed_unverified",
+        "asr_text": "听到你被误取的消息我真为你高兴",
+        "seconds": 0.4517850000120234
+      },
+      {
+        "case_id": "D047",
+        "seed": 29,
+        "audio": "D047_seed29.wav",
+        "audio_sha256": "d117d656847b0fbac2a9c87dea00855540470cfd5a64534e53988da8e189691c",
+        "text": "你明明答应过，为什么又不守约定？",
+        "status": "transcribed_unverified",
+        "asr_text": "你明答应过为什么又不守约定",
+        "seconds": 0.4037096000101883
+      },
+      {
+        "case_id": "D058",
+        "seed": 17,
+        "audio": "D058_seed17.wav",
+        "audio_sha256": "3ff0edb650ebebb4fb7ca4df4781f71aa12f2b856770bda02d82d13fc72758d4",
+        "text": "请注意，开往机场的公交车今天临时改道，原来在图书馆门口上车的乘客，需要到前方路口的临时站点等候。",
+        "status": "transcribed_unverified",
+        "asr_text": "请注意开往机场的公交车今天临时改到原来在图书馆门口上车的乘客需要到前方路口的临时站点顶候",
+        "seconds": 1.3564865000080317
+      },
+      {
+        "case_id": "D058",
+        "seed": 29,
+        "audio": "D058_seed29.wav",
+        "audio_sha256": "a43f3d0b4028a92fddffaa3ac2c7c7565b4b407886be7409a599e525adc47978",
+        "text": "请注意，开往机场的公交车今天临时改道，原来在图书馆门口上车的乘客，需要到前方路口的临时站点等候。",
+        "status": "transcribed_unverified",
+        "asr_text": "请注意开往机场的公交车今天临时改到原来在图书馆门口上车的乘客需要到前方路口的临时站点等候",
+        "seconds": 0.9895107999909669
+      }
+    ],
+    "numeric_reference_review": [
+      {
+        "case_id": "D011",
+        "seed": 17,
+        "audio": "D011_seed17.wav",
+        "audio_sha256": "eecf33912252b326c5349c8e8bd835a9c237b0f186f385f039fe5c67e0db4f2d",
+        "text": "会议将于2026年11月21日上午9点开始。",
+        "status": "transcribed_unverified",
+        "asr_text": "会议将于 twenty twenty 四锦也冷问月 twenty one 事案后难点开始",
+        "seconds": 0.7359379999979865
+      },
+      {
+        "case_id": "D011",
+        "seed": 29,
+        "audio": "D011_seed29.wav",
+        "audio_sha256": "2098a435e10f26aa9cfbf1ba7b46cecfde544c2b9b975222f4b3a2b50ab6ce5a",
+        "text": "会议将于2026年11月21日上午9点开始。",
+        "status": "transcribed_unverified",
+        "asr_text": "会议将于 twenty twenty 四起年 early月 twenty one 日上午难点开始",
+        "seconds": 0.6423351999837905
+      },
+      {
+        "case_id": "D011",
+        "seed": 43,
+        "audio": "D011_seed43.wav",
+        "audio_sha256": "e074f334f658ad1c88010b7b7bba16a69c0b6977f10d5a070fb1f1d37e456cd8",
+        "text": "会议将于2026年11月21日上午9点开始。",
+        "status": "transcribed_unverified",
+        "asr_text": "会议将于 twenty twenty四起年俄兰月 twenty万日上午难点开始",
+        "seconds": 0.6035485999891534
+      },
+      {
+        "case_id": "D012",
+        "seed": 17,
+        "audio": "D012_seed17.wav",
+        "audio_sha256": "0019190c22095c0bebb5dd2e3815102906bb086b9a19fa55e2013d56d9e19cbc",
+        "text": "这本书原价38元，现在打八折。",
+        "status": "transcribed_unverified",
+        "asr_text": "这本书原价孙人爱元现在打八折",
+        "seconds": 0.43621820001862943
+      },
+      {
+        "case_id": "D012",
+        "seed": 29,
+        "audio": "D012_seed29.wav",
+        "audio_sha256": "d8b310dc1352ccf6623ff9c21f339044f9e824965df4a75137ae153df5ceaf7d",
+        "text": "这本书原价38元，现在打八折。",
+        "status": "transcribed_unverified",
+        "asr_text": "这本书原价孙蕊爱媛现在打八折",
+        "seconds": 0.45514050000929274
+      },
+      {
+        "case_id": "D012",
+        "seed": 43,
+        "audio": "D012_seed43.wav",
+        "audio_sha256": "ca438e909cfae9f95775b52ade5ea2afe012d2c02d45c8283782de9957026136",
+        "text": "这本书原价38元，现在打八折。",
+        "status": "transcribed_unverified",
+        "asr_text": "这本书原价 c尔迪 a 元现在打八折",
+        "seconds": 0.49044759999378584
+      },
+      {
+        "case_id": "D013",
+        "seed": 17,
+        "audio": "D013_seed17.wav",
+        "audio_sha256": "0f826c403d35001dc0c7ef07035836cfcb07e4df235663f1d19b579f9ec18094",
+        "text": "今天的气温是零下5摄氏度。",
+        "status": "transcribed_unverified",
+        "asr_text": "今天的气温是零下百摄氏度",
+        "seconds": 0.4036725000187289
+      },
+      {
+        "case_id": "D013",
+        "seed": 29,
+        "audio": "D013_seed29.wav",
+        "audio_sha256": "1f86571372510d1c7e6c4f6607afae002c94b3eac2fa377889682b953ea0b3c2",
+        "text": "今天的气温是零下5摄氏度。",
+        "status": "transcribed_unverified",
+        "asr_text": "今天的气温是零下发摄氏度",
+        "seconds": 0.48842209999565966
+      },
+      {
+        "case_id": "D013",
+        "seed": 43,
+        "audio": "D013_seed43.wav",
+        "audio_sha256": "c9919adad46df7f04b00f51507c0d55e5b644cb277a0bd02f03fc8c0aa02e4e1",
+        "text": "今天的气温是零下5摄氏度。",
+        "status": "transcribed_unverified",
+        "asr_text": "今天的气温是零下百摄氏度",
+        "seconds": 0.38450580000062473
+      },
+      {
+        "case_id": "D014",
+        "seed": 17,
+        "audio": "D014_seed17.wav",
+        "audio_sha256": "33779b578396ae6d4a51773a706d585c0f24bbdf704701a4b2b693bfa4c0e092",
+        "text": "请拨打电话号码13800138000。",
+        "status": "transcribed_unverified",
+        "asr_text": "请拨打电话号码 one three eight i o one three eight i o one",
+        "seconds": 0.5894008000032045
+      },
+      {
+        "case_id": "D014",
+        "seed": 29,
+        "audio": "D014_seed29.wav",
+        "audio_sha256": "241f5b327ab908f557872575ab04f43bcf3a27a31f4073f0b62f0d9901d9fad4",
+        "text": "请拨打电话号码13800138000。",
+        "status": "transcribed_unverified",
+        "asr_text": "请拨打电话号码 working a o o one three a o o o o o",
+        "seconds": 0.6692569000006188
+      },
+      {
+        "case_id": "D014",
+        "seed": 43,
+        "audio": "D014_seed43.wav",
+        "audio_sha256": "cf2af9e1df1653d6f7cb38d5f13cc8c24e56f1d2c18905394d11d7fc8bdcc79b",
+        "text": "请拨打电话号码13800138000。",
+        "status": "transcribed_unverified",
+        "asr_text": "请拨打电话号码 one thirteen eight o o one thirteen eight  all嗷 all",
+        "seconds": 0.6485086999891791
+      },
+      {
+        "case_id": "D015",
+        "seed": 17,
+        "audio": "D015_seed17.wav",
+        "audio_sha256": "6ca2efbc84f25a4a490a15e0d7d3c9a60c47010270cf32cbd15d8ee2297f0b52",
+        "text": "火车将在14:35到达三号站台。",
+        "status": "transcribed_unverified",
+        "asr_text": "火车将在 fourteen thirty five 到达三号站台",
+        "seconds": 0.4907031000184361
+      },
+      {
+        "case_id": "D015",
+        "seed": 29,
+        "audio": "D015_seed29.wav",
+        "audio_sha256": "0f8f21a5b401cfb24a0d884d63ebd9b0bffae31aaa32e7e449382b4b4be5d3cb",
+        "text": "火车将在14:35到达三号站台。",
+        "status": "transcribed_unverified",
+        "asr_text": "火车将在霍尔天 three发到达三号站台",
+        "seconds": 0.48238890001084656
+      },
+      {
+        "case_id": "D015",
+        "seed": 43,
+        "audio": "D015_seed43.wav",
+        "audio_sha256": "5149bcfdbaa5ce40892ddbfb7d17e60b462d6b8173a851d28847e4ec764736bb",
+        "text": "火车将在14:35到达三号站台。",
+        "status": "transcribed_unverified",
+        "asr_text": "火车将在 fourteen three c five 到达三号站台",
+        "seconds": 0.4627323000167962
+      },
+      {
+        "case_id": "D016",
+        "seed": 17,
+        "audio": "D016_seed17.wav",
+        "audio_sha256": "b841b8a53b87c39cec9e678d2920e0a5916b55c574f79c353dd575d019ab43f6",
+        "text": "这瓶水的容量是500毫升。",
+        "status": "transcribed_unverified",
+        "asr_text": "这瓶水的容量是发含至毫升",
+        "seconds": 0.311595999985002
+      },
+      {
+        "case_id": "D016",
+        "seed": 29,
+        "audio": "D016_seed29.wav",
+        "audio_sha256": "4f3546f7e01e0b3a704d77e1a6387c1262a2d1f5be188e3f62a81bd075c3b19c",
+        "text": "这瓶水的容量是500毫升。",
+        "status": "transcribed_unverified",
+        "asr_text": "这瓶水的容量是 five hundred毫升",
+        "seconds": 0.3235407999891322
+      },
+      {
+        "case_id": "D016",
+        "seed": 43,
+        "audio": "D016_seed43.wav",
+        "audio_sha256": "3cad1a206283b1040ca6f07fedd0b824d6669daaa08f3d573379eef6616bb09e",
+        "text": "这瓶水的容量是500毫升。",
+        "status": "transcribed_unverified",
+        "asr_text": "这瓶水的容量是 five hundred毫升",
+        "seconds": 0.44020320000709035
+      },
+      {
+        "case_id": "D017",
+        "seed": 17,
+        "audio": "D017_seed17.wav",
+        "audio_sha256": "3c612bea8af4d8ee101ce34ec6de6469c81a2e9cad0cf058e3ccda8849081a47",
+        "text": "调查显示，65%的同学喜欢运动。",
+        "status": "transcribed_unverified",
+        "asr_text": "调查显示 sixty five percent 同学喜欢运动",
+        "seconds": 0.6297184000140987
+      },
+      {
+        "case_id": "D017",
+        "seed": 29,
+        "audio": "D017_seed29.wav",
+        "audio_sha256": "97c281fadd829d7dd408215376076cd47a2470c6acc69bea6c60bae571305d79",
+        "text": "调查显示，65%的同学喜欢运动。",
+        "status": "transcribed_unverified",
+        "asr_text": "调查显示 sixty five percent 的同学喜欢运动",
+        "seconds": 0.49816349998582155
+      },
+      {
+        "case_id": "D017",
+        "seed": 43,
+        "audio": "D017_seed43.wav",
+        "audio_sha256": "66db81bde6a7bf560c420ccb6d522e93b7fddb384a78737919fff40668f3721b",
+        "text": "调查显示，65%的同学喜欢运动。",
+        "status": "transcribed_unverified",
+        "asr_text": "调查显示 sixty five percent 同学喜欢运动",
+        "seconds": 0.46470580002642237
+      },
+      {
+        "case_id": "D018",
+        "seed": 17,
+        "audio": "D018_seed17.wav",
+        "audio_sha256": "0948f69b4fad9611e5968f94e3242def31db78baf558fb156b28d4de53682349",
+        "text": "从这里到学校大约有2.5公里。",
+        "status": "transcribed_unverified",
+        "asr_text": "从这里到学校大约有兔盆白公里",
+        "seconds": 0.43651109997881576
+      },
+      {
+        "case_id": "D018",
+        "seed": 29,
+        "audio": "D018_seed29.wav",
+        "audio_sha256": "56c9c55042d2e0ea80e757f6050d2a9a3f3dd1a8488a142e69b64b9b4753a469",
+        "text": "从这里到学校大约有2.5公里。",
+        "status": "transcribed_unverified",
+        "asr_text": "从这里到学校大约有兔盆 five公里",
+        "seconds": 0.4687356000067666
+      },
+      {
+        "case_id": "D018",
+        "seed": 43,
+        "audio": "D018_seed43.wav",
+        "audio_sha256": "f2dcb67d748fb6736c3b969d8980ecb1c6b06ed836c5678e0ed68018a58306d1",
+        "text": "从这里到学校大约有2.5公里。",
+        "status": "transcribed_unverified",
+        "asr_text": "从这里到学校大约有兔品乏公里",
+        "seconds": 0.44917350000469014
+      },
+      {
+        "case_id": "D019",
+        "seed": 17,
+        "audio": "D019_seed17.wav",
+        "audio_sha256": "829cec7f92d2d1a2630096fc985f757c786134525181d74286b5be5959178df4",
+        "text": "请翻到第108页，看第二道题。",
+        "status": "transcribed_unverified",
+        "asr_text": "请翻到 d n act 页看第二道题",
+        "seconds": 0.47772169997915626
+      },
+      {
+        "case_id": "D019",
+        "seed": 29,
+        "audio": "D019_seed29.wav",
+        "audio_sha256": "e5e869fa6ed717150bd16fa531ff279eef7664d593c343d61146e2b1ca54067a",
+        "text": "请翻到第108页，看第二道题。",
+        "status": "transcribed_unverified",
+        "asr_text": "请翻到第 n 二页看第二道题",
+        "seconds": 0.4304894999950193
+      },
+      {
+        "case_id": "D019",
+        "seed": 43,
+        "audio": "D019_seed43.wav",
+        "audio_sha256": "2d3303b405084677bd4141b161a3a7fc8879b119673123b7dc31d174c3f1b64c",
+        "text": "请翻到第108页，看第二道题。",
+        "status": "transcribed_unverified",
+        "asr_text": "请翻到 d i i 页看第二道题",
+        "seconds": 0.4214522000111174
+      },
+      {
+        "case_id": "D020",
+        "seed": 17,
+        "audio": "D020_seed17.wav",
+        "audio_sha256": "24332e377a835858712640fa0a7871da5d70d7346f337323cf4ce883e0a9a641",
+        "text": "这次比赛，他以3比2获胜。",
+        "status": "transcribed_unverified",
+        "asr_text": "这次比赛他以虽比兔获胜",
+        "seconds": 0.4645109999983106
+      },
+      {
+        "case_id": "D020",
+        "seed": 29,
+        "audio": "D020_seed29.wav",
+        "audio_sha256": "bc7eeb3b1e9d804703e20780dc7e27d68f5c279fb5616235d060b6c75b5d4a9d",
+        "text": "这次比赛，他以3比2获胜。",
+        "status": "transcribed_unverified",
+        "asr_text": "这次比赛他以虽比兔获胜",
+        "seconds": 0.4230336000036914
+      },
+      {
+        "case_id": "D020",
+        "seed": 43,
+        "audio": "D020_seed43.wav",
+        "audio_sha256": "5fc414a8e3beec69465be779ed7412eefbb430924d17b53d65303175baf6e489",
+        "text": "这次比赛，他以3比2获胜。",
+        "status": "transcribed_unverified",
+        "asr_text": "这次比赛他以虽比兔获胜",
+        "seconds": 0.36155829997733235
+      }
+    ],
+    "punctuation_only_match": [
+      {
+        "case_id": "D001",
+        "seed": 17,
+        "audio": "D001_seed17.wav",
+        "audio_sha256": "7653ed35d51568f6f831ffa52d339f08ace4eb75d19576c035e070d435965d8e",
+        "text": "银行旁边新开了一家书店。",
+        "status": "transcribed_unverified",
+        "asr_text": "银行旁边新开了一家书店",
+        "seconds": 0.41217490000417456
+      },
+      {
+        "case_id": "D001",
+        "seed": 29,
+        "audio": "D001_seed29.wav",
+        "audio_sha256": "7af2e77255c30ededa729a2790f87128a36080fa879da2d02ddec5e58ee6281a",
+        "text": "银行旁边新开了一家书店。",
+        "status": "transcribed_unverified",
+        "asr_text": "银行旁边新开了一家书店",
+        "seconds": 0.4551719999872148
+      },
+      {
+        "case_id": "D001",
+        "seed": 43,
+        "audio": "D001_seed43.wav",
+        "audio_sha256": "c472f8b3a8f1fa2538a48c73d3acc5279d96825541db8f49703fdcc7b1275b1c",
+        "text": "银行旁边新开了一家书店。",
+        "status": "transcribed_unverified",
+        "asr_text": "银行旁边新开了一家书店",
+        "seconds": 0.4429270999971777
+      },
+      {
+        "case_id": "D002",
+        "seed": 17,
+        "audio": "D002_seed17.wav",
+        "audio_sha256": "453c9c4422be85ce27694f1ca61714509b05e911261676b0911d81050fc4726c",
+        "text": "请把行李放在座位下面。",
+        "status": "transcribed_unverified",
+        "asr_text": "请把行李放在座位下面",
+        "seconds": 0.30199620002531447
+      },
+      {
+        "case_id": "D002",
+        "seed": 29,
+        "audio": "D002_seed29.wav",
+        "audio_sha256": "271e9a46b33f5768b355c7218c47df47d5f529c83f198325ca8667b366ee944d",
+        "text": "请把行李放在座位下面。",
+        "status": "transcribed_unverified",
+        "asr_text": "请把行李放在座位下面",
+        "seconds": 0.3215578999952413
+      },
+      {
+        "case_id": "D002",
+        "seed": 43,
+        "audio": "D002_seed43.wav",
+        "audio_sha256": "11ce618875a7ab65c2dc2460fce956ef59e6bed03daa33d296f838292cf5be28",
+        "text": "请把行李放在座位下面。",
+        "status": "transcribed_unverified",
+        "asr_text": "请把行李放在座位下面",
+        "seconds": 0.30239939998136833
+      },
+      {
+        "case_id": "D003",
+        "seed": 17,
+        "audio": "D003_seed17.wav",
+        "audio_sha256": "98eecab334a1d49a52da7e43d4767a3ec678ca0fe57795c83383cf0994235920",
+        "text": "这件事很重要，请你再说一遍。",
+        "status": "transcribed_unverified",
+        "asr_text": "这件事很重要请你再说一遍",
+        "seconds": 0.37224419999984093
+      },
+      {
+        "case_id": "D003",
+        "seed": 29,
+        "audio": "D003_seed29.wav",
+        "audio_sha256": "91e41ae0ce4e91cc5a1dffbcdb3fd47c6d5457c7b9259412309a686b4a473a6e",
+        "text": "这件事很重要，请你再说一遍。",
+        "status": "transcribed_unverified",
+        "asr_text": "这件事很重要请你再说一遍",
+        "seconds": 0.3951509000035003
+      },
+      {
+        "case_id": "D003",
+        "seed": 43,
+        "audio": "D003_seed43.wav",
+        "audio_sha256": "a5ebac1592daca80ef4bf2417fa63fff20a2286fc299854a53c714dd5c541bd3",
+        "text": "这件事很重要，请你再说一遍。",
+        "status": "transcribed_unverified",
+        "asr_text": "这件事很重要请你再说一遍",
+        "seconds": 0.4141713000135496
+      },
+      {
+        "case_id": "D004",
+        "seed": 17,
+        "audio": "D004_seed17.wav",
+        "audio_sha256": "07cb3464bf7bf274b3e66482dbfb71b810afcb1ac82f33eb56060cf30c00a5bb",
+        "text": "走错路以后，我们重新看了地图。",
+        "status": "transcribed_unverified",
+        "asr_text": "走错路以后我们重新看了地图",
+        "seconds": 0.3716751999745611
+      },
+      {
+        "case_id": "D004",
+        "seed": 29,
+        "audio": "D004_seed29.wav",
+        "audio_sha256": "2363276360a8b283427c4272df488becb4b4209472b3d0eca0247c554267d116",
+        "text": "走错路以后，我们重新看了地图。",
+        "status": "transcribed_unverified",
+        "asr_text": "走错路以后我们重新看了地图",
+        "seconds": 0.40207310000550933
+      },
+      {
+        "case_id": "D004",
+        "seed": 43,
+        "audio": "D004_seed43.wav",
+        "audio_sha256": "58f941c2d693b0de0501fbfdb123a3dc434180a402a8725ea5eece26f1afc1d9",
+        "text": "走错路以后，我们重新看了地图。",
+        "status": "transcribed_unverified",
+        "asr_text": "走错路以后我们重新看了地图",
+        "seconds": 0.386075799993705
+      },
+      {
+        "case_id": "D005",
+        "seed": 17,
+        "audio": "D005_seed17.wav",
+        "audio_sha256": "d7c05b5beeb207e0bc1b045f16f00805f9d2ffdd9254576976fca286d6fc9ce2",
+        "text": "他长大以后，想当一名老师。",
+        "status": "transcribed_unverified",
+        "asr_text": "他长大以后想当一名老师",
+        "seconds": 0.37358399998629466
+      },
+      {
+        "case_id": "D005",
+        "seed": 29,
+        "audio": "D005_seed29.wav",
+        "audio_sha256": "096dfa5dbc2c2d29ed64e635f6f22c46bba358ccc73443ec837ac0f5ed53c698",
+        "text": "他长大以后，想当一名老师。",
+        "status": "transcribed_unverified",
+        "asr_text": "他长大以后想当一名老师",
+        "seconds": 0.3717274999944493
+      },
+      {
+        "case_id": "D005",
+        "seed": 43,
+        "audio": "D005_seed43.wav",
+        "audio_sha256": "cace73dbd612f4c812f97722f1ba8bc2d52329244b930560526156c98a096ce6",
+        "text": "他长大以后，想当一名老师。",
+        "status": "transcribed_unverified",
+        "asr_text": "他长大以后想当一名老师",
+        "seconds": 0.3232382999849506
+      },
+      {
+        "case_id": "D006",
+        "seed": 17,
+        "audio": "D006_seed17.wav",
+        "audio_sha256": "98cdd54a45dade7e2c3a4531d924fcdb5bf7c050123703029f5880ca4019bc42",
+        "text": "这条路很长，走过去需要半个小时。",
+        "status": "transcribed_unverified",
+        "asr_text": "这条路很长走过去需要半个小时",
+        "seconds": 0.47991409999667667
+      },
+      {
+        "case_id": "D006",
+        "seed": 29,
+        "audio": "D006_seed29.wav",
+        "audio_sha256": "64f64820a88ca8df2ee0406d3e3d07aeca64d42eccc99280f7a7676e7a311a97",
+        "text": "这条路很长，走过去需要半个小时。",
+        "status": "transcribed_unverified",
+        "asr_text": "这条路很长走过去需要半个小时",
+        "seconds": 0.5269016000092961
+      },
+      {
+        "case_id": "D006",
+        "seed": 43,
+        "audio": "D006_seed43.wav",
+        "audio_sha256": "1a86f2b1f79fe49e45f0cad9faf797030b09f3abb59ec1603385de3d55264d9c",
+        "text": "这条路很长，走过去需要半个小时。",
+        "status": "transcribed_unverified",
+        "asr_text": "这条路很长走过去需要半个小时",
+        "seconds": 0.48680610000155866
+      },
+      {
+        "case_id": "D007",
+        "seed": 17,
+        "audio": "D007_seed17.wav",
+        "audio_sha256": "791f65fdcfdc2fc231ece55f6a27a3312cfb3b5ad921e16daa123d20ff4e4b7f",
+        "text": "图书馆今天还开放吗？",
+        "status": "transcribed_unverified",
+        "asr_text": "图书馆今天还开放吗",
+        "seconds": 0.35014789999695495
+      },
+      {
+        "case_id": "D007",
+        "seed": 29,
+        "audio": "D007_seed29.wav",
+        "audio_sha256": "e6fc18673578c3bbe282e6ef70ba6396c3266540f5af6bd9694c4aecf19d9aae",
+        "text": "图书馆今天还开放吗？",
+        "status": "transcribed_unverified",
+        "asr_text": "图书馆今天还开放吗",
+        "seconds": 0.2922252000134904
+      },
+      {
+        "case_id": "D007",
+        "seed": 43,
+        "audio": "D007_seed43.wav",
+        "audio_sha256": "1535ba7bb5b9cbe1bc893494204620802af84a9b4135ea26bf638d441d105060",
+        "text": "图书馆今天还开放吗？",
+        "status": "transcribed_unverified",
+        "asr_text": "图书馆今天还开放吗",
+        "seconds": 0.3154834999877494
+      },
+      {
+        "case_id": "D008",
+        "seed": 17,
+        "audio": "D008_seed17.wav",
+        "audio_sha256": "7431c0f1262524c88a2feb071f19269e5cdfea71f49f8781c86e0dcce815f901",
+        "text": "我明天把借来的书还给你。",
+        "status": "transcribed_unverified",
+        "asr_text": "我明天把借来的书还给你",
+        "seconds": 0.38844819998485036
+      },
+      {
+        "case_id": "D008",
+        "seed": 29,
+        "audio": "D008_seed29.wav",
+        "audio_sha256": "ddd36cf4afc0ed3cf6e83a87fadcab1f2d08a0bacd272eab3d32ebdcf70a6785",
+        "text": "我明天把借来的书还给你。",
+        "status": "transcribed_unverified",
+        "asr_text": "我明天把借来的书还给你",
+        "seconds": 0.6007680000038818
+      },
+      {
+        "case_id": "D008",
+        "seed": 43,
+        "audio": "D008_seed43.wav",
+        "audio_sha256": "be2226fe169a959005569db2edb8fa2a1d7e7ee52b1f7465e425b6d88fa80efa",
+        "text": "我明天把借来的书还给你。",
+        "status": "transcribed_unverified",
+        "asr_text": "我明天把借来的书还给你",
+        "seconds": 0.4167872999969404
+      },
+      {
+        "case_id": "D009",
+        "seed": 17,
+        "audio": "D009_seed17.wav",
+        "audio_sha256": "0fcb1d1019ae6246ecae6da14c7fb349bd10adde1ebf6362d0d1d872ba82f0a6",
+        "text": "这里不能停车，请往前开。",
+        "status": "transcribed_unverified",
+        "asr_text": "这里不能停车请往前开",
+        "seconds": 0.3864441000041552
+      },
+      {
+        "case_id": "D009",
+        "seed": 29,
+        "audio": "D009_seed29.wav",
+        "audio_sha256": "715a14ac8c743465c485e6d1c0b680a15d524dda1b8355da9024045152a5a2ca",
+        "text": "这里不能停车，请往前开。",
+        "status": "transcribed_unverified",
+        "asr_text": "这里不能停车请往前开",
+        "seconds": 0.3635667999915313
+      },
+      {
+        "case_id": "D009",
+        "seed": 43,
+        "audio": "D009_seed43.wav",
+        "audio_sha256": "2826cd06f28fcaa648ad19ac77294c6b8ff1193a32aecd6270f41a7231006094",
+        "text": "这里不能停车，请往前开。",
+        "status": "transcribed_unverified",
+        "asr_text": "这里不能停车请往前开",
+        "seconds": 0.3425507999781985
+      },
+      {
+        "case_id": "D010",
+        "seed": 17,
+        "audio": "D010_seed17.wav",
+        "audio_sha256": "7cc03d3dabdcc630c6a3d8c05262b75e7b8e5203941d3aea4e76c82665cae91c",
+        "text": "他把花种在了院子里。",
+        "status": "transcribed_unverified",
+        "asr_text": "他把花种在了院子里",
+        "seconds": 0.27811709998059087
+      },
+      {
+        "case_id": "D010",
+        "seed": 29,
+        "audio": "D010_seed29.wav",
+        "audio_sha256": "ba09f515eceb8051a540b6a550e885e7db5a450cc97a637386b78f6f882fb549",
+        "text": "他把花种在了院子里。",
+        "status": "transcribed_unverified",
+        "asr_text": "他把花种在了院子里",
+        "seconds": 0.265734100015834
+      },
+      {
+        "case_id": "D010",
+        "seed": 43,
+        "audio": "D010_seed43.wav",
+        "audio_sha256": "8516cb88783f6f70f01ed4dad9a87a625e8bb7f8386a409a177effe81cb7ca6f",
+        "text": "他把花种在了院子里。",
+        "status": "transcribed_unverified",
+        "asr_text": "他把花种在了院子里",
+        "seconds": 0.26637709999340586
+      },
+      {
+        "case_id": "D021",
+        "seed": 17,
+        "audio": "D021_seed17.wav",
+        "audio_sha256": "a9596cb3622bdbee26f8eff400120a0a9cdddcbd54edf9a404fb1234c3659760",
+        "text": "你想买一把雨伞吗？",
+        "status": "transcribed_unverified",
+        "asr_text": "你想买一把雨伞吗",
+        "seconds": 0.3222204000048805
+      },
+      {
+        "case_id": "D021",
+        "seed": 29,
+        "audio": "D021_seed29.wav",
+        "audio_sha256": "471d0179d9219bc59b3b2d721b414dd17c27d0954d8b446bed9002f45ee8ed5a",
+        "text": "你想买一把雨伞吗？",
+        "status": "transcribed_unverified",
+        "asr_text": "你想买一把雨伞吗",
+        "seconds": 0.28506039999774657
+      },
+      {
+        "case_id": "D021",
+        "seed": 43,
+        "audio": "D021_seed43.wav",
+        "audio_sha256": "6c487f99df3ae77bc701d7abbac7238b5052b1c90bb105fd0d11a92a3d757480",
+        "text": "你想买一把雨伞吗？",
+        "status": "transcribed_unverified",
+        "asr_text": "你想买一把雨伞吗",
+        "seconds": 0.2576136999996379
+      },
+      {
+        "case_id": "D022",
+        "seed": 17,
+        "audio": "D022_seed17.wav",
+        "audio_sha256": "c777c8dcebaf362394a3d5dfd4971198e0e67d48d484935607db5c5e0d76b305",
+        "text": "这不是我的书，是他的。",
+        "status": "transcribed_unverified",
+        "asr_text": "这不是我的书是他的",
+        "seconds": 0.32392339999205433
+      },
+      {
+        "case_id": "D022",
+        "seed": 29,
+        "audio": "D022_seed29.wav",
+        "audio_sha256": "14b5acf87c9b94b86d2cb82838b167ceac65d87fe9a606b33db9d377fc8460d0",
+        "text": "这不是我的书，是他的。",
+        "status": "transcribed_unverified",
+        "asr_text": "这不是我的书是他的",
+        "seconds": 0.2549585000087973
+      },
+      {
+        "case_id": "D022",
+        "seed": 43,
+        "audio": "D022_seed43.wav",
+        "audio_sha256": "302e9fd0372d8db6d01055ed30c57de5e13504a9f113f3f015c00a457ccb121d",
+        "text": "这不是我的书，是他的。",
+        "status": "transcribed_unverified",
+        "asr_text": "这不是我的书是他的",
+        "seconds": 0.28511759999673814
+      },
+      {
+        "case_id": "D023",
+        "seed": 17,
+        "audio": "D023_seed17.wav",
+        "audio_sha256": "a611872d8e21e996b05683073ed2cbba8ef2c2d2f59ef4788bd8922e0b2849e1",
+        "text": "我想去看看那里的风景。",
+        "status": "transcribed_unverified",
+        "asr_text": "我想去看看那里的风景",
+        "seconds": 0.29440399998566136
+      },
+      {
+        "case_id": "D023",
+        "seed": 29,
+        "audio": "D023_seed29.wav",
+        "audio_sha256": "74af6d54a0305ab3d2ee7987576ddb8a53c59c7a04bc925df6f1e0b7274f8b23",
+        "text": "我想去看看那里的风景。",
+        "status": "transcribed_unverified",
+        "asr_text": "我想去看看那里的风景",
+        "seconds": 0.36374860000796616
+      },
+      {
+        "case_id": "D023",
+        "seed": 43,
+        "audio": "D023_seed43.wav",
+        "audio_sha256": "bfa78d7517e21f714ead97210ee8c795571ff70b7c830133a8f6eb39a79b9f5b",
+        "text": "我想去看看那里的风景。",
+        "status": "transcribed_unverified",
+        "asr_text": "我想去看看那里的风景",
+        "seconds": 0.5537908999831416
+      },
+      {
+        "case_id": "D024",
+        "seed": 17,
+        "audio": "D024_seed17.wav",
+        "audio_sha256": "75011e7a14cf34672f4c85ceb7c9efb155ca82125a02e49cd7551ffc0c58a6a2",
+        "text": "妈妈说，桌子上的葡萄很好吃。",
+        "status": "transcribed_unverified",
+        "asr_text": "妈妈说桌子上的葡萄很好吃",
+        "seconds": 0.7639792000118177
+      },
+      {
+        "case_id": "D024",
+        "seed": 29,
+        "audio": "D024_seed29.wav",
+        "audio_sha256": "5db73705ed3eed5bb8939c81e230b62e33a8efedc074cad4313cf13676889e21",
+        "text": "妈妈说，桌子上的葡萄很好吃。",
+        "status": "transcribed_unverified",
+        "asr_text": "妈妈说桌子上的葡萄很好吃",
+        "seconds": 0.42811919999076054
+      },
+      {
+        "case_id": "D024",
+        "seed": 43,
+        "audio": "D024_seed43.wav",
+        "audio_sha256": "57fd488a04a7d555093094ec28a6ce10c15bef13a9038dc0f07876ad2dea2a48",
+        "text": "妈妈说，桌子上的葡萄很好吃。",
+        "status": "transcribed_unverified",
+        "asr_text": "妈妈说桌子上的葡萄很好吃",
+        "seconds": 0.6880804999964312
+      },
+      {
+        "case_id": "D025",
+        "seed": 17,
+        "audio": "D025_seed17.wav",
+        "audio_sha256": "c6fc3816869b018415bd62cbce039c45c51d806dfe9982b8583bbdfc903296ab",
+        "text": "请等一等，我马上就来。",
+        "status": "transcribed_unverified",
+        "asr_text": "请等一等我马上就来",
+        "seconds": 0.3932552999758627
+      },
+      {
+        "case_id": "D025",
+        "seed": 29,
+        "audio": "D025_seed29.wav",
+        "audio_sha256": "6e4cec6b505d385481f2ed690d9c4f79e6523f301a366da97fd845375b9046fa",
+        "text": "请等一等，我马上就来。",
+        "status": "transcribed_unverified",
+        "asr_text": "请等一等我马上就来",
+        "seconds": 0.3141139000072144
+      },
+      {
+        "case_id": "D025",
+        "seed": 43,
+        "audio": "D025_seed43.wav",
+        "audio_sha256": "7e213310b0bbcfce6560ada0647e5277c45f72b7501a410d059db0f660fb6bd8",
+        "text": "请等一等，我马上就来。",
+        "status": "transcribed_unverified",
+        "asr_text": "请等一等我马上就来",
+        "seconds": 0.32623900001635775
+      },
+      {
+        "case_id": "D027",
+        "seed": 17,
+        "audio": "D027_seed17.wav",
+        "audio_sha256": "bd01dbc931242151b955f0e758eb4f465b8fd15d181274d8404f9a341be1bf76",
+        "text": "你可以把这把椅子搬过去吗？",
+        "status": "transcribed_unverified",
+        "asr_text": "你可以把这把椅子搬过去吗",
+        "seconds": 0.32233960001030937
+      },
+      {
+        "case_id": "D027",
+        "seed": 29,
+        "audio": "D027_seed29.wav",
+        "audio_sha256": "4b0863bca5c8ab354dcd6b588978d93a73e334c241e82549072af91de2a738e7",
+        "text": "你可以把这把椅子搬过去吗？",
+        "status": "transcribed_unverified",
+        "asr_text": "你可以把这把椅子搬过去吗",
+        "seconds": 0.2913119000149891
+      },
+      {
+        "case_id": "D027",
+        "seed": 43,
+        "audio": "D027_seed43.wav",
+        "audio_sha256": "77d7ee863805d98be3aae7502b1472b7586b1231e194744c8405fd66e272eb96",
+        "text": "你可以把这把椅子搬过去吗？",
+        "status": "transcribed_unverified",
+        "asr_text": "你可以把这把椅子搬过去吗",
+        "seconds": 0.2996378999960143
+      },
+      {
+        "case_id": "D028",
+        "seed": 17,
+        "audio": "D028_seed17.wav",
+        "audio_sha256": "a6d9cdac783b7a68d87cc47d685d30cf8dcc8f2a1b1b00317c28172b3c2f53f4",
+        "text": "我们一起去打扫教室。",
+        "status": "transcribed_unverified",
+        "asr_text": "我们一起去打扫教室",
+        "seconds": 0.29272430000128224
+      },
+      {
+        "case_id": "D028",
+        "seed": 29,
+        "audio": "D028_seed29.wav",
+        "audio_sha256": "4042278102ac89fb2022b0c646f5f4df9381cf1d9a688151ee21f881d183119b",
+        "text": "我们一起去打扫教室。",
+        "status": "transcribed_unverified",
+        "asr_text": "我们一起去打扫教室",
+        "seconds": 0.31101599999237806
+      },
+      {
+        "case_id": "D028",
+        "seed": 43,
+        "audio": "D028_seed43.wav",
+        "audio_sha256": "499cb916a6db1fa33a23674693f32badb9d306a229c10fd30dddf45949452ce3",
+        "text": "我们一起去打扫教室。",
+        "status": "transcribed_unverified",
+        "asr_text": "我们一起去打扫教室",
+        "seconds": 0.2766643000068143
+      },
+      {
+        "case_id": "D029",
+        "seed": 17,
+        "audio": "D029_seed17.wav",
+        "audio_sha256": "b8488a0f4fbb94002cbd109bab92f469f6e6009008360c7104ed56e13e8e5506",
+        "text": "弟弟觉得这个故事很有意思。",
+        "status": "transcribed_unverified",
+        "asr_text": "弟弟觉得这个故事很有意思",
+        "seconds": 0.3777935999969486
+      },
+      {
+        "case_id": "D029",
+        "seed": 29,
+        "audio": "D029_seed29.wav",
+        "audio_sha256": "2f64543ee83f5e32b30e50c3f13e65e6e28b951359dbc437ba472de1964e8901",
+        "text": "弟弟觉得这个故事很有意思。",
+        "status": "transcribed_unverified",
+        "asr_text": "弟弟觉得这个故事很有意思",
+        "seconds": 0.325065299984999
+      },
+      {
+        "case_id": "D029",
+        "seed": 43,
+        "audio": "D029_seed43.wav",
+        "audio_sha256": "30b9c146477929467356ba4de5204495832959f810cd9863a4ad99c9a1716e70",
+        "text": "弟弟觉得这个故事很有意思。",
+        "status": "transcribed_unverified",
+        "asr_text": "弟弟觉得这个故事很有意思",
+        "seconds": 0.3505654000036884
+      },
+      {
+        "case_id": "D030",
+        "seed": 17,
+        "audio": "D030_seed17.wav",
+        "audio_sha256": "576b5d294a3adacc06c2d5cb83a49e7fa3eba0ebfde1dc1046ae9a157a661691",
+        "text": "他昨天晚上睡得很好。",
+        "status": "transcribed_unverified",
+        "asr_text": "他昨天晚上睡得很好",
+        "seconds": 0.33012140000937507
+      },
+      {
+        "case_id": "D030",
+        "seed": 29,
+        "audio": "D030_seed29.wav",
+        "audio_sha256": "82b83e56c85525dc4e9bae80cf1a477b79d741f0ba4b1e9b57a194b05d124600",
+        "text": "他昨天晚上睡得很好。",
+        "status": "transcribed_unverified",
+        "asr_text": "他昨天晚上睡得很好",
+        "seconds": 0.2779127999965567
+      },
+      {
+        "case_id": "D030",
+        "seed": 43,
+        "audio": "D030_seed43.wav",
+        "audio_sha256": "e44d49ebd2c608057101a43d362e936c975f897db8ae12e65bc2987c8075ae2e",
+        "text": "他昨天晚上睡得很好。",
+        "status": "transcribed_unverified",
+        "asr_text": "他昨天晚上睡得很好",
+        "seconds": 0.24066080001648515
+      },
+      {
+        "case_id": "D031",
+        "seed": 17,
+        "audio": "D031_seed17.wav",
+        "audio_sha256": "305c0d70b810a88f2b807c5dda14665f50f1becace3a300471a7609f431bbee6",
+        "text": "你已经把作业交给老师了。",
+        "status": "transcribed_unverified",
+        "asr_text": "你已经把作业交给老师了",
+        "seconds": 0.29238899998017587
+      },
+      {
+        "case_id": "D031",
+        "seed": 29,
+        "audio": "D031_seed29.wav",
+        "audio_sha256": "f191a6d9e575aa2dc4e9d3d61e5a4e070d7fec0ed635222e5211c5c35abf8557",
+        "text": "你已经把作业交给老师了。",
+        "status": "transcribed_unverified",
+        "asr_text": "你已经把作业交给老师了",
+        "seconds": 0.33546360000036657
+      },
+      {
+        "case_id": "D031",
+        "seed": 43,
+        "audio": "D031_seed43.wav",
+        "audio_sha256": "ff13f58fac5244b8e9c8ced55537f444e702b81a8a9a22ff1fa2f9925c90ff25",
+        "text": "你已经把作业交给老师了。",
+        "status": "transcribed_unverified",
+        "asr_text": "你已经把作业交给老师了",
+        "seconds": 0.3607468999980483
+      },
+      {
+        "case_id": "D032",
+        "seed": 17,
+        "audio": "D032_seed17.wav",
+        "audio_sha256": "de772b8bef117fda2e2482876d47f592b0c3c13a839b2e97b4e260935fa0d017",
+        "text": "你已经把作业交给老师了吗？",
+        "status": "transcribed_unverified",
+        "asr_text": "你已经把作业交给老师了吗",
+        "seconds": 0.3594708000018727
+      },
+      {
+        "case_id": "D032",
+        "seed": 29,
+        "audio": "D032_seed29.wav",
+        "audio_sha256": "49ea4bc6fb5aeced3335ef8c77c0d991cbc4ddd459de9a62a8e8dd84ce4833a6",
+        "text": "你已经把作业交给老师了吗？",
+        "status": "transcribed_unverified",
+        "asr_text": "你已经把作业交给老师了吗",
+        "seconds": 0.3240141999849584
+      },
+      {
+        "case_id": "D032",
+        "seed": 43,
+        "audio": "D032_seed43.wav",
+        "audio_sha256": "615e41f66a2d286191358989416036ee8ac670e632449e3bb04066bb6724561e",
+        "text": "你已经把作业交给老师了吗？",
+        "status": "transcribed_unverified",
+        "asr_text": "你已经把作业交给老师了吗",
+        "seconds": 0.3095706999883987
+      },
+      {
+        "case_id": "D033",
+        "seed": 17,
+        "audio": "D033_seed17.wav",
+        "audio_sha256": "fe1dbf5d17e20f9a8b1421f58d9d73a5a1205eea4a2489d95e97e75f06af19eb",
+        "text": "原来你已经把作业交给老师了！",
+        "status": "transcribed_unverified",
+        "asr_text": "原来你已经把作业交给老师了",
+        "seconds": 0.41633089998504147
+      },
+      {
+        "case_id": "D033",
+        "seed": 29,
+        "audio": "D033_seed29.wav",
+        "audio_sha256": "a480d7303c58fcf5b66067718cc657e25678a707839bfad27aec99e141a9e127",
+        "text": "原来你已经把作业交给老师了！",
+        "status": "transcribed_unverified",
+        "asr_text": "原来你已经把作业交给老师了",
+        "seconds": 0.39925650000805035
+      },
+      {
+        "case_id": "D033",
+        "seed": 43,
+        "audio": "D033_seed43.wav",
+        "audio_sha256": "ae01fb9293bb8eee8c5490a59f6af954829c7cf05dad7b83e75438fe47d8b1d1",
+        "text": "原来你已经把作业交给老师了！",
+        "status": "transcribed_unverified",
+        "asr_text": "原来你已经把作业交给老师了",
+        "seconds": 0.37526600001729093
+      },
+      {
+        "case_id": "D034",
+        "seed": 17,
+        "audio": "D034_seed17.wav",
+        "audio_sha256": "9758f3073f892c87a72a209d970f769d2b63669110a19df90a56da8286e462a4",
+        "text": "你什么时候到北京？",
+        "status": "transcribed_unverified",
+        "asr_text": "你什么时候到北京",
+        "seconds": 0.2510850999969989
+      },
+      {
+        "case_id": "D034",
+        "seed": 29,
+        "audio": "D034_seed29.wav",
+        "audio_sha256": "46bbfcc884cf46efd2a0a5435d2f9882cfd0b713044c96ed4fc3b6d42ad10759",
+        "text": "你什么时候到北京？",
+        "status": "transcribed_unverified",
+        "asr_text": "你什么时候到北京",
+        "seconds": 0.2613590999972075
+      },
+      {
+        "case_id": "D034",
+        "seed": 43,
+        "audio": "D034_seed43.wav",
+        "audio_sha256": "f63d4da87f8b2f82355a57efc63eb15430be3bfcb6a22a9d095e9c293ee564d4",
+        "text": "你什么时候到北京？",
+        "status": "transcribed_unverified",
+        "asr_text": "你什么时候到北京",
+        "seconds": 0.24523889998090453
+      },
+      {
+        "case_id": "D035",
+        "seed": 17,
+        "audio": "D035_seed17.wav",
+        "audio_sha256": "c3c7197e720113594fce6f3e0c795c7e1251d0ca00e99c01ba98a5e1c407f482",
+        "text": "难道这不是你一直想看的展览吗？",
+        "status": "transcribed_unverified",
+        "asr_text": "难道这不是你一直想看的展览吗",
+        "seconds": 0.4425307000055909
+      },
+      {
+        "case_id": "D035",
+        "seed": 29,
+        "audio": "D035_seed29.wav",
+        "audio_sha256": "a39bfa41a9029d1e2b9ea498a419db156be915810de88234f26a05677292987c",
+        "text": "难道这不是你一直想看的展览吗？",
+        "status": "transcribed_unverified",
+        "asr_text": "难道这不是你一直想看的展览吗",
+        "seconds": 0.3673504999896977
+      },
+      {
+        "case_id": "D035",
+        "seed": 43,
+        "audio": "D035_seed43.wav",
+        "audio_sha256": "ac7b833f89c2519fedf378dcd75422d4d12a8c63c0e39f2193e0c224b73a4e65",
+        "text": "难道这不是你一直想看的展览吗？",
+        "status": "transcribed_unverified",
+        "asr_text": "难道这不是你一直想看的展览吗",
+        "seconds": 0.3762420999992173
+      },
+      {
+        "case_id": "D036",
+        "seed": 17,
+        "audio": "D036_seed17.wav",
+        "audio_sha256": "6e5c027459b0efc3903dc8fb90da9d1e5d7ca73e6ba10a0c1fa2157bd4cf8ef2",
+        "text": "今天的天气真好啊！",
+        "status": "transcribed_unverified",
+        "asr_text": "今天的天气真好啊",
+        "seconds": 0.2650716999778524
+      },
+      {
+        "case_id": "D036",
+        "seed": 29,
+        "audio": "D036_seed29.wav",
+        "audio_sha256": "db6a83522d66d34bafed628210214f7de7177bf25bd26a853faca246fbef02a7",
+        "text": "今天的天气真好啊！",
+        "status": "transcribed_unverified",
+        "asr_text": "今天的天气真好啊",
+        "seconds": 0.3141228000167757
+      },
+      {
+        "case_id": "D036",
+        "seed": 43,
+        "audio": "D036_seed43.wav",
+        "audio_sha256": "ed828255ec09f05c0bcaf11dbe59d65495faa33a9ef675d7710b89e559f397d1",
+        "text": "今天的天气真好啊！",
+        "status": "transcribed_unverified",
+        "asr_text": "今天的天气真好啊",
+        "seconds": 0.28349429997615516
+      },
+      {
+        "case_id": "D037",
+        "seed": 17,
+        "audio": "D037_seed17.wav",
+        "audio_sha256": "092c5802d05caa4dad6065faab90d78f301a2bff1bdde76cdbb8fbc5e95619fa",
+        "text": "请大家安静，现在开始听录音。",
+        "status": "transcribed_unverified",
+        "asr_text": "请大家安静现在开始听录音",
+        "seconds": 0.5594812000053935
+      },
+      {
+        "case_id": "D037",
+        "seed": 29,
+        "audio": "D037_seed29.wav",
+        "audio_sha256": "152eeff7e2f925c78c7544bb189cc876aa091a0d67f797edf7dc2e60d9040635",
+        "text": "请大家安静，现在开始听录音。",
+        "status": "transcribed_unverified",
+        "asr_text": "请大家安静现在开始听录音",
+        "seconds": 0.4687593000126071
+      },
+      {
+        "case_id": "D037",
+        "seed": 43,
+        "audio": "D037_seed43.wav",
+        "audio_sha256": "5be8df22f0cc793595cc734365d047b6f79af43e5eb8d057433f9045d8e64fe4",
+        "text": "请大家安静，现在开始听录音。",
+        "status": "transcribed_unverified",
+        "asr_text": "请大家安静现在开始听录音",
+        "seconds": 0.4574358999961987
+      },
+      {
+        "case_id": "D038",
+        "seed": 17,
+        "audio": "D038_seed17.wav",
+        "audio_sha256": "2d4a891fb67aa0b3789d40e917136355e8c44fd022b12266adf50aa1f9c9c928",
+        "text": "我以为你今天不会来了。",
+        "status": "transcribed_unverified",
+        "asr_text": "我以为你今天不会来了",
+        "seconds": 0.30981509998673573
+      },
+      {
+        "case_id": "D038",
+        "seed": 29,
+        "audio": "D038_seed29.wav",
+        "audio_sha256": "9bd0ac63d4ac5d29f9ba69e156c559e45bc688adda154e2f9d8f8910830ebd28",
+        "text": "我以为你今天不会来了。",
+        "status": "transcribed_unverified",
+        "asr_text": "我以为你今天不会来了",
+        "seconds": 0.2874798999982886
+      },
+      {
+        "case_id": "D038",
+        "seed": 43,
+        "audio": "D038_seed43.wav",
+        "audio_sha256": "e50430964ebc1f0c1e55876593e5c3b031a23a5f02a7b09ea9ef75bf31c64946",
+        "text": "我以为你今天不会来了。",
+        "status": "transcribed_unverified",
+        "asr_text": "我以为你今天不会来了",
+        "seconds": 0.3858366000058595
+      },
+      {
+        "case_id": "D039",
+        "seed": 17,
+        "audio": "D039_seed17.wav",
+        "audio_sha256": "bef39a50dd8cd62a92be1debd3f1293952f26436065a6b5496e8d3288c69259c",
+        "text": "你的意思是，我们明天再出发？",
+        "status": "transcribed_unverified",
+        "asr_text": "你的意思是我们明天再出发",
+        "seconds": 0.5508960000006482
+      },
+      {
+        "case_id": "D039",
+        "seed": 29,
+        "audio": "D039_seed29.wav",
+        "audio_sha256": "d74aa48009ad00752ff8f6b9342966bc39da0a59f0e665d676479e34c7f30ce3",
+        "text": "你的意思是，我们明天再出发？",
+        "status": "transcribed_unverified",
+        "asr_text": "你的意思是我们明天再出发",
+        "seconds": 0.5599957999947947
+      },
+      {
+        "case_id": "D039",
+        "seed": 43,
+        "audio": "D039_seed43.wav",
+        "audio_sha256": "cc2e23a92b0c3f29be3f087fc9cdf48f198918ff41473716459f25220b1e27a0",
+        "text": "你的意思是，我们明天再出发？",
+        "status": "transcribed_unverified",
+        "asr_text": "你的意思是我们明天再出发",
+        "seconds": 0.438932199991541
+      },
+      {
+        "case_id": "D040",
+        "seed": 17,
+        "audio": "D040_seed17.wav",
+        "audio_sha256": "4c489d9dfc907ce6cce7999b4781783812ecfeaffe7538a30e85e4fd4acad530",
+        "text": "这么短的时间，你竟然全部做完了！",
+        "status": "transcribed_unverified",
+        "asr_text": "这么短的时间你竟然全部做完了",
+        "seconds": 0.4525158000178635
+      },
+      {
+        "case_id": "D040",
+        "seed": 29,
+        "audio": "D040_seed29.wav",
+        "audio_sha256": "e14c8e0c47103c16fd8c10229a7109a4788b410b33f04f3a179615128a0c9cb6",
+        "text": "这么短的时间，你竟然全部做完了！",
+        "status": "transcribed_unverified",
+        "asr_text": "这么短的时间你竟然全部做完了",
+        "seconds": 0.5007230000046548
+      },
+      {
+        "case_id": "D040",
+        "seed": 43,
+        "audio": "D040_seed43.wav",
+        "audio_sha256": "771909bb1fc80745176c6994e064e0a393d3593d6dab835ca409465305e1e688",
+        "text": "这么短的时间，你竟然全部做完了！",
+        "status": "transcribed_unverified",
+        "asr_text": "这么短的时间你竟然全部做完了",
+        "seconds": 0.4222775000089314
+      },
+      {
+        "case_id": "D041",
+        "seed": 17,
+        "audio": "D041_seed17.wav",
+        "audio_sha256": "5105a38d41943af35d973cf4e555cc2a27962da0a21bfe986d5151cb088caa39",
+        "text": "别着急，我们还有时间，可以慢慢商量。",
+        "status": "transcribed_unverified",
+        "asr_text": "别着急我们还有时间可以慢慢商量",
+        "seconds": 0.42379949998576194
+      },
+      {
+        "case_id": "D041",
+        "seed": 29,
+        "audio": "D041_seed29.wav",
+        "audio_sha256": "70bae7fccab569597259f3afc58dceee8dec62ebeeb4ecc1c5250a223e498eec",
+        "text": "别着急，我们还有时间，可以慢慢商量。",
+        "status": "transcribed_unverified",
+        "asr_text": "别着急我们还有时间可以慢慢商量",
+        "seconds": 0.47084379999432713
+      },
+      {
+        "case_id": "D041",
+        "seed": 43,
+        "audio": "D041_seed43.wav",
+        "audio_sha256": "f7ced5cb3c7c6e387c3d144eac7e7ab9c36354a251d4156a47b9e5ca012a5543",
+        "text": "别着急，我们还有时间，可以慢慢商量。",
+        "status": "transcribed_unverified",
+        "asr_text": "别着急我们还有时间可以慢慢商量",
+        "seconds": 0.4845023000088986
+      },
+      {
+        "case_id": "D042",
+        "seed": 17,
+        "audio": "D042_seed17.wav",
+        "audio_sha256": "f1456c155b65a18a013be395d009997568a81fc9afecc8104957f1d692c76a82",
+        "text": "这里很安静，你可以先休息一会儿。",
+        "status": "transcribed_unverified",
+        "asr_text": "这里很安静你可以先休息一会儿",
+        "seconds": 0.41448880001553334
+      },
+      {
+        "case_id": "D042",
+        "seed": 29,
+        "audio": "D042_seed29.wav",
+        "audio_sha256": "114bec1ae0e1463a31175d3bcf48d4ac79d6b8630c94e0561eeb9ff926e8c983",
+        "text": "这里很安静，你可以先休息一会儿。",
+        "status": "transcribed_unverified",
+        "asr_text": "这里很安静你可以先休息一会儿",
+        "seconds": 0.496779900015099
+      },
+      {
+        "case_id": "D042",
+        "seed": 43,
+        "audio": "D042_seed43.wav",
+        "audio_sha256": "b0ab1dc3b97f646291dbfd81cfdcedb377cf92a39e2699533a549587b4a3736f",
+        "text": "这里很安静，你可以先休息一会儿。",
+        "status": "transcribed_unverified",
+        "asr_text": "这里很安静你可以先休息一会儿",
+        "seconds": 0.4116797000169754
+      },
+      {
+        "case_id": "D043",
+        "seed": 17,
+        "audio": "D043_seed17.wav",
+        "audio_sha256": "ac709be6688a985166ea0efaea2a5bd9bd63ef7fb5614b9b2ba7736ca9968297",
+        "text": "太好了，我们终于拿到比赛的第一名了！",
+        "status": "transcribed_unverified",
+        "asr_text": "太好了我们终于拿到比赛的第一名了",
+        "seconds": 0.4761949999956414
+      },
+      {
+        "case_id": "D043",
+        "seed": 29,
+        "audio": "D043_seed29.wav",
+        "audio_sha256": "6b9bb9d7b3690f0369abaf812b5fc457f24e571a2c180abb8329d6e513c06450",
+        "text": "太好了，我们终于拿到比赛的第一名了！",
+        "status": "transcribed_unverified",
+        "asr_text": "太好了我们终于拿到比赛的第一名了",
+        "seconds": 0.9838025000062771
+      },
+      {
+        "case_id": "D043",
+        "seed": 43,
+        "audio": "D043_seed43.wav",
+        "audio_sha256": "bcefa8a33436ee15998f3831cea1002f55ca722f39e84b5cfea4b29048ed4b5d",
+        "text": "太好了，我们终于拿到比赛的第一名了！",
+        "status": "transcribed_unverified",
+        "asr_text": "太好了我们终于拿到比赛的第一名了",
+        "seconds": 0.8775238999805879
+      },
+      {
+        "case_id": "D044",
+        "seed": 17,
+        "audio": "D044_seed17.wav",
+        "audio_sha256": "5ed084c22e3ed69e5b1708c98bc8d312d3284ec962fd7f65b6f7d65b41a929aa",
+        "text": "听到你被录取的消息，我真为你高兴。",
+        "status": "transcribed_unverified",
+        "asr_text": "听到你被录取的消息我真为你高兴",
+        "seconds": 0.5010697999969125
+      },
+      {
+        "case_id": "D044",
+        "seed": 43,
+        "audio": "D044_seed43.wav",
+        "audio_sha256": "2e5bddf8c098a01158144a1ac26f44eabd2c3a0344c5ae876424a376ac41e769",
+        "text": "听到你被录取的消息，我真为你高兴。",
+        "status": "transcribed_unverified",
+        "asr_text": "听到你被录取的消息我真为你高兴",
+        "seconds": 0.5401262000086717
+      },
+      {
+        "case_id": "D045",
+        "seed": 17,
+        "audio": "D045_seed17.wav",
+        "audio_sha256": "d217d46a5231a5c882409e8279d2afe39fc7f5b7516332d1e624849a06a95bc9",
+        "text": "他搬走以后，我再也没有见过他。",
+        "status": "transcribed_unverified",
+        "asr_text": "他搬走以后我再也没有见过他",
+        "seconds": 0.756310199998552
+      },
+      {
+        "case_id": "D045",
+        "seed": 29,
+        "audio": "D045_seed29.wav",
+        "audio_sha256": "37dfc45aa48de9d8aa07842c49b358c7176c5a54249d295a99ff3fc863232794",
+        "text": "他搬走以后，我再也没有见过他。",
+        "status": "transcribed_unverified",
+        "asr_text": "他搬走以后我再也没有见过他",
+        "seconds": 0.5453158000018448
+      },
+      {
+        "case_id": "D045",
+        "seed": 43,
+        "audio": "D045_seed43.wav",
+        "audio_sha256": "9dc64ddee6cd542c5a7d79d0a64db3f4ff170dfd50123643fc9694fbdbc279cf",
+        "text": "他搬走以后，我再也没有见过他。",
+        "status": "transcribed_unverified",
+        "asr_text": "他搬走以后我再也没有见过他",
+        "seconds": 0.33279859999311157
+      },
+      {
+        "case_id": "D046",
+        "seed": 17,
+        "audio": "D046_seed17.wav",
+        "audio_sha256": "2b0f2b3ed89c935a15e6c4d70f6f12490207aa548c2b6bf06b376d3e5ba2d663",
+        "text": "准备了这么久，最后还是没能参加，真遗憾。",
+        "status": "transcribed_unverified",
+        "asr_text": "准备了这么久最后还是没能参加真遗憾",
+        "seconds": 0.6302423999877647
+      },
+      {
+        "case_id": "D046",
+        "seed": 29,
+        "audio": "D046_seed29.wav",
+        "audio_sha256": "fc3c742ad5152de2b4b863997f22c7e9df7a16ec0a0d32e061e74f582e6f6664",
+        "text": "准备了这么久，最后还是没能参加，真遗憾。",
+        "status": "transcribed_unverified",
+        "asr_text": "准备了这么久最后还是没能参加真遗憾",
+        "seconds": 0.5941313000221271
+      },
+      {
+        "case_id": "D046",
+        "seed": 43,
+        "audio": "D046_seed43.wav",
+        "audio_sha256": "eb5074f91e87cee79693c25ba6339798a61553a080b9bce4c51c99d8368d1e5a",
+        "text": "准备了这么久，最后还是没能参加，真遗憾。",
+        "status": "transcribed_unverified",
+        "asr_text": "准备了这么久最后还是没能参加真遗憾",
+        "seconds": 0.6055969999870285
+      },
+      {
+        "case_id": "D047",
+        "seed": 17,
+        "audio": "D047_seed17.wav",
+        "audio_sha256": "67654e5806da421d8d0427ef7931b452441e0f660b9ab85931d716e9ea532709",
+        "text": "你明明答应过，为什么又不守约定？",
+        "status": "transcribed_unverified",
+        "asr_text": "你明明答应过为什么又不守约定",
+        "seconds": 0.3829474000085611
+      },
+      {
+        "case_id": "D047",
+        "seed": 43,
+        "audio": "D047_seed43.wav",
+        "audio_sha256": "25f221d354babb4fe3b54b817cf822d3f7444447081d8233f38dcc3ea6fb1db2",
+        "text": "你明明答应过，为什么又不守约定？",
+        "status": "transcribed_unverified",
+        "asr_text": "你明明答应过为什么又不守约定",
+        "seconds": 0.4126708999974653
+      },
+      {
+        "case_id": "D048",
+        "seed": 17,
+        "audio": "D048_seed17.wav",
+        "audio_sha256": "f3b65c69e9a9367a0c44d63736c25745880257bc02fc12823885a882bb6de51a",
+        "text": "请不要再打断别人说话了！",
+        "status": "transcribed_unverified",
+        "asr_text": "请不要再打断别人说话了",
+        "seconds": 0.4164333999797236
+      },
+      {
+        "case_id": "D048",
+        "seed": 29,
+        "audio": "D048_seed29.wav",
+        "audio_sha256": "f4d9e63d85924171fbbb7d585ce0796f2e8410a4392ca502d1d46cc1b006231e",
+        "text": "请不要再打断别人说话了！",
+        "status": "transcribed_unverified",
+        "asr_text": "请不要再打断别人说话了",
+        "seconds": 0.31100919999880716
+      },
+      {
+        "case_id": "D048",
+        "seed": 43,
+        "audio": "D048_seed43.wav",
+        "audio_sha256": "df129ad976fa7eee8ea6601ddafd0802720d63bbe46e05b8a52d2c9fd9816dd9",
+        "text": "请不要再打断别人说话了！",
+        "status": "transcribed_unverified",
+        "asr_text": "请不要再打断别人说话了",
+        "seconds": 0.3584621000045445
+      },
+      {
+        "case_id": "D049",
+        "seed": 17,
+        "audio": "D049_seed17.wav",
+        "audio_sha256": "0cac0cda565a08f83e72c02adb6e256e6a0eeb7a259a0f33e8521bbb0f9fa87c",
+        "text": "我已经收到你的消息了。",
+        "status": "transcribed_unverified",
+        "asr_text": "我已经收到你的消息了",
+        "seconds": 0.3214004999899771
+      },
+      {
+        "case_id": "D049",
+        "seed": 29,
+        "audio": "D049_seed29.wav",
+        "audio_sha256": "4dfc73199dc77620e9ff0acbe787da5d6914013d79d902cde11ea585b0da99eb",
+        "text": "我已经收到你的消息了。",
+        "status": "transcribed_unverified",
+        "asr_text": "我已经收到你的消息了",
+        "seconds": 0.3135844000207726
+      },
+      {
+        "case_id": "D049",
+        "seed": 43,
+        "audio": "D049_seed43.wav",
+        "audio_sha256": "0b7c638efe5d7c0fb48a945fbbb8f71ccbc63f486b8463be96a22cec47da9d61",
+        "text": "我已经收到你的消息了。",
+        "status": "transcribed_unverified",
+        "asr_text": "我已经收到你的消息了",
+        "seconds": 0.287921200011624
+      },
+      {
+        "case_id": "D050",
+        "seed": 17,
+        "audio": "D050_seed17.wav",
+        "audio_sha256": "c79cd34c13384432ba7eb7c94361e7835fa97794b7c1536571d3b34113418d89",
+        "text": "我们明天下午在门口见面。",
+        "status": "transcribed_unverified",
+        "asr_text": "我们明天下午在门口见面",
+        "seconds": 0.40343179999035783
+      },
+      {
+        "case_id": "D050",
+        "seed": 29,
+        "audio": "D050_seed29.wav",
+        "audio_sha256": "0045821a29eee583fc0f42e26fb884670b9cb93a2bb23bf3374598f85f2d17b3",
+        "text": "我们明天下午在门口见面。",
+        "status": "transcribed_unverified",
+        "asr_text": "我们明天下午在门口见面",
+        "seconds": 0.4368862000119407
+      },
+      {
+        "case_id": "D050",
+        "seed": 43,
+        "audio": "D050_seed43.wav",
+        "audio_sha256": "6cb3b0836f1dd390734ddb26cea19af6ddbb116222550a03ed21dc109ad713d9",
+        "text": "我们明天下午在门口见面。",
+        "status": "transcribed_unverified",
+        "asr_text": "我们明天下午在门口见面",
+        "seconds": 0.5024478000123054
+      },
+      {
+        "case_id": "D051",
+        "seed": 17,
+        "audio": "D051_seed17.wav",
+        "audio_sha256": "59a43c67f4674a2351545c07c033b8d70e9f5bf63ca4cc9c7d783e1213b35fa5",
+        "text": "如果明天下雨，我们就把原定在操场上举行的活动改到体育馆，请各班班长提前通知同学。",
+        "status": "transcribed_unverified",
+        "asr_text": "如果明天下雨我们就把原定在操场上举行的活动改到体育馆请各班班长提前通知同学",
+        "seconds": 1.5759329000138678
+      },
+      {
+        "case_id": "D051",
+        "seed": 29,
+        "audio": "D051_seed29.wav",
+        "audio_sha256": "49c1e8f3a1b4ec4346c1adf95fa2ea7fa6312ca8a438c5594c673b59a3ab8ac6",
+        "text": "如果明天下雨，我们就把原定在操场上举行的活动改到体育馆，请各班班长提前通知同学。",
+        "status": "transcribed_unverified",
+        "asr_text": "如果明天下雨我们就把原定在操场上举行的活动改到体育馆请各班班长提前通知同学",
+        "seconds": 1.0692164000065532
+      },
+      {
+        "case_id": "D051",
+        "seed": 43,
+        "audio": "D051_seed43.wav",
+        "audio_sha256": "05c21aef23703ef763166208a868e7aed410ae538c46c12dd51b2481fef3f08f",
+        "text": "如果明天下雨，我们就把原定在操场上举行的活动改到体育馆，请各班班长提前通知同学。",
+        "status": "transcribed_unverified",
+        "asr_text": "如果明天下雨我们就把原定在操场上举行的活动改到体育馆请各班班长提前通知同学",
+        "seconds": 1.0181206999986898
+      },
+      {
+        "case_id": "D052",
+        "seed": 17,
+        "audio": "D052_seed17.wav",
+        "audio_sha256": "ecd1e8d356dcb729aaee9f5757e8abdd4cce9d2e944b62783167dac57ca9dd36",
+        "text": "虽然这家饭店离学校比较远，但是价格合适，饭菜也不错，所以周末常有同学一起去。",
+        "status": "transcribed_unverified",
+        "asr_text": "虽然这家饭店离学校比较远但是价格合适饭菜也不错所以周末常有同学一起去",
+        "seconds": 1.3607964999973774
+      },
+      {
+        "case_id": "D052",
+        "seed": 29,
+        "audio": "D052_seed29.wav",
+        "audio_sha256": "b3c1563423d12055d4b9c16784f5ce4d996d1cb0a7af7735eb78d3cf90030cc3",
+        "text": "虽然这家饭店离学校比较远，但是价格合适，饭菜也不错，所以周末常有同学一起去。",
+        "status": "transcribed_unverified",
+        "asr_text": "虽然这家饭店离学校比较远但是价格合适饭菜也不错所以周末常有同学一起去",
+        "seconds": 1.356970699998783
+      },
+      {
+        "case_id": "D052",
+        "seed": 43,
+        "audio": "D052_seed43.wav",
+        "audio_sha256": "7ad960cd3c21022f62e9882f6077f8a96fde1e3a4a34ea0785c8059ebfe79f4e",
+        "text": "虽然这家饭店离学校比较远，但是价格合适，饭菜也不错，所以周末常有同学一起去。",
+        "status": "transcribed_unverified",
+        "asr_text": "虽然这家饭店离学校比较远但是价格合适饭菜也不错所以周末常有同学一起去",
+        "seconds": 1.0398211999854539
+      },
+      {
+        "case_id": "D053",
+        "seed": 17,
+        "audio": "D053_seed17.wav",
+        "audio_sha256": "c4cb297af10df95f73c7bea8762964c7f85dc8fdfdd43e91a3234fc148aa6e91",
+        "text": "老师提醒我们，回答问题之前，先认真阅读题目，再根据录音中的信息选择最合适的答案。",
+        "status": "transcribed_unverified",
+        "asr_text": "老师提醒我们回答问题之前先认真阅读题目再根据录音中的信息选择最合适的答案",
+        "seconds": 1.3200384000083432
+      },
+      {
+        "case_id": "D053",
+        "seed": 29,
+        "audio": "D053_seed29.wav",
+        "audio_sha256": "fd29c981367dd76a828a6f12a51f361c7508a649fbad14d9232d2ec60b5d4729",
+        "text": "老师提醒我们，回答问题之前，先认真阅读题目，再根据录音中的信息选择最合适的答案。",
+        "status": "transcribed_unverified",
+        "asr_text": "老师提醒我们回答问题之前先认真阅读题目再根据录音中的信息选择最合适的答案",
+        "seconds": 1.3808097000000998
+      },
+      {
+        "case_id": "D053",
+        "seed": 43,
+        "audio": "D053_seed43.wav",
+        "audio_sha256": "3ab142785744cb64583183813a6e3aa2d494566d693c8cecc5c6d1df85ecda30",
+        "text": "老师提醒我们，回答问题之前，先认真阅读题目，再根据录音中的信息选择最合适的答案。",
+        "status": "transcribed_unverified",
+        "asr_text": "老师提醒我们回答问题之前先认真阅读题目再根据录音中的信息选择最合适的答案",
+        "seconds": 1.3431730000011157
+      },
+      {
+        "case_id": "D054",
+        "seed": 17,
+        "audio": "D054_seed17.wav",
+        "audio_sha256": "09a64cb9076124b7f682601960e6cc25ff4b4a72522d95d4b53517f5f0fc6054",
+        "text": "为了赶上早上的第一班车，他前一天晚上就收拾好了行李，还特意把闹钟提前了二十分钟。",
+        "status": "transcribed_unverified",
+        "asr_text": "为了赶上早上的第一班车他前一天晚上就收拾好了行李还特意把闹钟提前了二十分钟",
+        "seconds": 1.2261132000130601
+      },
+      {
+        "case_id": "D054",
+        "seed": 29,
+        "audio": "D054_seed29.wav",
+        "audio_sha256": "faef9a309028ffdf66a7ddb053d2e8eea664382644f6153fa43cca3228cc578d",
+        "text": "为了赶上早上的第一班车，他前一天晚上就收拾好了行李，还特意把闹钟提前了二十分钟。",
+        "status": "transcribed_unverified",
+        "asr_text": "为了赶上早上的第一班车他前一天晚上就收拾好了行李还特意把闹钟提前了二十分钟",
+        "seconds": 1.0426866000052541
+      },
+      {
+        "case_id": "D054",
+        "seed": 43,
+        "audio": "D054_seed43.wav",
+        "audio_sha256": "c046b279c5d2aa4efeb38a1fb19d3c934583cd7afcb65b13920ce05a541eb06f",
+        "text": "为了赶上早上的第一班车，他前一天晚上就收拾好了行李，还特意把闹钟提前了二十分钟。",
+        "status": "transcribed_unverified",
+        "asr_text": "为了赶上早上的第一班车他前一天晚上就收拾好了行李还特意把闹钟提前了二十分钟",
+        "seconds": 0.8950150999880861
+      },
+      {
+        "case_id": "D055",
+        "seed": 17,
+        "audio": "D055_seed17.wav",
+        "audio_sha256": "eaf1e5c73e897f180819ef976a76fa62c751b29ec26661f30c32eeeaf6e79d27",
+        "text": "王老师说，参加活动的同学应先在教学楼前集合，然后由工作人员带领，按小组顺序进入会场。",
+        "status": "transcribed_unverified",
+        "asr_text": "王老师说参加活动的同学应先在教学楼前集合然后由工作人员带领按小组顺序进入会场",
+        "seconds": 1.1565917000116315
+      },
+      {
+        "case_id": "D055",
+        "seed": 29,
+        "audio": "D055_seed29.wav",
+        "audio_sha256": "4d274c46843097fea5750e1d61e7ba59299a5470fc232c4ad2992296b572923d",
+        "text": "王老师说，参加活动的同学应先在教学楼前集合，然后由工作人员带领，按小组顺序进入会场。",
+        "status": "transcribed_unverified",
+        "asr_text": "王老师说参加活动的同学应先在教学楼前集合然后由工作人员带领按小组顺序进入会场",
+        "seconds": 1.1036479000176769
+      },
+      {
+        "case_id": "D055",
+        "seed": 43,
+        "audio": "D055_seed43.wav",
+        "audio_sha256": "977adcc212d54a045022bd5f41885db3541460a99a833a799a347a472dca8e6b",
+        "text": "王老师说，参加活动的同学应先在教学楼前集合，然后由工作人员带领，按小组顺序进入会场。",
+        "status": "transcribed_unverified",
+        "asr_text": "王老师说参加活动的同学应先在教学楼前集合然后由工作人员带领按小组顺序进入会场",
+        "seconds": 1.344774500001222
+      },
+      {
+        "case_id": "D056",
+        "seed": 17,
+        "audio": "D056_seed17.wav",
+        "audio_sha256": "74a555bbecae8a6c7e5d6c99c9ab84738f0c4311a666d190c396c9aba212e199",
+        "text": "我原来以为学习一门语言最重要的是记住足够多的词，后来才发现，听懂别人怎样使用这些词同样重要。",
+        "status": "transcribed_unverified",
+        "asr_text": "我原来以为学习一门语言最重要的是记住足够多的词后来才发现听懂别人怎样使用这些词同样重要",
+        "seconds": 1.1418418000102974
+      },
+      {
+        "case_id": "D056",
+        "seed": 29,
+        "audio": "D056_seed29.wav",
+        "audio_sha256": "105397e7e26c54209caaf58adecadbdd61d4be65ba905b2fb31379738e8a8935",
+        "text": "我原来以为学习一门语言最重要的是记住足够多的词，后来才发现，听懂别人怎样使用这些词同样重要。",
+        "status": "transcribed_unverified",
+        "asr_text": "我原来以为学习一门语言最重要的是记住足够多的词后来才发现听懂别人怎样使用这些词同样重要",
+        "seconds": 1.4781814999878407
+      },
+      {
+        "case_id": "D056",
+        "seed": 43,
+        "audio": "D056_seed43.wav",
+        "audio_sha256": "39c6cdf940338531ff33fb387b9e3c0700bcb2ad94a32db4df3876bd6666d401",
+        "text": "我原来以为学习一门语言最重要的是记住足够多的词，后来才发现，听懂别人怎样使用这些词同样重要。",
+        "status": "transcribed_unverified",
+        "asr_text": "我原来以为学习一门语言最重要的是记住足够多的词后来才发现听懂别人怎样使用这些词同样重要",
+        "seconds": 1.3990683000010904
+      },
+      {
+        "case_id": "D057",
+        "seed": 17,
+        "audio": "D057_seed17.wav",
+        "audio_sha256": "6e63a648c7b47f4cfe1eec2515c181e6d468501385346d54721bcb1a7c20b418",
+        "text": "这次展览不仅介绍了城市过去的生活，还通过照片和录音，让参观者了解不同年代的人们怎样工作和学习。",
+        "status": "transcribed_unverified",
+        "asr_text": "这次展览不仅介绍了城市过去的生活还通过照片和录音让参观者了解不同年代的人们怎样工作和学习",
+        "seconds": 1.259648000006564
+      },
+      {
+        "case_id": "D057",
+        "seed": 29,
+        "audio": "D057_seed29.wav",
+        "audio_sha256": "0ca5e370d947fd55d5534f7200b9bcda4664446a82b4dce5ff81c7482c2b0551",
+        "text": "这次展览不仅介绍了城市过去的生活，还通过照片和录音，让参观者了解不同年代的人们怎样工作和学习。",
+        "status": "transcribed_unverified",
+        "asr_text": "这次展览不仅介绍了城市过去的生活还通过照片和录音让参观者了解不同年代的人们怎样工作和学习",
+        "seconds": 1.2925725000095554
+      },
+      {
+        "case_id": "D057",
+        "seed": 43,
+        "audio": "D057_seed43.wav",
+        "audio_sha256": "412bfc9a24ec078f31eef3a4a458d8c0bfd230945924b2b53b8c4f9f6a09bc19",
+        "text": "这次展览不仅介绍了城市过去的生活，还通过照片和录音，让参观者了解不同年代的人们怎样工作和学习。",
+        "status": "transcribed_unverified",
+        "asr_text": "这次展览不仅介绍了城市过去的生活还通过照片和录音让参观者了解不同年代的人们怎样工作和学习",
+        "seconds": 1.0939757000014652
+      },
+      {
+        "case_id": "D058",
+        "seed": 43,
+        "audio": "D058_seed43.wav",
+        "audio_sha256": "61eefae5f12d47d8ab5dc8e648e053b22275d0b60dbe9b7a631ef381a229c9de",
+        "text": "请注意，开往机场的公交车今天临时改道，原来在图书馆门口上车的乘客，需要到前方路口的临时站点等候。",
+        "status": "transcribed_unverified",
+        "asr_text": "请注意开往机场的公交车今天临时改道原来在图书馆门口上车的乘客需要到前方路口的临时站点等候",
+        "seconds": 0.9455950999981724
+      },
+      {
+        "case_id": "D059",
+        "seed": 17,
+        "audio": "D059_seed17.wav",
+        "audio_sha256": "d00790b587ff7c1aac75308a52b9f7495d607add8a97f09a00fecd8b291ff37f",
+        "text": "他本来打算下课后先去图书馆还书，再去超市买东西，可是临时接到朋友的电话，只好先去车站接人。",
+        "status": "transcribed_unverified",
+        "asr_text": "他本来打算下课后先去图书馆还书再去超市买东西可是临时接到朋友的电话只好先去车站接人",
+        "seconds": 0.8845370999770239
+      },
+      {
+        "case_id": "D059",
+        "seed": 29,
+        "audio": "D059_seed29.wav",
+        "audio_sha256": "400b923cdcc1928020b83db8f4e95d9b0a2baefa9545acfac6b01d0f01ef8f78",
+        "text": "他本来打算下课后先去图书馆还书，再去超市买东西，可是临时接到朋友的电话，只好先去车站接人。",
+        "status": "transcribed_unverified",
+        "asr_text": "他本来打算下课后先去图书馆还书再去超市买东西可是临时接到朋友的电话只好先去车站接人",
+        "seconds": 0.8967802999832202
+      },
+      {
+        "case_id": "D059",
+        "seed": 43,
+        "audio": "D059_seed43.wav",
+        "audio_sha256": "3100edd78e488aafa5f3590329a1e4f7b7b63e20ccd4f1a4c9155c0faab5035a",
+        "text": "他本来打算下课后先去图书馆还书，再去超市买东西，可是临时接到朋友的电话，只好先去车站接人。",
+        "status": "transcribed_unverified",
+        "asr_text": "他本来打算下课后先去图书馆还书再去超市买东西可是临时接到朋友的电话只好先去车站接人",
+        "seconds": 0.9640629999921657
+      },
+      {
+        "case_id": "D060",
+        "seed": 17,
+        "audio": "D060_seed17.wav",
+        "audio_sha256": "1fd7ad75c372dbb19d5f2df169b1c94cc7289ebc63814140c1a16f75f78306e6",
+        "text": "第一次听到这个消息时，我并没有马上相信；直到第二天看到正式通知，才知道我们准备了很久的活动真的要开始了。",
+        "status": "transcribed_unverified",
+        "asr_text": "第一次听到这个消息时我并没有马上相信直到第二天看到正式通知才知道我们准备了很久的活动真的要开始了",
+        "seconds": 1.038468999991892
+      },
+      {
+        "case_id": "D060",
+        "seed": 29,
+        "audio": "D060_seed29.wav",
+        "audio_sha256": "07f3d7feb81d4198c738badad916e57d03cd61b2d851e7c4c1be693712c1d31d",
+        "text": "第一次听到这个消息时，我并没有马上相信；直到第二天看到正式通知，才知道我们准备了很久的活动真的要开始了。",
+        "status": "transcribed_unverified",
+        "asr_text": "第一次听到这个消息时我并没有马上相信直到第二天看到正式通知才知道我们准备了很久的活动真的要开始了",
+        "seconds": 1.661383200000273
+      },
+      {
+        "case_id": "D060",
+        "seed": 43,
+        "audio": "D060_seed43.wav",
+        "audio_sha256": "39f53c693088e45bcb12844cc695ea46650e5871d34055a12539432aa5a8bb15",
+        "text": "第一次听到这个消息时，我并没有马上相信；直到第二天看到正式通知，才知道我们准备了很久的活动真的要开始了。",
+        "status": "transcribed_unverified",
+        "asr_text": "第一次听到这个消息时我并没有马上相信直到第二天看到正式通知才知道我们准备了很久的活动真的要开始了",
+        "seconds": 1.3122040999878664
+      }
+    ],
+    "asr_failed": []
+  },
+  "human_feedback": [
+    {
+      "case_id": "D044",
+      "seed": 29,
+      "model": "firered",
+      "verdict": "incorrect",
+      "notes_original": "录读为误",
+      "audio_quality_issue_reported": false,
+      "audio_sha256": "843e6921157b38f52bf412a19f15c62e273db0f424b9138d68c624355f98f45e",
+      "source_sha256": "d52db13709ed11859a4ab30effc31b8fe313f14bc048798c7cd011386966e320",
+      "reviewed_at": "2026-11-13T13:26:02.370Z",
+      "description": "用户确认内容错误：录读为误"
+    },
+    {
+      "case_id": "D047",
+      "seed": 29,
+      "model": "firered",
+      "verdict": "incorrect",
+      "notes_original": "漏读了一个明",
+      "audio_quality_issue_reported": false,
+      "audio_sha256": "d117d656847b0fbac2a9c87dea00855540470cfd5a64534e53988da8e189691c",
+      "source_sha256": "d52db13709ed11859a4ab30effc31b8fe313f14bc048798c7cd011386966e320",
+      "reviewed_at": "2026-11-13T13:26:02.370Z",
+      "description": "用户确认内容错误：漏读了一个明"
+    },
+    {
+      "case_id": "D058",
+      "seed": 17,
+      "model": "firered",
+      "verdict": "incorrect",
+      "notes_original": "等读为顶",
+      "audio_quality_issue_reported": false,
+      "audio_sha256": "3ff0edb650ebebb4fb7ca4df4781f71aa12f2b856770bda02d82d13fc72758d4",
+      "source_sha256": "d52db13709ed11859a4ab30effc31b8fe313f14bc048798c7cd011386966e320",
+      "reviewed_at": "2026-11-13T13:26:02.370Z",
+      "description": "用户确认内容错误：等读为顶"
+    }
+  ]
+}

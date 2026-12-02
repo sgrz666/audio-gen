@@ -1,0 +1,32 @@
+{
+  "phase": "initial",
+  "status": "completed",
+  "elapsed_seconds": 237.98918561637402,
+  "optimizer_steps_observed": 20,
+  "intervals_between_optimizer_steps_s": [
+    8.436026811599731,
+    0.1548791602253914,
+    0.1392088457942009,
+    0.29103536158800125,
+    0.14951622486114502,
+    0.14264768362045288,
+    0.1614045351743698,
+    0.1567220240831375,
+    0.15021129697561264,
+    0.1391734629869461,
+    0.13533519953489304,
+    0.13297764211893082,
+    0.14420948922634125,
+    0.2132047712802887,
+    0.19907641410827637,
+    0.1443016305565834,
+    0.1344749554991722,
+    0.1398444101214409,
+    0.1462460607290268
+  ],
+  "peak_allocated_bytes": 15664032768,
+  "peak_reserved_bytes": 15961423872,
+  "torch": "2.8.0+cu128",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "scope": "Engineering-only; intervals include instrumentation and occasional saves, not a full-training duration estimate"
+}

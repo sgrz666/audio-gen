@@ -1,0 +1,13 @@
+{
+  "role": "C",
+  "text": "小王把水倒了吗？他倒了一杯水。",
+  "seed": 17,
+  "reference": "HSK6-3_Q16_U01",
+  "cache_limit": 768,
+  "steps": {
+    "available": 583,
+    "used": 44
+  },
+  "budget_reached": false,
+  "sha256": "cb90bca25e69bdaad2884771badc50b2cb5736f40d43540d91e820d9c69ec257"
+}

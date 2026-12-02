@@ -1,0 +1,12 @@
+{
+  "name": "C_12_设问选项_s29",
+  "text": "第十二题。请问，排练先从哪里开始？甲，第一段。乙，中间一段。丙，最后一段。",
+  "role": "C",
+  "seed": 29,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 8.64,
+  "sha256": "4e018a787f625225715bd931659bccb7a9657d6e91ee5670e98b355dfa1d4576",
+  "status": "generated"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "L1Q1_1_A_s17",
+  "text": "桌子上有三个杯子，红的是我的。",
+  "role": "A",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 4.16,
+  "sha256": "c2330a3a02d306dfd78dcb5aac0d5dd4e682a3e9671fc577410b34c0db8d28a5",
+  "status": "generated"
+}

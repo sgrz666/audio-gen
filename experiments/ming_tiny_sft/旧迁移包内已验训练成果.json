@@ -1,0 +1,177 @@
+[
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/audio8_cluster0_verified.tar.gz",
+    "bytes": 955513303,
+    "sha256": "e7142dabec46346d1b6748ad3934115fc4b0f33f91b85a8cdff08bdea2852562",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/audio8_cluster1_verified.tar.gz",
+    "bytes": 955117904,
+    "sha256": "dede55426feb9189c43ef9e13d4046348934c000d1e6263a4463b38b4e010ecc",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/audio8_cluster2_verified.tar.gz",
+    "bytes": 955359993,
+    "sha256": "2a03cb5c69bc30bbb6f374888146f9eb1c88aea6a87831b639a97d38a6b32af5",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/m5_cluster0_verified.tar.gz",
+    "bytes": 882585297,
+    "sha256": "c87e868437a6c6395146b5ba2bc6e6ceac012e8e85887c56e5c507da2093c891",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/m5_cluster1_verified.tar.gz",
+    "bytes": 887833959,
+    "sha256": "7ca5029ed777ed66ba65b0a1b340d0f81bbdbbd4e82497d2b4e7e4afc438874a",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/m5_cluster2_verified.tar.gz",
+    "bytes": 884643121,
+    "sha256": "50fb245a3dbabbd1f2776a1f65b0a776d246a38da8ff3a0a6952149865306e63",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/ming05_cluster0_verified.tar.gz",
+    "bytes": 762451401,
+    "sha256": "42494d0e0eb4e67eacc83cf3da6a1f6d840d87d429113e008fcaf872613e53f6",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/ming05_cluster1_verified.tar.gz",
+    "bytes": 763149780,
+    "sha256": "5c4cc98debe25804e1bd3e5b479a14325cc04153ceed4ababf6620f275e02583",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/ming05_cluster2_verified.tar.gz",
+    "bytes": 762855703,
+    "sha256": "a14fefa95ad3a5fb1c3f1c1caec9acc4c90edf720e223f3e30c675487b43c0c3",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/ming05_speed_cluster1_verified.tar.gz",
+    "bytes": 763419644,
+    "sha256": "bd8399cf3c099592868c8eb2bc9b9dc9f7e839365c44cc757a04f7ecd1bc5e33",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/moss4_cluster0_verified.tar.gz",
+    "bytes": 37397045,
+    "sha256": "00e6d7469390477e801eb635afff2eeeb78d771d10d6c1065b1b8685c7753fde",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/moss4_cluster1_verified.tar.gz",
+    "bytes": 36724158,
+    "sha256": "0e301a2d97f39d94824f851f95522e8d3b15427c9bf3e2a45c52f64d7f59832c",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/moss4_cluster2_verified.tar.gz",
+    "bytes": 37179953,
+    "sha256": "ebdcae4a6a9cb3d1996c4d6827175d488fff56957d68b980643c88641ff670fa",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/moss8_cluster0_verified.tar.gz",
+    "bytes": 47768616,
+    "sha256": "b06c866d6cb7fc6921a62d4316f1f6b210eed7cc044b424f5e0156d2f08eb427",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/moss8_cluster1_verified.tar.gz",
+    "bytes": 46859318,
+    "sha256": "72b988d99925179528ea0b56904170010952ed88dccca178d1bc8f239969759d",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/moss8_cluster2_verified.tar.gz",
+    "bytes": 47327652,
+    "sha256": "d334406e91e6dbb72c2e7b59dc893e370bbc207452f0113e8b350346305d014b",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/mossrt_cluster0_verified.tar.gz",
+    "bytes": 20014351,
+    "sha256": "8fcea279bb397fd7561558536f38b6adcbeecedbea2be85bfa1de5807481f7c3",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/mossrt_cluster1_verified.tar.gz",
+    "bytes": 19353371,
+    "sha256": "f61bddc01ecae83898c4e8e4d74124afb753390f2a2623562889473b5ab3d5ee",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/mossrt_cluster2_verified.tar.gz",
+    "bytes": 19727444,
+    "sha256": "da7eade77531c737877b75a6b476b2722e453610c85c55732467ddf4882ef18a",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/qwen17_cluster0_verified.tar.gz",
+    "bytes": 3043117632,
+    "sha256": "71f2c845c0244a825f7733201f5df651c1609d81f0715bfb19f94f462dacbd24",
+    "optimizer_included": null
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/qwen17_cluster1_verified.tar.gz",
+    "bytes": 3041886642,
+    "sha256": "93f8ee0defb05b6e3c3487e4a186eece6340393ce39621af27776e1f2453f6f3",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/qwen17_cluster2_verified.tar.gz",
+    "bytes": 3042827908,
+    "sha256": "fba09e0898702cafca754e8f42b29cbef20f024208329f7b85ea0fac3b4be940",
+    "optimizer_included": false
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/voxcpm2_cluster0_verified.tar.gz",
+    "bytes": 399299250,
+    "sha256": "7b8d8d94fcced61920d9234e6702b2ac4178d7037a819104bbcf6d7f21816776",
+    "optimizer_included": null
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/voxcpm2_cluster1_verified.tar.gz",
+    "bytes": 398617633,
+    "sha256": "acd117b9bd46f5544d5a2991b6f171d922bfa2ff94e064c8340683f5994c56fa",
+    "optimizer_included": null
+  },
+  {
+    "container": "项目完整迁移_20261115_205804.zip",
+    "member": "emergency_backup/trained_models/voxcpm2_cluster2_verified.tar.gz",
+    "bytes": 399205330,
+    "sha256": "3778b8c10d9b67818b39a3b1f75a375efa5ee9e860eeca175629bdf82555ceb8",
+    "optimizer_included": false
+  }
+]

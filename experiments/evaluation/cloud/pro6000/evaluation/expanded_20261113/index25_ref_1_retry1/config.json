@@ -1,0 +1,142 @@
+{
+  "model_source": {
+    "repo": "IndexTeam/IndexTTS-2.5",
+    "revision": "c39ce5ba981572cb187443877ff559dfb246ce63",
+    "download_endpoint": "https://hf-mirror.com",
+    "files": [
+      {
+        "file": ".gitattributes",
+        "size": 1589,
+        "sha256": null
+      },
+      {
+        "file": "LICENSE",
+        "size": 10553,
+        "sha256": null
+      },
+      {
+        "file": "README.md",
+        "size": 4272,
+        "sha256": null
+      },
+      {
+        "file": "codec.pth",
+        "size": 607290935,
+        "sha256": "d15cbed16a40f478438c961fb043f68dfa6353bf56c966761315db3433e9722c"
+      },
+      {
+        "file": "config.yaml",
+        "size": 2860,
+        "sha256": null
+      },
+      {
+        "file": "feat1.pt",
+        "size": 57170,
+        "sha256": "f219cb447d80216ba615666da2ff8d63ac544eee26657f3a7b278692bf7a67c4"
+      },
+      {
+        "file": "feat2.pt",
+        "size": 374866,
+        "sha256": "9c4292e96dee535aea9a6206e9a0c856dd578dde9212acdb16dd3ada4d12bf80"
+      },
+      {
+        "file": "gpt.pth",
+        "size": 3259599833,
+        "sha256": "43a8f4c30eccdf201958d3b9713511482c19d56dc20b0b1c4ee1e6b080b19d85"
+      },
+      {
+        "file": "multilingual_zh_ja_yue_char_del.tiktoken",
+        "size": 907395,
+        "sha256": null
+      },
+      {
+        "file": "qwen0.6bemo4-merge/Modelfile",
+        "size": 360,
+        "sha256": null
+      },
+      {
+        "file": "qwen0.6bemo4-merge/added_tokens.json",
+        "size": 707,
+        "sha256": null
+      },
+      {
+        "file": "qwen0.6bemo4-merge/chat_template.jinja",
+        "size": 550,
+        "sha256": null
+      },
+      {
+        "file": "qwen0.6bemo4-merge/config.json",
+        "size": 727,
+        "sha256": null
+      },
+      {
+        "file": "qwen0.6bemo4-merge/generation_config.json",
+        "size": 117,
+        "sha256": null
+      },
+      {
+        "file": "qwen0.6bemo4-merge/merges.txt",
+        "size": 1671853,
+        "sha256": null
+      },
+      {
+        "file": "qwen0.6bemo4-merge/model.safetensors",
+        "size": 1192135096,
+        "sha256": "11293257a8df593c154a8ecd5fc039f3076de35411e35f06d41b471e136f6641"
+      },
+      {
+        "file": "qwen0.6bemo4-merge/special_tokens_map.json",
+        "size": 616,
+        "sha256": null
+      },
+      {
+        "file": "qwen0.6bemo4-merge/tokenizer.json",
+        "size": 11422654,
+        "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+      },
+      {
+        "file": "qwen0.6bemo4-merge/tokenizer_config.json",
+        "size": 5433,
+        "sha256": null
+      },
+      {
+        "file": "qwen0.6bemo4-merge/vocab.json",
+        "size": 2776833,
+        "sha256": null
+      },
+      {
+        "file": "s2mel.pth",
+        "size": 414908601,
+        "sha256": "9b1b0003fc189c94cc349758d7ebc25f903b7eb2de4602879959cc64ce816456"
+      },
+      {
+        "file": "wav2vec2bert_stats.pt",
+        "size": 9343,
+        "sha256": "c9c176c2b8850ab2e3ba828bbfa969deaf4566ce55db5f2687b8430b87526ad2"
+      }
+    ]
+  },
+  "reference": {
+    "sample_id": "HSK4-4_Q04_U02",
+    "candidate_cluster": "1",
+    "text": "这座城市不但气候很适合人们生活,而且景色也很漂亮。我真希望自己可以永远留在这里",
+    "duration": 13.088,
+    "identity_confirmed": false,
+    "audio": "HSK4-4_Q04_U02.wav",
+    "sha256": "254c009cd6bd2cc40ab5610550884702eb21a530d825a216a6c141d1a63969f5",
+    "usage": "Fixed development reference; identity and transcript not yet independently human-verified; not a final training speaker label"
+  },
+  "condition": "Base voice cloning; fixed development reference, identity and transcript unverified",
+  "attention_backend": "official default; acceleration/deepspeed/torch_compile/cuda_kernel disabled",
+  "use_bf16": true,
+  "use_qwen_emo": false,
+  "timing_boundary": "infer including output WAV write and read",
+  "text_frontend": "official default",
+  "language": "Chinese",
+  "torch": "2.8.0+cu128",
+  "python": "3.11.18",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "runner_sha256": "ec07d21e00fa6e0782e934a866481f8d7688924d3518aa86fad02610d6ecce04",
+  "protocol_sha256": "a78c800aaf325d8764068a6cf5e7380ce230254bdf325f5c4f06826d765af355",
+  "seed_method": "random.seed + numpy.random.seed + torch.manual_seed + torch.cuda.manual_seed_all"
+}

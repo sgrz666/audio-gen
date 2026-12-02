@@ -1,0 +1,81 @@
+{
+  "model": "3dspeaker_speech_campplus_sv_zh-cn_16k-common.onnx",
+  "model_sha256": "f682b514c05d947ee3fa91cd6ec6c5c7543479a128373fa29b1faedccd21fd11",
+  "runtime_version": "2.0.1",
+  "samples": 7046,
+  "anchors": [
+    "HSK4-1_Q01_U03",
+    "HSK4-1_Q09_U03",
+    "HSK4-1_Q13_U04"
+  ],
+  "anchor_labels": [
+    "MALE",
+    "FEMALE",
+    "NARRATOR"
+  ],
+  "anchor_pairwise_cosine": [
+    [
+      1.0000001192092896,
+      0.3335888683795929,
+      0.5039944648742676
+    ],
+    [
+      0.3335888683795929,
+      1.000000238418579,
+      0.5001667737960815
+    ],
+    [
+      0.5039944648742676,
+      0.5001667737960815,
+      0.9999998807907104
+    ]
+  ],
+  "provisional_matches": 3260,
+  "review": 3786,
+  "original_label_disagreements": 825,
+  "cluster_samples": 3256,
+  "cluster_sensitivity": {
+    "0.3": {
+      "clusters": 10,
+      "clusters_at_least_10": 4,
+      "largest_sizes": [
+        1479,
+        930,
+        666,
+        169,
+        4,
+        2,
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    "0.4": {
+      "clusters": 3,
+      "clusters_at_least_10": 3,
+      "largest_sizes": [
+        1484,
+        1106,
+        666
+      ]
+    },
+    "0.5": {
+      "clusters": 2,
+      "clusters_at_least_10": 2,
+      "largest_sizes": [
+        1772,
+        1484
+      ]
+    }
+  },
+  "thresholds_calibrated": false,
+  "identity_accuracy_measured": false,
+  "limitations": [
+    "Anchors inherit prior metadata confirmation, not independently reverified.",
+    "Cosine scores are not probabilities. Thresholds are screening heuristics.",
+    "Clusters are not verified real speaker counts.",
+    "No overlap detection or within-clip speaker diarization performed."
+  ],
+  "elapsed_seconds": 47.43620204925537
+}

@@ -1,0 +1,13 @@
+{
+  "role": "B",
+  "text": "雨，越下越大了。我没带伞，怎么办？",
+  "seed": 29,
+  "reference": "HSK5-3_Q13_U02",
+  "cache_limit": 768,
+  "steps": {
+    "available": 586,
+    "used": 58
+  },
+  "budget_reached": false,
+  "sha256": "5152f73f36da67393f52b6b6c310f17ccb25029d3016fda206800e6288ae55ea"
+}

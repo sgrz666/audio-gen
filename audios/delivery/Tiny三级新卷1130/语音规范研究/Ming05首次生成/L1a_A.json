@@ -1,0 +1,13 @@
+{
+  "role": "A",
+  "text": "桌上有三个苹果。我只拿一个。",
+  "seed": 17,
+  "reference": "HSK4-1_Q01_U03",
+  "cache_limit": 768,
+  "steps": {
+    "available": 584,
+    "used": 49
+  },
+  "budget_reached": false,
+  "sha256": "42bb3f1f55ad6a69530d99271d306893e5b473343c07e1bae2e7daaf4a2298e5"
+}

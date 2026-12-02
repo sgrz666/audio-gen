@@ -1,0 +1,1 @@
+{"role": "C", "text": "现在开始第六到十题", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 590, "used": 33}, "budget_reached": false, "sha256": "05cf6aeaf4aea84f420e8c4751acc9d16fce799e0748985d363af62bb377d3b6"}

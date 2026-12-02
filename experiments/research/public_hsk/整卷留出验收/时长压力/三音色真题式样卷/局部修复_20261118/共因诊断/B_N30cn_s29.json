@@ -1,0 +1,27 @@
+{
+  "id": "B_N30cn_s29",
+  "case": "N30cn",
+  "role": "B",
+  "text": "第三十题。请问，乘客应在哪里下车？",
+  "adapter": true,
+  "cfg": 2.0,
+  "seed": 29,
+  "group": "new_context",
+  "device": "cuda:0",
+  "reference": "HSK5-3_Q13_U02",
+  "prompt_text": "这个演员把小说里的人物演活了简直跟我心目中的女主角一模一样。",
+  "cache": 1024,
+  "sigma": 0.25,
+  "temperature": 0.0,
+  "raw_text": true,
+  "trim_silence": false,
+  "max_decode_steps": 1000,
+  "status": "generated",
+  "seconds": 5.04,
+  "sha256": "610ac4b6bb77265106f12b679b7a96a75656c38dbfb8046b9fe546d5c5063cf6",
+  "elapsed_seconds": 7.233999999999924,
+  "steps": {
+    "available": 844,
+    "used": 63
+  }
+}

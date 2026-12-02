@@ -1,0 +1,362 @@
+[
+  {
+    "id": "A_00",
+    "role": "A",
+    "text": "这本书你什么时候还？明天下午还就行。",
+    "start": 0.0,
+    "seconds": 5.6,
+    "fragments": 1
+  },
+  {
+    "id": "A_01",
+    "role": "A",
+    "text": "这把伞我还没还给她。",
+    "start": 6.1,
+    "seconds": 3.1,
+    "fragments": 1
+  },
+  {
+    "id": "A_02",
+    "role": "A",
+    "text": "雨停了，路面还很滑。",
+    "start": 11.2,
+    "seconds": 3.3,
+    "fragments": 1
+  },
+  {
+    "id": "A_03",
+    "role": "A",
+    "text": "除了红笔，他还带了两支铅笔。",
+    "start": 15.0,
+    "seconds": 4.0,
+    "fragments": 1
+  },
+  {
+    "id": "A_04",
+    "role": "A",
+    "text": "她除了画画，还书写了几幅春联。",
+    "start": 21.0,
+    "seconds": 4.4,
+    "fragments": 1
+  },
+  {
+    "id": "A_05",
+    "role": "A",
+    "text": "风越吹越冷，我们回屋吧。",
+    "start": 25.9,
+    "seconds": 3.7,
+    "fragments": 1
+  },
+  {
+    "id": "A_06",
+    "role": "A",
+    "text": "你越着急，就越容易忘东西。",
+    "start": 31.6,
+    "seconds": 4.0,
+    "fragments": 1
+  },
+  {
+    "id": "A_07",
+    "role": "A",
+    "text": "那条山路越往上走越窄，后来只能一个人通过。",
+    "start": 36.1,
+    "seconds": 6.2,
+    "fragments": 1
+  },
+  {
+    "id": "A_08",
+    "role": "A",
+    "text": "他穿越树林，沿着小路回家。",
+    "start": 44.3,
+    "seconds": 3.7,
+    "fragments": 1
+  },
+  {
+    "id": "A_09",
+    "role": "A",
+    "text": "她把围巾挂在木架上，才弯腰去系鞋带。",
+    "start": 48.5,
+    "seconds": 5.3,
+    "fragments": 1
+  },
+  {
+    "id": "A_10",
+    "role": "A",
+    "text": "那天下午散会以后，我们走到楼下的小花园里，等刚到的同事一起回家。",
+    "start": 55.8,
+    "seconds": 9.1,
+    "fragments": 2
+  },
+  {
+    "id": "A_11",
+    "role": "A",
+    "text": "她把围巾挂在木架上。",
+    "start": 65.4,
+    "seconds": 3.3,
+    "fragments": 1
+  },
+  {
+    "id": "A_12",
+    "role": "A",
+    "text": "雨越下越大了，咱们等一会儿再走吧。",
+    "start": 70.7,
+    "seconds": 4.7,
+    "fragments": 1
+  },
+  {
+    "id": "A_13",
+    "role": "A",
+    "text": "星期五以前还就行，今天才星期二。",
+    "start": 75.9,
+    "seconds": 5.0,
+    "fragments": 1
+  },
+  {
+    "id": "A_14",
+    "role": "A",
+    "text": "上个星期，我们班到村里看望一位老师。他退休以后，每周三都给村里的孩子讲故事。那天，他请我们把带来的旧书放在窗边的书架上，说孩子们放学后就能来借。",
+    "start": 82.9,
+    "seconds": 20.2,
+    "fragments": 4
+  },
+  {
+    "id": "B_00",
+    "role": "B",
+    "text": "这本书你什么时候还？明天下午还就行。",
+    "start": 103.6,
+    "seconds": 4.0,
+    "fragments": 1
+  },
+  {
+    "id": "B_01",
+    "role": "B",
+    "text": "这把伞我还没还给她。",
+    "start": 109.6,
+    "seconds": 2.4,
+    "fragments": 1
+  },
+  {
+    "id": "B_02",
+    "role": "B",
+    "text": "雨停了，路面还很滑。",
+    "start": 112.5,
+    "seconds": 3.1,
+    "fragments": 1
+  },
+  {
+    "id": "B_03",
+    "role": "B",
+    "text": "除了红笔，他还带了两支铅笔。",
+    "start": 117.6,
+    "seconds": 3.2,
+    "fragments": 1
+  },
+  {
+    "id": "B_04",
+    "role": "B",
+    "text": "她除了画画，还书写了几幅春联。",
+    "start": 121.3,
+    "seconds": 3.8,
+    "fragments": 1
+  },
+  {
+    "id": "B_05",
+    "role": "B",
+    "text": "风越吹越冷，我们回屋吧。",
+    "start": 127.1,
+    "seconds": 2.9,
+    "fragments": 1
+  },
+  {
+    "id": "B_06",
+    "role": "B",
+    "text": "你越着急，就越容易忘东西。",
+    "start": 130.5,
+    "seconds": 3.1,
+    "fragments": 1
+  },
+  {
+    "id": "B_07",
+    "role": "B",
+    "text": "那条山路越往上走越窄，后来只能一个人通过。",
+    "start": 135.6,
+    "seconds": 5.8,
+    "fragments": 1
+  },
+  {
+    "id": "B_08",
+    "role": "B",
+    "text": "他穿越树林，沿着小路回家。",
+    "start": 141.9,
+    "seconds": 3.4,
+    "fragments": 1
+  },
+  {
+    "id": "B_09",
+    "role": "B",
+    "text": "她把围巾挂在木架上，才弯腰去系鞋带。",
+    "start": 147.3,
+    "seconds": 4.4,
+    "fragments": 1
+  },
+  {
+    "id": "B_10",
+    "role": "B",
+    "text": "那天下午散会以后，我们走到楼下的小花园里，等刚到的同事一起回家。",
+    "start": 152.2,
+    "seconds": 7.6,
+    "fragments": 2
+  },
+  {
+    "id": "B_11",
+    "role": "B",
+    "text": "她把围巾挂在木架上。",
+    "start": 161.8,
+    "seconds": 2.4,
+    "fragments": 1
+  },
+  {
+    "id": "B_12",
+    "role": "B",
+    "text": "雨越下越大了，咱们等一会儿再走吧。",
+    "start": 164.7,
+    "seconds": 4.6,
+    "fragments": 1
+  },
+  {
+    "id": "B_13",
+    "role": "B",
+    "text": "星期五以前还就行，今天才星期二。",
+    "start": 171.3,
+    "seconds": 4.2,
+    "fragments": 1
+  },
+  {
+    "id": "B_14",
+    "role": "B",
+    "text": "上个星期，我们班到村里看望一位老师。他退休以后，每周三都给村里的孩子讲故事。那天，他请我们把带来的旧书放在窗边的书架上，说孩子们放学后就能来借。",
+    "start": 176.0,
+    "seconds": 17.5,
+    "fragments": 4
+  },
+  {
+    "id": "C_00",
+    "role": "C",
+    "text": "这本书你什么时候还？明天下午还就行。",
+    "start": 195.5,
+    "seconds": 4.0,
+    "fragments": 1
+  },
+  {
+    "id": "C_01",
+    "role": "C",
+    "text": "这把伞我还没还给她。",
+    "start": 200.0,
+    "seconds": 2.6,
+    "fragments": 1
+  },
+  {
+    "id": "C_02",
+    "role": "C",
+    "text": "雨停了，路面还很滑。",
+    "start": 204.6,
+    "seconds": 3.0,
+    "fragments": 1
+  },
+  {
+    "id": "C_03",
+    "role": "C",
+    "text": "除了红笔，他还带了两支铅笔。",
+    "start": 208.1,
+    "seconds": 3.6,
+    "fragments": 1
+  },
+  {
+    "id": "C_04",
+    "role": "C",
+    "text": "她除了画画，还书写了几幅春联。",
+    "start": 213.7,
+    "seconds": 3.7,
+    "fragments": 1
+  },
+  {
+    "id": "C_05",
+    "role": "C",
+    "text": "风越吹越冷，我们回屋吧。",
+    "start": 217.9,
+    "seconds": 2.9,
+    "fragments": 1
+  },
+  {
+    "id": "C_06",
+    "role": "C",
+    "text": "你越着急，就越容易忘东西。",
+    "start": 222.8,
+    "seconds": 2.7,
+    "fragments": 1
+  },
+  {
+    "id": "C_07",
+    "role": "C",
+    "text": "那条山路越往上走越窄，后来只能一个人通过。",
+    "start": 226.0,
+    "seconds": 5.2,
+    "fragments": 1
+  },
+  {
+    "id": "C_08",
+    "role": "C",
+    "text": "他穿越树林，沿着小路回家。",
+    "start": 233.2,
+    "seconds": 3.3,
+    "fragments": 1
+  },
+  {
+    "id": "C_09",
+    "role": "C",
+    "text": "她把围巾挂在木架上，才弯腰去系鞋带。",
+    "start": 237.0,
+    "seconds": 4.2,
+    "fragments": 1
+  },
+  {
+    "id": "C_10",
+    "role": "C",
+    "text": "那天下午散会以后，我们走到楼下的小花园里，等刚到的同事一起回家。",
+    "start": 243.2,
+    "seconds": 7.2,
+    "fragments": 2
+  },
+  {
+    "id": "C_11",
+    "role": "C",
+    "text": "她把围巾挂在木架上。",
+    "start": 250.9,
+    "seconds": 2.4,
+    "fragments": 1
+  },
+  {
+    "id": "C_12",
+    "role": "C",
+    "text": "雨越下越大了，咱们等一会儿再走吧。",
+    "start": 255.3,
+    "seconds": 3.6,
+    "fragments": 1
+  },
+  {
+    "id": "C_13",
+    "role": "C",
+    "text": "星期五以前还就行，今天才星期二。",
+    "start": 259.4,
+    "seconds": 4.2,
+    "fragments": 1
+  },
+  {
+    "id": "C_14",
+    "role": "C",
+    "text": "上个星期，我们班到村里看望一位老师。他退休以后，每周三都给村里的孩子讲故事。那天，他请我们把带来的旧书放在窗边的书架上，说孩子们放学后就能来借。",
+    "start": 265.6,
+    "seconds": 16.5,
+    "fragments": 4
+  }
+]

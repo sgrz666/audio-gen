@@ -1,0 +1,28 @@
+{
+  "rows": [
+    {
+      "id": "共因诊断/A_09_材料_adapt_cfg1_s29",
+      "rating": "仍有误读",
+      "note": "仍然听起来是博",
+      "sha256": "36d1148ed963e7b3b839f4ce0ee3cccee120bfb6e2e66ed06603c9e9e1943db2"
+    },
+    {
+      "id": "共因诊断/B_08_材料_adapt_cfg1_s17",
+      "rating": "无明显尖啸，可用",
+      "note": "",
+      "sha256": "f5b966b475e9f915735b916ddead5d4b318fc4c980658fb73e16dbe8ec3acfc3"
+    }
+  ],
+  "accepted": [
+    8,
+    12,
+    13,
+    14
+  ],
+  "pending": [
+    9
+  ],
+  "assembled": "三音色样卷_仅第九题待修.wav",
+  "duration": 443.68,
+  "sha256": "c26b1a2bc66e3e241ef9d4c36d2ef8534547fb8da4e6879e21ae3ac9a7e5cf55"
+}

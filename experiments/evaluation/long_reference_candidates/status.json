@@ -1,0 +1,10 @@
+{
+  "candidate_count": 9,
+  "distinct_exams_by_cluster": {
+    "1": 3,
+    "0": 3,
+    "2": 3
+  },
+  "human_identity_entries": 0,
+  "all_audio_hashes_verified": true
+}

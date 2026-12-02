@@ -1,0 +1,110 @@
+{
+  "new01": {
+    "甲": "tiny_training_1129/ming05_holdout",
+    "乙": "tiny_lora_1129/holdout_sft",
+    "丙": "tiny_training_1129/holdout_sft",
+    "丁": "tiny_training_1129/holdout_base"
+  },
+  "new02": {
+    "甲": "tiny_training_1129/holdout_sft",
+    "乙": "tiny_lora_1129/holdout_sft",
+    "丙": "tiny_training_1129/ming05_holdout",
+    "丁": "tiny_training_1129/holdout_base"
+  },
+  "new03": {
+    "甲": "tiny_training_1129/holdout_base",
+    "乙": "tiny_training_1129/ming05_holdout",
+    "丙": "tiny_lora_1129/holdout_sft",
+    "丁": "tiny_training_1129/holdout_sft"
+  },
+  "new04": {
+    "甲": "tiny_training_1129/holdout_sft",
+    "乙": "tiny_training_1129/holdout_base",
+    "丙": "tiny_lora_1129/holdout_sft",
+    "丁": "tiny_training_1129/ming05_holdout"
+  },
+  "new05": {
+    "甲": "tiny_training_1129/ming05_holdout",
+    "乙": "tiny_lora_1129/holdout_sft",
+    "丙": "tiny_training_1129/holdout_base",
+    "丁": "tiny_training_1129/holdout_sft"
+  },
+  "new06": {
+    "甲": "tiny_lora_1129/holdout_sft",
+    "乙": "tiny_training_1129/holdout_base",
+    "丙": "tiny_training_1129/ming05_holdout",
+    "丁": "tiny_training_1129/holdout_sft"
+  },
+  "new07": {
+    "甲": "tiny_training_1129/ming05_holdout",
+    "乙": "tiny_training_1129/holdout_base",
+    "丙": "tiny_training_1129/holdout_sft",
+    "丁": "tiny_lora_1129/holdout_sft"
+  },
+  "new08": {
+    "甲": "tiny_training_1129/ming05_holdout",
+    "乙": "tiny_training_1129/holdout_sft",
+    "丙": "tiny_training_1129/holdout_base",
+    "丁": "tiny_lora_1129/holdout_sft"
+  },
+  "new09": {
+    "甲": "tiny_training_1129/holdout_sft",
+    "乙": "tiny_training_1129/holdout_base",
+    "丙": "tiny_lora_1129/holdout_sft",
+    "丁": "tiny_training_1129/ming05_holdout"
+  },
+  "new10": {
+    "甲": "tiny_training_1129/holdout_base",
+    "乙": "tiny_training_1129/ming05_holdout",
+    "丙": "tiny_lora_1129/holdout_sft",
+    "丁": "tiny_training_1129/holdout_sft"
+  },
+  "new11": {
+    "甲": "tiny_training_1129/ming05_holdout",
+    "乙": "tiny_training_1129/holdout_base",
+    "丙": "tiny_lora_1129/holdout_sft",
+    "丁": "tiny_training_1129/holdout_sft"
+  },
+  "new12": {
+    "甲": "tiny_lora_1129/holdout_sft",
+    "乙": "tiny_training_1129/ming05_holdout",
+    "丙": "tiny_training_1129/holdout_base",
+    "丁": "tiny_training_1129/holdout_sft"
+  },
+  "stress05_29": {
+    "甲": "tiny_lora_1129/holdout_sft",
+    "乙": "tiny_training_1129/holdout_sft",
+    "丙": "tiny_training_1129/holdout_base",
+    "丁": "tiny_training_1129/ming05_holdout"
+  },
+  "stress05_43": {
+    "甲": "tiny_training_1129/holdout_base",
+    "乙": "tiny_training_1129/holdout_sft",
+    "丙": "tiny_lora_1129/holdout_sft",
+    "丁": "tiny_training_1129/ming05_holdout"
+  },
+  "stress07_29": {
+    "甲": "tiny_lora_1129/holdout_sft",
+    "乙": "tiny_training_1129/holdout_base",
+    "丙": "tiny_training_1129/holdout_sft",
+    "丁": "tiny_training_1129/ming05_holdout"
+  },
+  "stress07_43": {
+    "甲": "tiny_training_1129/holdout_base",
+    "乙": "tiny_training_1129/ming05_holdout",
+    "丙": "tiny_lora_1129/holdout_sft",
+    "丁": "tiny_training_1129/holdout_sft"
+  },
+  "stress12_29": {
+    "甲": "tiny_training_1129/holdout_base",
+    "乙": "tiny_lora_1129/holdout_sft",
+    "丙": "tiny_training_1129/holdout_sft",
+    "丁": "tiny_training_1129/ming05_holdout"
+  },
+  "stress12_43": {
+    "甲": "tiny_training_1129/ming05_holdout",
+    "乙": "tiny_training_1129/holdout_base",
+    "丙": "tiny_training_1129/holdout_sft",
+    "丁": "tiny_lora_1129/holdout_sft"
+  }
+}

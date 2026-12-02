@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "loaded_keys": 384,
+  "skipped_keys": 0,
+  "saved_tensors_verified": 384,
+  "duration_s": 4.16,
+  "generation_seconds": 4.242857217788696,
+  "audio_sha256": "c71051879dfb51b100fd94fa5636af6b995c91cf08ef715505834db7d8b0294d",
+  "scope": "Engineering adapter load/inference only; not a trained speaker or quality evaluation"
+}

@@ -1,0 +1,542 @@
+[
+  {
+    "name": "A_09_材料_base_cfg2_s17",
+    "text": "摄影课程。第一次上课不要求自带相机，老师先讲光线和构图。第二次到公园练习，届时每组三人共用一台相机，最后一起挑选照片。",
+    "asr": "摄影课程第一次上课不要求自带相机老师先讲光线和构图第二次到公园练习届时每组三人共用一台相机最后一起挑选照片",
+    "exact": true,
+    "seconds": 17.52,
+    "peak": 0.66510009765625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "A_09_材料_base_cfg2_s29",
+    "text": "摄影课程。第一次上课不要求自带相机，老师先讲光线和构图。第二次到公园练习，届时每组三人共用一台相机，最后一起挑选照片。",
+    "asr": "摄影课程第一次上课我要求自带相机到师习到公园练习第二次到公园练习见最后一起挑选照",
+    "exact": false,
+    "seconds": 14.32,
+    "peak": 1.0,
+    "fullscale_samples": 16,
+    "sha256_verified": true
+  },
+  {
+    "name": "A_09_材料_adapt_cfg1_s17",
+    "text": "摄影课程。第一次上课不要求自带相机，老师先讲光线和构图。第二次到公园练习，届时每组三人共用一台相机，最后一起挑选照片。",
+    "asr": "摄影课程第一次上课我要求自带相机老师先讲光线和构图第二次到公园练习届时每组三人共用一台相机最后一起挑选照片",
+    "exact": false,
+    "seconds": 20.32,
+    "peak": 0.64324951171875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "A_09_材料_adapt_cfg1_s29",
+    "text": "摄影课程。第一次上课不要求自带相机，老师先讲光线和构图。第二次到公园练习，届时每组三人共用一台相机，最后一起挑选照片。",
+    "asr": "摄影课程第一次上课不要求自带相机老师先讲光线和构图第二次到公园练习届时每组三人共用一台相机最后一起挑选照片",
+    "exact": true,
+    "seconds": 18.96,
+    "peak": 0.64678955078125,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "B_08_材料_base_cfg2_s17",
+    "text": "食堂供餐。厨房本周更换设备，晚餐提前半小时供应。早餐时间照旧，午餐期间只有东边的窗口开放。设备调试完成后会张贴新的通知。",
+    "asr": "食堂供餐厨房本周更换设备晚餐提前半小时供应早餐期间舅舅午餐期间只有东边的窗口开放设备调试完成后会张贴新的通知",
+    "exact": false,
+    "seconds": 15.28,
+    "peak": 0.480926513671875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "B_08_材料_base_cfg2_s29",
+    "text": "食堂供餐。厨房本周更换设备，晚餐提前半小时供应。早餐时间照旧，午餐期间只有东边的窗口开放。设备调试完成后会张贴新的通知。",
+    "asr": "食堂供餐厨房本周更换设备晚餐提前半小时供应早餐时间照旧午餐区间只有东边的窗口开放设备调试完成后",
+    "exact": false,
+    "seconds": 15.52,
+    "peak": 0.56787109375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "B_08_材料_adapt_cfg1_s17",
+    "text": "食堂供餐。厨房本周更换设备，晚餐提前半小时供应。早餐时间照旧，午餐期间只有东边的窗口开放。设备调试完成后会张贴新的通知。",
+    "asr": "食堂供餐厨房本周更换设备晚餐提前半小时供应早餐时间照旧午餐期间只有东边的窗口开放设备调试完成后会张贴新的通知",
+    "exact": true,
+    "seconds": 16.64,
+    "peak": 0.572174072265625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "B_08_材料_adapt_cfg1_s29",
+    "text": "食堂供餐。厨房本周更换设备，晚餐提前半小时供应。早餐时间照旧，午餐期间只有东边的窗口开放。设备调试完成后会张贴新的通知。",
+    "asr": "食堂供餐厨房本周更换设备晚餐提前半小时供应早餐时间照旧午餐期间只有东边的窗口开放设备调试完成后会张贴新的通知",
+    "exact": true,
+    "seconds": 16.56,
+    "peak": 0.57073974609375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_12_设问选项_base_cfg2_s17",
+    "text": "第十二题。请问，排练先从哪里开始？甲，第一段。乙，中间一段。丙，最后一段。",
+    "asr": "第十二题请问排练先从哪里开始甲第一段乙中间一段并最后一段",
+    "exact": false,
+    "seconds": 9.04,
+    "peak": 0.496185302734375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_12_设问选项_base_cfg2_s29",
+    "text": "第十二题。请问，排练先从哪里开始？甲，第一段。乙，中间一段。丙，最后一段。",
+    "asr": "第十二题请问排练先从哪里开始甲第一段乙中间一段零",
+    "exact": false,
+    "seconds": 8.64,
+    "peak": 0.520233154296875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_12_设问选项_adapt_cfg1_s17",
+    "text": "第十二题。请问，排练先从哪里开始？甲，第一段。乙，中间一段。丙，最后一段。",
+    "asr": "第十二题请问排练先从哪里开始甲第一段乙中间一段丙最后一段",
+    "exact": true,
+    "seconds": 9.2,
+    "peak": 0.448211669921875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_12_设问选项_adapt_cfg1_s29",
+    "text": "第十二题。请问，排练先从哪里开始？甲，第一段。乙，中间一段。丙，最后一段。",
+    "asr": "第十二题请问排练先从哪里开始甲第一段乙中间一段丙最后一段",
+    "exact": true,
+    "seconds": 8.88,
+    "peak": 0.534027099609375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_14_设问选项_base_cfg2_s17",
+    "text": "第十四题。请问，师傅先要做什么？甲，清理阳台。乙，联系物业。丙，到仓库领零件。",
+    "asr": "第十四题请问师傅先要做什么甲清理阳台乙联系物业零",
+    "exact": false,
+    "seconds": 7.84,
+    "peak": 0.519500732421875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_14_设问选项_base_cfg2_s29",
+    "text": "第十四题。请问，师傅先要做什么？甲，清理阳台。乙，联系物业。丙，到仓库领零件。",
+    "asr": "第十四题请问师傅先要做什么家请理阳台",
+    "exact": false,
+    "seconds": 5.76,
+    "peak": 1.0,
+    "fullscale_samples": 3,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_14_设问选项_adapt_cfg1_s17",
+    "text": "第十四题。请问，师傅先要做什么？甲，清理阳台。乙，联系物业。丙，到仓库领零件。",
+    "asr": "第十四题请问师傅先要做什么甲清理阳台乙联系物业丙到仓库领零件",
+    "exact": true,
+    "seconds": 9.92,
+    "peak": 0.5782470703125,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_14_设问选项_adapt_cfg1_s29",
+    "text": "第十四题。请问，师傅先要做什么？甲，清理阳台。乙，联系物业。丙，到仓库领零件。",
+    "asr": "第十四题请问师傅先要做什么甲清理阳台乙联系物业丙到仓库领零件",
+    "exact": true,
+    "seconds": 9.2,
+    "peak": 0.56463623046875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_12_设问选项_arabic_s29",
+    "text": "第12题。请问，排练先从哪里开始？甲，第一段。乙，中间一段。丙，最后一段。",
+    "asr": "第十二题请问排练先从哪里开始甲第一段乙中间一段并最后一段",
+    "exact": false,
+    "seconds": 8.88,
+    "peak": 0.52117919921875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_14_设问选项_arabic_s29",
+    "text": "第14题。请问，师傅先要做什么？甲，清理阳台。乙，联系物业。丙，到仓库领零件。",
+    "asr": "第十四题请问师傅先要做什么甲清理阳台乙联系物业丙到仓库领零件",
+    "exact": false,
+    "seconds": 9.68,
+    "peak": 0.51190185546875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "A_N22_s17",
+    "text": "第22题。请问，会议安排在哪一天？",
+    "asr": "第二十二题请问会议安排在哪一天",
+    "exact": false,
+    "seconds": 5.04,
+    "peak": 0.50897216796875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "A_N22_s29",
+    "text": "第22题。请问，会议安排在哪一天？",
+    "asr": "第二十二题请问会议安排在哪一天",
+    "exact": false,
+    "seconds": 5.2,
+    "peak": 0.520599365234375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "A_N30_s17",
+    "text": "第30题。请问，乘客应在哪里下车？",
+    "asr": "第三十题请问乘客应在哪里下车",
+    "exact": false,
+    "seconds": 5.36,
+    "peak": 0.46923828125,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "A_N30_s29",
+    "text": "第30题。请问，乘客应在哪里下车？",
+    "asr": "第三十题请问乘客应在哪里下车",
+    "exact": false,
+    "seconds": 5.52,
+    "peak": 0.559478759765625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "A_N22cn_s17",
+    "text": "第二十二题。请问，会议安排在哪一天？",
+    "asr": "第二十二题请问会议安排在哪一天",
+    "exact": true,
+    "seconds": 5.04,
+    "peak": 0.50860595703125,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "A_N22cn_s29",
+    "text": "第二十二题。请问，会议安排在哪一天？",
+    "asr": "第二十二题请问会议安排在哪一天",
+    "exact": true,
+    "seconds": 5.28,
+    "peak": 0.594085693359375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "A_N30cn_s17",
+    "text": "第三十题。请问，乘客应在哪里下车？",
+    "asr": "第三十题请问乘客应在哪里下车",
+    "exact": true,
+    "seconds": 5.44,
+    "peak": 0.472503662109375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "A_N30cn_s29",
+    "text": "第三十题。请问，乘客应在哪里下车？",
+    "asr": "第三十题请问乘客应在哪里下车",
+    "exact": true,
+    "seconds": 5.68,
+    "peak": 0.53033447265625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "A_NEG1_s17",
+    "text": "这次活动不要求提前报名，到场后登记就可以。",
+    "asr": "这次活动不要求提前报名到场后登记就可以",
+    "exact": true,
+    "seconds": 6.08,
+    "peak": 0.49383544921875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "A_NEG1_s29",
+    "text": "这次活动不要求提前报名，到场后登记就可以。",
+    "asr": "这次活动不要求提前报名到场后登记就可以",
+    "exact": true,
+    "seconds": 6.72,
+    "peak": 0.595611572265625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "A_NEG2_s17",
+    "text": "工作人员提醒大家，不要把行李放在门口。",
+    "asr": "工作人员提醒大家不要把行李放在门口",
+    "exact": true,
+    "seconds": 5.68,
+    "peak": 0.4986572265625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "A_NEG2_s29",
+    "text": "工作人员提醒大家，不要把行李放在门口。",
+    "asr": "工作人员提醒大家不要把行李放在门口",
+    "exact": true,
+    "seconds": 5.68,
+    "peak": 0.509918212890625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "B_N22_s17",
+    "text": "第22题。请问，会议安排在哪一天？",
+    "asr": "第二十二题请问会议安排在哪一天",
+    "exact": false,
+    "seconds": 4.64,
+    "peak": 0.606536865234375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "B_N22_s29",
+    "text": "第22题。请问，会议安排在哪一天？",
+    "asr": "第二十二题请问会议安排在哪一天",
+    "exact": false,
+    "seconds": 4.72,
+    "peak": 0.603271484375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "B_N30_s17",
+    "text": "第30题。请问，乘客应在哪里下车？",
+    "asr": "第三十题请问乘客应在哪里下车",
+    "exact": false,
+    "seconds": 5.12,
+    "peak": 0.569732666015625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "B_N30_s29",
+    "text": "第30题。请问，乘客应在哪里下车？",
+    "asr": "第三十题请问乘客应在哪里下车",
+    "exact": false,
+    "seconds": 5.04,
+    "peak": 0.5491943359375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "B_N22cn_s17",
+    "text": "第二十二题。请问，会议安排在哪一天？",
+    "asr": "第二十二题请问会议安排在哪一天",
+    "exact": true,
+    "seconds": 4.8,
+    "peak": 0.49163818359375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "B_N22cn_s29",
+    "text": "第二十二题。请问，会议安排在哪一天？",
+    "asr": "第二十二题请问会议安排在哪一天",
+    "exact": true,
+    "seconds": 4.8,
+    "peak": 0.487548828125,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "B_N30cn_s17",
+    "text": "第三十题。请问，乘客应在哪里下车？",
+    "asr": "第三十题请问乘客应在哪里下车",
+    "exact": true,
+    "seconds": 5.12,
+    "peak": 0.55133056640625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "B_N30cn_s29",
+    "text": "第三十题。请问，乘客应在哪里下车？",
+    "asr": "第三十题请问乘客应在哪里下车",
+    "exact": true,
+    "seconds": 5.04,
+    "peak": 0.57403564453125,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "B_NEG1_s17",
+    "text": "这次活动不要求提前报名，到场后登记就可以。",
+    "asr": "这次活动不要求提前报名到场后登记就可以",
+    "exact": true,
+    "seconds": 5.52,
+    "peak": 0.51812744140625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "B_NEG1_s29",
+    "text": "这次活动不要求提前报名，到场后登记就可以。",
+    "asr": "这次活动不要求提前报名到场后登记就可以",
+    "exact": true,
+    "seconds": 5.52,
+    "peak": 0.46917724609375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "B_NEG2_s17",
+    "text": "工作人员提醒大家，不要把行李放在门口。",
+    "asr": "工作人员提醒大家不要把行李放在门口",
+    "exact": true,
+    "seconds": 4.48,
+    "peak": 0.507965087890625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "B_NEG2_s29",
+    "text": "工作人员提醒大家，不要把行李放在门口。",
+    "asr": "工作人员提醒大家不要把行李放在门口",
+    "exact": true,
+    "seconds": 4.64,
+    "peak": 0.451263427734375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_N22_s17",
+    "text": "第22题。请问，会议安排在哪一天？",
+    "asr": "第二十二题请问会议安排在哪一天",
+    "exact": false,
+    "seconds": 4.0,
+    "peak": 0.71783447265625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_N22_s29",
+    "text": "第22题。请问，会议安排在哪一天？",
+    "asr": "第二十二题请问会议安排在哪一天",
+    "exact": false,
+    "seconds": 4.0,
+    "peak": 0.433563232421875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_N30_s17",
+    "text": "第30题。请问，乘客应在哪里下车？",
+    "asr": "第三十题请问乘客应在哪里下车",
+    "exact": false,
+    "seconds": 4.32,
+    "peak": 0.486328125,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_N30_s29",
+    "text": "第30题。请问，乘客应在哪里下车？",
+    "asr": "第三十题请问乘客应在哪里下车",
+    "exact": false,
+    "seconds": 4.08,
+    "peak": 0.42919921875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_N22cn_s17",
+    "text": "第二十二题。请问，会议安排在哪一天？",
+    "asr": "第二十二题请问会议安排在哪一天",
+    "exact": true,
+    "seconds": 4.08,
+    "peak": 0.705718994140625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_N22cn_s29",
+    "text": "第二十二题。请问，会议安排在哪一天？",
+    "asr": "第二十二题请问会议安排在哪一天",
+    "exact": true,
+    "seconds": 4.0,
+    "peak": 0.530029296875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_N30cn_s17",
+    "text": "第三十题。请问，乘客应在哪里下车？",
+    "asr": "第三十题请问乘客应在哪里下车",
+    "exact": true,
+    "seconds": 4.32,
+    "peak": 0.526214599609375,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_N30cn_s29",
+    "text": "第三十题。请问，乘客应在哪里下车？",
+    "asr": "第三十题请问乘客应在哪里下车",
+    "exact": true,
+    "seconds": 4.56,
+    "peak": 0.45916748046875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_NEG1_s17",
+    "text": "这次活动不要求提前报名，到场后登记就可以。",
+    "asr": "这次活动不要求提前报名到场后登记就可以",
+    "exact": true,
+    "seconds": 5.12,
+    "peak": 0.4735107421875,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_NEG1_s29",
+    "text": "这次活动不要求提前报名，到场后登记就可以。",
+    "asr": "这次活动不要求提前报名到场后登记就可以",
+    "exact": true,
+    "seconds": 5.2,
+    "peak": 0.470367431640625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_NEG2_s17",
+    "text": "工作人员提醒大家，不要把行李放在门口。",
+    "asr": "工作人员提醒大家不要把行李放在门口",
+    "exact": true,
+    "seconds": 4.08,
+    "peak": 0.48004150390625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  },
+  {
+    "name": "C_NEG2_s29",
+    "text": "工作人员提醒大家，不要把行李放在门口。",
+    "asr": "工作人员提醒大家不要把行李放在门口",
+    "exact": true,
+    "seconds": 4.16,
+    "peak": 0.410797119140625,
+    "fullscale_samples": 0,
+    "sha256_verified": true
+  }
+]

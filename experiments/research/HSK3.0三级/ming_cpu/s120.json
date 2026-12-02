@@ -1,0 +1,1 @@
+{"role": "C", "text": "第二十一到三十题听一段话选择正确答案每题听两次例如", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 580, "used": 75}, "budget_reached": false, "sha256": "d4ab9ec5910075ec76579c506dee08bbe353af13662f8accae38fe763549394f"}

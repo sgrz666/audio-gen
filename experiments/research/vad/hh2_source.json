@@ -1,0 +1,31 @@
+{
+  "repo": "funasr/fsmn-vad",
+  "revision": "df20e6b30c653645fa4ff125cacfcabd1020a669",
+  "files": [
+    {
+      "file": "README.md",
+      "size": 2289,
+      "sha256": null
+    },
+    {
+      "file": "am.mvn",
+      "size": 8033,
+      "sha256": null
+    },
+    {
+      "file": "config.yaml",
+      "size": 1215,
+      "sha256": null
+    },
+    {
+      "file": "configuration.json",
+      "size": 365,
+      "sha256": null
+    },
+    {
+      "file": "model.pt",
+      "size": 1721366,
+      "sha256": "b3be75be477f0780277f3bae0fe489f48718f585f3a6e45d7dd1fbb1a4255fc5"
+    }
+  ]
+}

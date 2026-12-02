@@ -1,0 +1,29 @@
+{
+  "model_source": {
+    "repo": "openbmb/VoxCPM2",
+    "revision": "7936080b41163874f38610f46f438e2c0757f9fd",
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "audiovae.pth",
+      "config.json",
+      "model.safetensors",
+      "special_tokens_map.json",
+      "tokenization_voxcpm2.py",
+      "tokenizer.json",
+      "tokenizer_config.json"
+    ]
+  },
+  "mode": "native_tts_no_reference",
+  "cfg_value": 2.0,
+  "inference_timesteps": 10,
+  "load_denoiser": false,
+  "optimize": false,
+  "device": "cuda",
+  "torch": "2.12.0+cu132",
+  "voxcpm": "2.0.3",
+  "python": "3.12.9",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "protocol_sha256": "5b2a002d35fd4da630a609389755d32e04db2a657d75ab8d1ccfa7e0a5b232e4",
+  "seed_method": "random.seed + numpy.random.seed + torch.manual_seed + torch.cuda.manual_seed_all"
+}

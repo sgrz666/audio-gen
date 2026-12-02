@@ -1,0 +1,1 @@
+{"role": "C", "text": "他们要把椅子搬到哪儿？", "device": "cuda", "seed": 17, "reference": "HSK6-3_Q16_U01", "cache_limit": 768, "steps": {"available": 590, "used": 28}, "budget_reached": false, "sha256": "16aeec3f0dd1ab83ffb2be07596d395cf490e852d37f742ad74bd3da9fb4030f"}

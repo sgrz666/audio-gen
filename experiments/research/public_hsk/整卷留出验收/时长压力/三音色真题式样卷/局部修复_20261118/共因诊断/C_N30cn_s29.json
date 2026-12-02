@@ -1,0 +1,27 @@
+{
+  "id": "C_N30cn_s29",
+  "case": "N30cn",
+  "role": "C",
+  "text": "第三十题。请问，乘客应在哪里下车？",
+  "adapter": true,
+  "cfg": 2.0,
+  "seed": 29,
+  "group": "new_context",
+  "device": "cuda:0",
+  "reference": "HSK6-3_Q16_U01",
+  "prompt_text": "第二部分第十六到三十题请选出正确答案现在开始第十六到二十题。",
+  "cache": 1024,
+  "sigma": 0.25,
+  "temperature": 0.0,
+  "raw_text": true,
+  "trim_silence": false,
+  "max_decode_steps": 1000,
+  "status": "generated",
+  "seconds": 4.56,
+  "sha256": "cbd90db18aad8e1da9c862a37782c27c484b64000fa858ddabd11e7b088ffd4a",
+  "elapsed_seconds": 7.014999999999873,
+  "steps": {
+    "available": 841,
+    "used": 57
+  }
+}

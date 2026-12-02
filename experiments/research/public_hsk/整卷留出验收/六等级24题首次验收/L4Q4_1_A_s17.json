@@ -1,0 +1,12 @@
+{
+  "name": "L4Q4_1_A_s17",
+  "text": "她原先每天下班都坐地铁，搬家以后，公司就在马路对面，走两分钟就到了。",
+  "role": "A",
+  "seed": 17,
+  "device": "cuda:0",
+  "cache": 1024,
+  "max_steps": 1000,
+  "seconds": 9.2,
+  "sha256": "44049c420784cdf0fb9c7b12a833d3f73f6702088db462541b27681807dfd6af",
+  "status": "generated"
+}
